@@ -8,7 +8,7 @@ import { X, Send } from "lucide-react";
 // ─── Fixed Q&A knowledge base ─────────────────────────────────────────
 // Appended to answers so missing or outdated info always has an official channel.
 const HELP_FOOTER =
-  "\n\nFor missing or updated details, message www.facebook.com/aufconnect/, call (+63-45) 625-2888, or email universityrelations@auf.edu.ph.";
+  "\n\nFor missing or updated details, reach us here:\n💬 https://www.facebook.com/aufconnect/\n📞 (+63-45) 625-2888\n📧 universityrelations@auf.edu.ph";
 
 const QA: { keywords: string[]; answer: string; bare?: boolean }[] = [
   {
@@ -76,12 +76,12 @@ const QA: { keywords: string[]; answer: string; bare?: boolean }[] = [
   {
     keywords: ["library", "book", "research facility", "facilities"],
     answer:
-      "For library resources, contact the University Library at library@auf.edu.ph (local 1753) or visit facebook.com/AUFUniversityLibrary.",
+      "For library resources, contact the University Library at library@auf.edu.ph (local 1753) or visit https://www.facebook.com/AUFUniversityLibrary",
   },
   {
     keywords: ["dormitory", "dorm", "housing", "accommodation", "boarding"],
     answer:
-      "For university dormitories, contact University Residences at (+63-45) 625-2888 local 1758, or message us on our Facebook page: www.facebook.com/aufconnect/",
+      "For university dormitories, contact University Residences at (+63-45) 625-2888 local 1758, or message us on our Facebook page: https://www.facebook.com/aufconnect/",
   },
   {
     keywords: ["calendar", "schedule", "semester", "term", "enrollment period", "academic year"],
@@ -98,7 +98,7 @@ const QUICK_REPLIES = [
   "Contact information",
 ];
 
-const URL_REGEX = /(https?:\/\/[^\s]+|www\.[^\s]+)/gi;
+const URL_REGEX = /(https?:\/\/[^\s]*[^\s.,;)]|www\.[^\s]*[^\s.,;)])/gi;
 
 function renderTextWithLinks(text: string) {
   return text.split("\n").map((line, lineIndex) => {
@@ -138,7 +138,7 @@ function getAnswer(query: string): string {
       return item.bare ? item.answer : item.answer + HELP_FOOTER;
     }
   }
-  return "I'm sorry, I don't have specific information on that. If you want to talk to a human, please message our support team on our Facebook page:\n www.facebook.com/aufconnect/\n\nFor detailed inquiries, you can also contact us directly:\n📧 universityrelations@auf.edu.ph\n📞 (+63-45) 625-2888\n\nOur staff will be happy to assist you during office hours (Mon–Fri, 8 AM–5 PM).";
+  return "I'm sorry, I don't have specific information on that. If you want to talk to a human, please message our support team on our Facebook page:\n https://www.facebook.com/aufconnect/\n\nFor detailed inquiries, you can also contact us directly:\n📧 universityrelations@auf.edu.ph\n📞 (+63-45) 625-2888\n\nOur staff will be happy to assist you during office hours (Mon–Fri, 8 AM–5 PM).";
 }
 
 // ─── Types ────────────────────────────────────────────────────────────
@@ -153,7 +153,7 @@ const INITIAL_MESSAGES: Message[] = [
   {
     id: "welcome",
     role: "bot",
-    text: "Hello! 👋 I'm the AUF Assistant. Ask me anything about Angeles University Foundation — programs, admissions, campus, or accreditations.\n\nIf you want to talk to a human at any point, feel free to reach out to us directly on our Facebook page: www.facebook.com/aufconnect/",
+    text: "Hello! 👋 I'm the AUF Assistant. Ask me anything about Angeles University Foundation — programs, admissions, campus, or accreditations.\n\nIf you want to talk to a human at any point, feel free to reach out to us directly on our Facebook page: https://www.facebook.com/aufconnect/",
     timestamp: new Date(),
   },
 ];
