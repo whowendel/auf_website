@@ -26,6 +26,7 @@ export function AufLogo({
             <Image
             src="/assets/auf-logo-only.png"
             alt="Angeles University Foundation logo"
+            sizes="64px"
             fill
             className="object-contain"
             priority
