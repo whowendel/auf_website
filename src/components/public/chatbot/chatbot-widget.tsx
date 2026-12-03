@@ -6,8 +6,13 @@ import { AnimatePresence, motion } from "framer-motion";
 import { X, Send } from "lucide-react";
 
 // ─── Fixed Q&A knowledge base ─────────────────────────────────────────
-const QA: { keywords: string[]; answer: string }[] = [
+// Appended to answers so missing or outdated info always has an official channel.
+const HELP_FOOTER =
+  "\n\nFor missing or updated details, message www.facebook.com/aufconnect/, call (+63-45) 625-2888, or email universityrelations@auf.edu.ph.";
+
+const QA: { keywords: string[]; answer: string; bare?: boolean }[] = [
   {
+    bare: true,
     keywords: ["hello", "hi", "hey", "good morning", "good afternoon", "good evening"],
     answer:
       "Hello! 👋 I'm the AUF Assistant. I can answer questions about Angeles University Foundation — programs, admissions, accreditations, and more. How can I help you today?",
@@ -43,6 +48,7 @@ const QA: { keywords: string[]; answer: string }[] = [
       "Tuition varies by program, and the application and testing fee is non-refundable. Scholarships and grants available:\n• Academic Excellence Scholarships\n• Athletic Scholarship\n• Tertiary Education Subsidy (TES, UNIFAST)\n• ESGP-PA (CHED)\n• External and corporate scholarships\n\nFor scholarships, contact sao@auf.edu.ph or finance@auf.edu.ph. Check the Admissions page for details.",
   },
   {
+    bare: true,
     keywords: ["contact", "reach", "phone", "email", "call", "inquir"],
     answer:
       "📞 Phone: (+63-45) 625-2888\n📧 Email: universityrelations@auf.edu.ph\n📧 Admissions: admissions@auf.edu.ph\n📧 Registrar: registrar@auf.edu.ph\n📍 Address: MacArthur Highway, Angeles City, Pampanga 2009\n\nOffice hours: Monday–Friday, 8:00 AM – 5:00 PM",
@@ -129,7 +135,7 @@ function getAnswer(query: string): string {
   const lower = query.toLowerCase();
   for (const item of QA) {
     if (item.keywords.some((k) => new RegExp(`\\b${k}${k.length <= 3 ? "\\b" : ""}`).test(lower))) {
-      return item.answer;
+      return item.bare ? item.answer : item.answer + HELP_FOOTER;
     }
   }
   return "I'm sorry, I don't have specific information on that. If you want to talk to a human, please message our support team on our Facebook page:\n www.facebook.com/aufconnect/\n\nFor detailed inquiries, you can also contact us directly:\n📧 universityrelations@auf.edu.ph\n📞 (+63-45) 625-2888\n\nOur staff will be happy to assist you during office hours (Mon–Fri, 8 AM–5 PM).";
@@ -288,13 +294,13 @@ function ChatPanel({ onClose }: { onClose: () => void }) {
       </div>
 
       {/* Quick replies */}
-      <div className="flex gap-1.5 overflow-x-auto border-t border-[var(--auf-border)] px-4 py-2 [scrollbar-width:none]">
+      <div className="flex max-h-[72px] flex-wrap gap-1.5 overflow-y-auto border-t border-[var(--auf-border)] px-4 py-2">
           {QUICK_REPLIES.map((q) => (
             <button
               key={q}
               type="button"
               onClick={() => send(q)}
-              className="shrink-0 rounded-full border border-[var(--auf-navy)]/15 bg-white px-3 py-1 text-[11px] font-medium text-[var(--auf-navy)] transition-colors hover:border-[var(--auf-navy)] hover:bg-[var(--auf-navy)] hover:text-white"
+              className="rounded-full border border-[var(--auf-navy)]/15 bg-white px-2.5 py-0.5text-[11px] font-medium text-[var(--auf-navy)] transition-colors hover:border-[var(--auf-navy)] hover:bg-[var(--auf-navy)] hover:text-white"
             >
               {q}
             </button>
