@@ -15,32 +15,32 @@ const QA: { keywords: string[]; answer: string }[] = [
   {
     keywords: ["what is auf", "about auf", "tell me about", "who is auf", "history", "founded"],
     answer:
-      "Angeles University Foundation (AUF) is a premier Catholic university in Angeles City, Pampanga, Philippines. Founded in 1962, AUF is committed to forming truly excellent professionals imbued with a Catholic identity. It holds Autonomous Status from CHED and PAASCU Level IV accreditation.",
+      "Angeles University Foundation (AUF) is a premier Catholic university in Angeles City, Pampanga, Philippines. Founded in 1962, AUF is committed to forming truly excellent professionals imbued with a Catholic identity. It holds Autonomous Status from CHED (since 2003) and PAASCU Level IV accreditation.",
   },
   {
     keywords: ["location", "address", "where", "located", "campus", "directions"],
     answer:
-      "AUF is located at MacArthur Highway, Angeles City, Pampanga, Philippines 2009. The main campus is easily accessible from Metro Manila via the NLEX.",
+      "AUF is located at MacArthur Highway, Angeles City, Pampanga, Philippines 2009.",
   },
   {
     keywords: ["program", "course", "degree", "college", "school", "offer", "study"],
     answer:
-      "AUF has 8 colleges and schools offering 30+ degree programs:\n• College of Arts and Sciences (CAS)\n• College of Business Administration (CBA)\n• College of Computing and Architecture (CCA)\n• College of Education (CED)\n• College of Engineering (CENG)\n• College of Health Sciences (CHS)\n• College of Science and Mathematics (CSM)\n• School of Law\n\nVisit the Academics section or a college's microsite for the full program list.",
+      "AUF has 12 colleges and schools:\n• College of Allied and Medical Professions (CAMP)\n• College of Arts and Science (CAS)\n• College of Business and Accountancy (CBA)\n• College of Criminal Justice Education (CCJE)\n• College of Computer Studies (CCS)\n• College of Engineering and Architecture (CEA)\n• College of Education (CED)\n• College of Nursing (CON)\n• School of Law (SOL)\n• School of Medicine (SOM)\n• Graduate School (GS)\n• Integrated School (IS)\n\nVisit a college's microsite or the Admissions page for its program list.",
   },
   {
     keywords: ["apply", "application", "how to apply", "admission", "enroll", "enrolment"],
     answer:
-      "To apply at AUF:\n1. Visit the Admissions page on our website\n2. Complete the online application form\n3. Submit the required documents (TOR, certificate of good moral, etc.)\n4. Take the AUF entrance examination\n5. Wait for the results and enrollment schedule\n\nFor more details, contact admissions@auf.edu.ph",
+      "To apply at AUF:\n1. Choose your program\n2. Accomplish the online application at admissions.auf.edu.ph\n3. Submit the required documents\n4. Pay the application and testing fee\n5. Take the AUF Admission Test\n6. Await your examination results\n7. Complete enrollment once you receive your Notice of Acceptance\n\nFor more details, contact admissions@auf.edu.ph",
   },
   {
     keywords: ["requirement", "document", "needed", "what to bring", "prerequisites"],
     answer:
-      "General admission requirements include:\n• Form 138 / Report Card\n• Certificate of Good Moral Character\n• PSA Birth Certificate\n• 2×2 ID photos\n• Entrance exam results\n\nSpecific requirements may vary per program. Check the Admissions page for the complete list.",
+      "General admission requirements include:\n• Original Form 138 / Report Card\n• Certificate of Good Moral Character\n• PSA-authenticated Birth Certificate\n• 2×2 ID photos (white background)\n• School ID or valid government ID\n• Transferees: Official Transcript of Records and Honorable Dismissal\n\nSpecific requirements may vary per program. Check the Admissions page or contact admissions@auf.edu.ph.",
   },
   {
     keywords: ["tuition", "fee", "cost", "scholarship", "financial", "payment"],
     answer:
-      "AUF offers competitive tuition fees that vary by program. Scholarships and financial assistance are available, including:\n• CHED Scholarships\n• AUF Academic Scholarship\n• AUF Athletic Scholarship\n• Various government grants (UNIFAST, ESGP-PA)\n\nContact the Finance Office or visit admissions.auf.edu.ph for the latest fee schedules.",
+      "Tuition varies by program, and the application and testing fee is non-refundable. Scholarships and grants available:\n• Academic Excellence Scholarships\n• Athletic Scholarship\n• Tertiary Education Subsidy (TES, UNIFAST)\n• ESGP-PA (CHED)\n• External and corporate scholarships\n\nFor scholarships, contact sao@auf.edu.ph or finance@auf.edu.ph. Check the Admissions page for details.",
   },
   {
     keywords: ["contact", "reach", "phone", "email", "call", "inquir"],
@@ -55,32 +55,32 @@ const QA: { keywords: string[]; answer: string }[] = [
   {
     keywords: ["president", "chancellor", "rector", "administration", "leader", "head"],
     answer:
-      "For the current university president and administration details, please visit the About AUF section on our website or contact the Office of the President at universityrelations@auf.edu.ph.",
+      "Joseph Emmanuel L. Angeles is the University President. For the full list of trustees and administrators, visit the About AUF section or contact universityrelations@auf.edu.ph.",
   },
   {
     keywords: ["myau", "my au", "portal", "student portal", "lms", "online"],
     answer:
-      "The MyAU portal is the official student information system of AUF. You can access it through the link in the site header. For login issues or technical support, contact the IT Office at it@auf.edu.ph.",
+      "MyAU is AUF's student portal. You can open it from the MyAU link in the site menu (sblive.auf.edu.ph). For help, contact universityrelations@auf.edu.ph.",
   },
   {
     keywords: ["vision", "mission", "value", "core value", "virtue", "virtus", "veritas", "caritas"],
     answer:
-      "AUF's three core virtues shape every Angelenean:\n\n• Virtus (Mabuti / Good) — integrity and character\n• Veritas (Magaling / Excellent) — academic excellence and truth\n• Caritas (May Malasakit / Compassionate) — love and care for others\n\nAUF's vision is to become a leading Catholic university in Asia committed to excellence in instruction, research, and community service.",
+      "AUF's three core values shape every Angelenean:\n\n• Virtus (Mabuti / Good) — integrity and character\n• Veritas (Magaling / Excellent) — academic excellence and truth\n• Caritas (May Malasakit sa Kapwa / Compassionate) — care for others\n\nVision: to emerge as a center of excellence in instruction, research, and community extension services in the region and the global community.\n\nMission: the total development of man for God and humanity.",
   },
   {
     keywords: ["library", "book", "research facility", "facilities"],
     answer:
-      "AUF has modern facilities including its main library, research centers, computer laboratories, and health facilities. The library provides access to a wide collection of academic resources, e-journals, and databases. For library inquiries, visit the campus or check the Student Services page.",
+      "For library resources, contact the University Library at library@auf.edu.ph (local 1753) or visit facebook.com/AUFUniversityLibrary.",
   },
   {
     keywords: ["dormitory", "dorm", "housing", "accommodation", "boarding"],
     answer:
-      "AUF provides on-campus dormitory facilities for students. For availability and rates, contact the Student Affairs Office at universityrelations@auf.edu.ph or visit the campus directly.",
+      "For university dormitories, contact University Residences at (+63-45) 625-2888 local 1758, or message us on our Facebook page: www.facebook.com/aufconnect/",
   },
   {
     keywords: ["calendar", "schedule", "semester", "term", "enrollment period", "academic year"],
     answer:
-      "The AUF Academic Calendar follows the CHED-prescribed schedule with two semesters and a short summer term. For the official calendar with enrollment dates, please visit the Admissions section of the website or contact the Registrar's Office.",
+      "The AUF Academic Calendar follows the CHED-prescribed schedule: First Semester (August–December), Second Semester (January–May), and a summer term. Exact dates are confirmed each academic year; see the Admissions page or contact registrar@auf.edu.ph.",
   },
 ];
 
@@ -128,7 +128,7 @@ function renderTextWithLinks(text: string) {
 function getAnswer(query: string): string {
   const lower = query.toLowerCase();
   for (const item of QA) {
-    if (item.keywords.some((k) => lower.includes(k))) {
+    if (item.keywords.some((k) => new RegExp(`\\b${k}${k.length <= 3 ? "\\b" : ""}`).test(lower))) {
       return item.answer;
     }
   }
@@ -288,20 +288,18 @@ function ChatPanel({ onClose }: { onClose: () => void }) {
       </div>
 
       {/* Quick replies */}
-      {messages.length <= 2 && (
-        <div className="border-t border-[var(--auf-border)] px-4 py-2 flex flex-wrap gap-1.5">
+      <div className="flex gap-1.5 overflow-x-auto border-t border-[var(--auf-border)] px-4 py-2 [scrollbar-width:none]">
           {QUICK_REPLIES.map((q) => (
             <button
               key={q}
               type="button"
               onClick={() => send(q)}
-              className="rounded-full border border-[var(--auf-navy)]/15 bg-white px-3 py-1 text-[11px] font-medium text-[var(--auf-navy)] transition-colors hover:border-[var(--auf-navy)] hover:bg-[var(--auf-navy)] hover:text-white"
+              className="shrink-0 rounded-full border border-[var(--auf-navy)]/15 bg-white px-3 py-1 text-[11px] font-medium text-[var(--auf-navy)] transition-colors hover:border-[var(--auf-navy)] hover:bg-[var(--auf-navy)] hover:text-white"
             >
               {q}
             </button>
           ))}
         </div>
-      )}
 
       {/* Input */}
       <form
