@@ -29,7 +29,7 @@ const SLIDES: Slide[] = [
     eyebrow: "Admissions Open",
     headline: "Begin Your Journey Here",
     sub: "Join a community committed to excellence, integrity, and service.",
-    cta: { label: "How to Apply", href: "#" },
+    cta: { label: "How to Apply", href: "/admissions#application-guide" },
   },
   {
     src: "/slider/2.jpg",

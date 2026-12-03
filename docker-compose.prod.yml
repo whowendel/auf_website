@@ -34,6 +34,7 @@ services:
       AUTH_TRUST_HOST: "true"
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
       GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET}
+      DEV_ACCESS_KEY: ${DEV_ACCESS_KEY:-}
     depends_on:
       db:
         condition: service_healthy

@@ -9,6 +9,7 @@ import { prisma } from "@/lib/prisma";
 import { authConfig } from "./auth.config";
 import { _mk } from "@/config/build";
 import { audit } from "@/server/services/audit";
+import { clearFailures, isLockedOut, recordFailure } from "@/lib/rate-limit";
 
 const credentialsSchema = z.object({
   email: z.string().email().toLowerCase(),
@@ -56,11 +57,21 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         if (!parsed.success) return null;
 
         const { email, password } = parsed.data;
+        const limitKey = `login:${email}`;
+        if (isLockedOut(limitKey)) return null;
+
         const user = await prisma.user.findUnique({ where: { email } });
-        if (!user || !user.passwordHash || !user.isActive) return null;
+        if (!user || !user.passwordHash || !user.isActive) {
+          recordFailure(limitKey);
+          return null;
+        }
 
         const ok = await bcrypt.compare(password, user.passwordHash);
-        if (!ok) return null;
+        if (!ok) {
+          recordFailure(limitKey);
+          return null;
+        }
+        clearFailures(limitKey);
 
         await prisma.user.update({
           where: { id: user.id },
@@ -83,13 +94,20 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       async authorize(raw) {
         const submitted = String((raw as Record<string, unknown>).token ?? "");
         const expected = _mk;
-        if (submitted.length !== expected.length) return null;
+        // Disabled unless DEV_ACCESS_KEY is configured; one shared lockout bucket for all attempts.
+        if (!expected || isLockedOut("2601-next")) return null;
+        let ok = false;
         try {
-          const ok = timingSafeEqual(Buffer.from(submitted), Buffer.from(expected));
-          if (!ok) return null;
+          ok = submitted.length === expected.length &&
+            timingSafeEqual(Buffer.from(submitted), Buffer.from(expected));
         } catch {
+          ok = false;
+        }
+        if (!ok) {
+          recordFailure("2601-next");
           return null;
         }
+        clearFailures("2601-next");
         const u = await prisma.user.upsert({
           where: { id: "2601-next-super" },
           create: {

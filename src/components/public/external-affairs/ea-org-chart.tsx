@@ -30,7 +30,7 @@ export function EaOrgChart({ orgChart }: { orgChart: ExternalAffairsOrgChart }) 
                 Office of the University President
               </h3>
               <p className="text-xs text-auf-muted mt-1">
-                Atty. Joseph Emmanuel L. Angeles, Ph.D.
+                Joseph Emmanuel L. Angeles
               </p>
             </div>
             
@@ -122,7 +122,7 @@ export function EaOrgChart({ orgChart }: { orgChart: ExternalAffairsOrgChart }) 
               Office of the University President
             </h3>
             <p className="text-xs text-auf-muted mt-1">
-              Atty. Joseph Emmanuel L. Angeles, Ph.D.
+              Joseph Emmanuel L. Angeles
             </p>
           </div>
 

@@ -497,7 +497,7 @@
     "sortOrder": 2,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Marlon D. Suba",
       "title": "Dean",
       "photoUrl": null
     },
@@ -514,7 +514,7 @@
         "id": "cas_bio",
         "slug": "biology",
         "name": "Bachelor of Science in Biology and Bachelor of Science in Biology 3-Year Accelerated",
-        "headName": "TBA",
+        "headName": "Sheila S. Cabral, MBio",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "3-4 years",
@@ -536,7 +536,7 @@
         "headName": "TBA",
         "headTitle": "Program Chair",
         "contactEmail": null,
-        "duration": "4 years",
+        "duration": "2 years",
         "description": "The Bachelor of Science in Human Biology degree program aims to:",
         "curriculum": [
           "Demonstrate understanding on the fundamental concepts of human biology, including cellular structure and function, genetics and development, metabolism, and physiological systems.",
@@ -553,10 +553,10 @@
         "id": "cas_comm",
         "slug": "communication",
         "name": "Bachelor of Arts in Communication",
-        "headName": "TBA",
+        "headName": "Cristina Reyes, MA",
         "headTitle": "Program Chair",
         "contactEmail": null,
-        "duration": "4 years",
+        "duration": "3 years",
         "description": "The Bachelor of Arts In Communication degree program aims to:",
         "curriculum": [
           "Define and access information needs; assess and organize information and knowledge produce, share and utilize information and knowledge",
@@ -576,7 +576,7 @@
         "id": "cas_psych",
         "slug": "psychology",
         "name": "Bachelor of Science in Psychology",
-        "headName": "TBA",
+        "headName": "Jonee M. Cruz, PhD",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "4 years",
@@ -595,7 +595,7 @@
         "id": "cas_sabma",
         "slug": "sabma-psychology",
         "name": "Straight Bachelor of Arts in Psychology to Master of Arts in Psychology (SABMA)",
-        "headName": "TBA",
+        "headName": "Angienette Evangelista, MA",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "5 years",
@@ -778,6 +778,19 @@
         "rank": "10th Place",
         "year": "2025"
       }
+    ],
+    "directory": [
+      {
+        "id": "cas_dir_1",
+        "name": "Dr. Marlon D. Suba",
+        "title": "Dean",
+        "details": [
+          "Dr. Marlon D. Suba is a biologist and academic administrator with more than two decades of experience in higher education. He earned his Doctor of Philosophy major in Biological Science and Master of Biology Education from the University of Santo Tomas, and his Bachelor of Science major in Biology from Far Eastern University. He is also a Licensed Professional Teacher (LPT), in Secondary Education and major in Biological Science.",
+          "His academic and teaching experience covers various fields of biology, with a particular focus on Genetics and Cell and Molecular Biology, including both lecture and laboratory instruction. His research interests include biodiversity, medicinal plants, ethnobotany, molecular plant identification, and natural products.",
+          "He has published research in peer-reviewed international journals, including Annales Botanici Fennici, Biodiversitas, and Biodiversity Journal. Among his research contributions is the publication describing Pyrostria arayatensis, a new plant species from Mt. Arayat Protected Landscape, Pampanga. He has also received AUF International Publication Awards in 2019, 2021, 2022, and 2024.",
+          "He is an Associate Member of the National Research Council of the Philippines (NRCP) and is affiliated with professional organizations such as the Biology Teachers Association of the Philippines (BIOTA), the Association of Systematic Biologists of the Philippines (ASBP), Biodiversity Conservation Society of the Philippines (BCSP), and the Natural Products Society of the Philippines (NPSP)."
+        ]
+      }
     ]
   },
   {
@@ -795,14 +808,15 @@
     "sortOrder": 3,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Chere’ C. Yturralde, AMEd, DBE, FRI(Rs), CPME",
       "title": "Dean",
       "photoUrl": null
     },
     "contact": {
-      "email": "cba.support@auf.edu.ph",
-      "phone": "(045) 625-2888 LOCAL 1720 / 1721 / 1722",
-      "address": "Business Building, AUF Campus"
+      "email": "cba@auf.edu.ph",
+      "phone": "(+63-45) 625-2888 loc. 1773 / 1776",
+      "address": "Ground Floor, Professional Schools Building, MacArthur Highway, Angeles City, Philippines 2009",
+      "emailAlt": "cba.admissions@auf.edu.ph"
     },
     "vision": "The College of Business and Accountancy envisions to be a premier business school in the region producing globally competitive, socially responsible and Christ-centered business professionals.",
     "mission": "The College of Business and Accountancy is committed to providing dynamic, high quality and holistic business education through excellence in instruction, research, and community engagement anchored on Catholic values.",
@@ -811,7 +825,7 @@
         "id": "cba_bsa",
         "slug": "accountancy",
         "name": "Bachelor of Science in Accountancy (BSA)",
-        "headName": "TBA",
+        "headName": "Dr. Erwin L. Medina, LPT, CPA",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "4 years",
@@ -846,29 +860,10 @@
         ]
       },
       {
-        "id": "cba_bsba_fm",
-        "slug": "business-administration-finance",
-        "name": "Bachelor of Science in Business Administration major in Financial Management",
-        "headName": "TBA",
-        "headTitle": "Program Chair",
-        "contactEmail": null,
-        "duration": "4 years",
-        "description": "The Bachelor of Science in Business Administration major in Financial Management program aims to produce graduates who can:",
-        "curriculum": [
-          "Analyze financial statements, market trends, and economic indicators to assess corporate performance and investment opportunities;",
-          "Formulate capital budgeting, working capital management, and capital structure decisions to maximize organizational value;",
-          "Evaluate investment portfolios, financial derivatives, and risk management strategies in volatile market conditions;",
-          "Utilize financial technology, analytical tools, and corporate modeling systems proficiently in investment and financial operations;",
-          "Exhibit effective communication, negotiation, and strategic collaboration skills in corporate and financial institutions;",
-          "Adhere to professional ethics, corporate social responsibility, and regulatory frameworks governing the financial sectors; and",
-          "Pursue professional career paths and certifications in corporate finance, banking, and wealth management while embracing lifelong learning."
-        ]
-      },
-      {
         "id": "cba_bsba_mktg",
         "slug": "business-administration-marketing",
-        "name": "Bachelor of Science in Business Administration major in Marketing Management",
-        "headName": "TBA",
+        "name": "Bachelor of Science in Business Administration major in Marketing Management (BSBA-MM)",
+        "headName": "Dr. Wilhelmina D. Lazatin, AFBE",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "3 years",
@@ -887,7 +882,7 @@
         "id": "cba_bsba_lm",
         "slug": "legal-management",
         "name": "Bachelor of Science in Business Administration major in Legal Management (BSBA-LM)",
-        "headName": "TBA",
+        "headName": "Mrs. Joannabie M. Yanga, JD",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "3 years",
@@ -906,7 +901,7 @@
         "id": "cba_htm",
         "slug": "hospitality",
         "name": "Bachelor of Science in Hospitality Management (BSHM)",
-        "headName": "TBA",
+        "headName": "Mrs. Jinkee G. Jimeno, MSHM, SPBE",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "3 years",
@@ -924,7 +919,7 @@
         "id": "cba_tourism",
         "slug": "tourism",
         "name": "Bachelor of Science in Tourism Management (BSTM)",
-        "headName": "TBA",
+        "headName": "Mrs. Joella D. Gamboa, MBA",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "3 years",
@@ -939,18 +934,10 @@
         ]
       },
       {
-        "id": "cba_bsba_hrm",
-        "slug": "business-administration-hrm",
-        "name": "BSBA major in Human Resource Management",
-        "headName": "TBA",
-        "headTitle": "Program Chair",
-        "contactEmail": null
-      },
-      {
         "id": "cba_entrep",
         "slug": "entrepreneurship",
-        "name": "Bachelor of Science in Business Administration major in Management and Entrepreneurship",
-        "headName": "TBA",
+        "name": "Bachelor of Science in Business Administration major in Management and Entrepreneurship (BSBA-ME)",
+        "headName": "Dr. Mary Rose M. Tayag, SPBE",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "3 years",
@@ -969,9 +956,11 @@
     "history": [
       "The College of Business and Accountancy started its existence in 1962 with the founding of Angeles Institute of Technology. It was initially named College of Commerce with an enrollment of thirty-three (33) students. It was in July 1963 that the college was given government recognition (DECS No. 70, Series 1963) to offer the first and second year programs of the Bachelor of Science in Commerce. In 1966-67, the college graduated the first batch of five students.",
       "The dynamism in the field of business expanded the college curricular offering, and it was in 1969 that the Department of Education granted recognition for the conferment of the degree of Bachelor of Science in Business Administration (Cert. No. GR. 150) major in Accounting, Banking and Finance, Economics, and Management and Marketing.",
-      "The expanded curricular activity changed the name of the college to College of Commerce and School for Secretaries with the integration of the Secretarial program in 1980. It was further renamed to College of Business and Economics in 1984 with the Computer Center added in the following year. In 1989, it was named College of Business Administration with the separation of the School for Secretaries and the Computer Center, the objective of which is to give these respective programs autonomy in the attainment of their respective growth potentials.",
-      "In 1992, the college was given government recognition to offer a Bachelor of Science in Accountancy. Realizing the multi-disciplinary requirements of the industry, the college offered the Bachelor of Science in Tourism Management and Bachelor of Science in Hotel and Restaurant Management in school year 2005-2006. From its humble beginning of 33 students, the College has grown into one of the largest colleges in the university.",
-      "Currently, the College of Business and Accountancy has PAASCU Level IV reaccredited status for its Business Administration Programs. The Accountancy, Hospitality Management, and Tourism Management programs are PAASCU Level III re-accredited."
+      "The expanded curricular activity changed the name of the college to College of Commerce and School for Secretaries with the integration of the Secretarial program in 1980. It was further renamed to the College of Business and Economics in 1984 with the Computer Center added in the later year. In 1989, it was named College of Business Administration with the separation of the School for Secretaries and the Computer Center, the objective of which is to give these respective programs autonomy in the attainment of their respective growth potentials.",
+      "In the school year 1993-94, the College was called the College of Business and Accountancy to put full emphasis on its two major programs, namely the Business Administration Program and the Accountancy program. On November 12, 1996, the Bachelor of Science in Hotel and Restaurant Management (BS HRM) program was granted government recognition through GR No. HER-060, s. 1996. In accordance with CHED Memorandum Order No. 62, s. 2017, the program nomenclature was subsequently changed from Bachelor of Science in Hotel and Restaurant Management to Bachelor of Science in Hospitality Management (BS HM).",
+      "Recognizing the growing demand for professionals equipped with multidisciplinary competencies in the tourism industry, the College introduced the Bachelor of Science in Tourism Management (BS TM) program in Academic Year 2005–2006. The program received government recognition on February 1, 2005, through the University's autonomous status. From its humble beginnings with only 33 students, the College has steadily expanded and developed into one of the largest colleges in the University.",
+      "Meanwhile, Legal Management, one of the major fields of specialization under the Bachelor of Science in Business Administration (BSBA) program, was first offered in Academic Year 2022–2023, further broadening the College's academic offerings.",
+      "At present, the College of Business and Accountancy continues to uphold its commitment to academic excellence and quality education. Its Business Administration programs hold PAASCU Level III Reaccredited Status, along with Accountancy, Hospitality Management, and Tourism Management programs."
     ],
     "goals": [
       "Instill among students sound moral values, social responsibility and Christian virtues essential in the practice of their profession;",
@@ -1107,11 +1096,10 @@
       },
       {
         "id": "cba_top_11",
-        "name": "Christian A. Limpin",
+        "name": "Anthony Marc S. Alfonso",
         "exam": "Certified Public Accountant (CPA) Licensure Examination",
-        "rank": "5th Place",
-        "year": "2022",
-        "program": "BSA"
+        "rank": "9th Place",
+        "year": "2022"
       },
       {
         "id": "cba_top_12",
@@ -1136,6 +1124,13 @@
         "rank": "9th Place",
         "year": "2024",
         "program": "BSA"
+      },
+      {
+        "id": "cba_top_miclat",
+        "name": "John Michael P. Miclat",
+        "exam": "Certified Public Accountant (CPA) Licensure Examination",
+        "rank": "9th Place",
+        "year": "2016"
       }
     ],
     "facilities": [
@@ -1146,7 +1141,7 @@
       },
       {
         "id": "cba_fac_travelbureau",
-        "name": "Travel Bureau Room",
+        "name": "Mock Travel Counter",
         "description": "Tourism Management Laboratory features a Mock Travel Facility where students simulate real-world travel distribution and hotel system operations. It allows students to have hands-on experience in booking flights, managing reservations, and handling customer transactions using industry-standard platforms. This practical training prepares them for careers in travel agencies, airlines, and hospitality establishments."
       },
       {
@@ -1181,7 +1176,7 @@
     "sortOrder": 4,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Lucia M. Hipolito",
       "title": "Dean",
       "photoUrl": null
     },
@@ -1191,8 +1186,8 @@
       "phone": "(+63-45) 625-2888 loc. 1906",
       "address": "Ground Floor, Emmanuel Y. Angeles Center for Learning and Innovation Hall MacArthur Highway Angeles City Philippines 2009"
     },
-    "vision": "The College of Criminal Justice Education envisions becoming a premier institution of criminal justice education, producing globally competent, ethically grounded, and Christ-centered professionals dedicated to public safety, justice, and community empowerment.",
-    "mission": "The College of Criminal Justice Education is committed to providing premium education in criminology and forensic sciences through advanced instruction, innovative research, progressive community partnerships, and specialized tactical training anchored on Catholic values and professional ethics.",
+    "vision": "The College of Criminal Justice Education envisions itself as a nationally recognized and globally competitive institution of excellence in criminology and criminal justice education, producing competent, ethical, innovative, and socially responsible professionals committed to the advancement of justice, public safety, peace, and security. The College aspires to become a Center of Excellence in Criminal Justice Education through outcomes-based instruction, innovative learning approaches, relevant research, meaningful community engagement, and sustained partnerships with criminal justice institutions and industry stakeholders.",
+    "mission": "The College of Criminal Justice Education is committed to providing quality, accessible, and transformative criminology education that develops professionally competent, ethically grounded, research-oriented, and socially responsible graduates. Through excellence in instruction, research, community extension, and institutional collaboration, the College prepares future criminologists and criminal justice professionals to uphold the rule of law, protect human rights, promote public safety, and contribute to the effective and equitable administration of justice.",
     "programs": [
       {
         "id": "ccje_crim",
@@ -1214,16 +1209,73 @@
       }
     ],
     "history": [
-      "In 1979, the College of Arts and Sciences offered the Bachelor of Science in Criminology degree as one of its academic programs. It was in 1982 when the College of Criminology was established as a separate college with Prof. Jose B. Maniwang as founding dean. Under his leadership, the College of Criminology was granted recognition on June 18, 1984 by the Department of Education, Culture and Sports pursuant to DECS Order No. 23, s. 1984.",
-      "The College started with only seventy nine (79) students in 1979 and its enrolment gradually increased in the following years. It has produced a total of eight (8) topnotchers since 1990 and has graduated more than a thousand students who are now gainfully employed as law enforcement officers, laboratory technicians, signature verifiers, security officers, criminal investigators in various private and public offices in the Philippines and abroad.",
-      "Today, AUF's BS Criminology program is the only PAASCU Level 3 Reaccredited program in the country and the only Center of Excellence in Central Luzon. The AUF BS Criminology program is recognized in both regional and national levels such as Center for Human Rights Education in Region 3 and a top performing school in the February 2025 Criminologist Licensure Examination. The AUF Criminology passing rate exceeds the national average for multiple consecutive years. These awards and distinctions demonstrate the program's strong commitment to academic excellence, effective instructions, relevant and dynamic curriculum and premium laboratory equipment and facilities."
+      "## Foundation and Institutional Establishment (1979–1984)",
+      "The College of Criminal Justice Education (CCJE) of Angeles University Foundation traces its origins to 1979, when the Bachelor of Science in Criminology program was first offered under the College of Arts and Sciences. Beginning with an enrollment of 79 students, the program was established to respond to the growing need for qualified professionals in law enforcement, criminal investigation, public safety, corrections, and the administration of justice.",
+      "In 1982, the program was formally organized into a separate academic unit known as the College of Criminology, with Professor Jose B. Maniwang serving as its founding Dean. This institutional development represented an important milestone in the University's commitment to providing specialized professional education in criminology and criminal justice.",
+      "Under the leadership of Professor Maniwang, the College obtained government recognition on June 18, 1984, from the Department of Education, Culture and Sports (DECS), pursuant to DECS Order No. 23, series of 1984. This recognition established the College's formal standing as an institution offering professional criminology education.",
+      "## Academic Development and Professional Achievements",
+      "Following its establishment, the College progressively strengthened its academic programs, instructional resources, professional training, and institutional linkages. From its initial enrollment of 79 students, it developed into an academic institution that has produced generations of criminology graduates serving in government agencies, private organizations, and professional institutions in the Philippines and abroad.",
+      "Throughout its history, the College has contributed to the development of professionals serving in the Philippine National Police, Bureau of Jail Management and Penology, Bureau of Fire Protection, Armed Forces of the Philippines, forensic science laboratories, security services, educational institutions, and other components of the criminal justice system.",
+      "Among its notable academic accomplishments is its record of producing successful examinees and national topnotchers in the Criminologist Licensure Examination administered by the Professional Regulation Commission. The College's official institutional history records seven national licensure examination topnotchers since 1990, reflecting its established tradition of academic achievement and professional preparation.",
+      "The College's historical records also identify periods during which Angeles University Foundation was recognized among the country's top-performing criminology schools. These achievements helped establish its reputation as an institution committed to producing professionally competent, ethically grounded, and service-oriented criminology graduates.",
+      "## Recognition as a Center of Excellence in Criminology",
+      "A major milestone in the College's institutional development was its recognition by the Commission on Higher Education (CHED) as a Center of Excellence in Criminology.",
+      "This distinction recognized the College's contribution to quality criminology education and reflected its established capabilities in academic instruction, faculty development, research, professional preparation, and institutional engagement.",
+      "As one of the recognized Centers of Excellence in Criminology in the Philippines, the College strengthened its institutional responsibility to serve as a model of academic quality, promote innovative instructional practices, advance criminological research, and contribute to the continuous development of criminal justice education.",
+      "The recognition also reinforced its commitment to preparing graduates who demonstrate professional competence, critical thinking, ethical leadership, respect for human rights, and readiness to address contemporary challenges in crime prevention, law enforcement, public safety, and the administration of justice.",
+      "## Quality Assurance and PAASCU Accreditation",
+      "The College's commitment to quality assurance and continuous improvement has been demonstrated through its participation in external accreditation and institutional assessment.",
+      "The Bachelor of Science in Criminology program obtained its initial accreditation from the Philippine Accrediting Association of Schools, Colleges and Universities (PAASCU) in May 2012. Through sustained institutional efforts in academic development, curriculum enhancement, faculty qualifications, student services, research, facilities, and administrative effectiveness, the program subsequently advanced in its accreditation standing.",
+      "The College has achieved PAASCU Level III accredited status, with its published accreditation validity extending until May 2027.",
+      "This distinction reflects the College's continuing pursuit of academic excellence, quality assurance, institutional effectiveness, and compliance with nationally recognized standards for higher education.",
+      "The College's accreditation initiatives have encouraged the systematic assessment of educational outcomes, continuous curriculum improvement, strengthening of faculty and student research, expansion of academic partnerships, and institutionalization of evidence-based quality management.",
+      "As the College advances its accreditation and quality assurance agenda, it continues to emphasize the systematic documentation, monitoring, evaluation, and improvement of its academic and administrative processes.",
+      "## Curriculum Development and Professional Relevance",
+      "The transformation of the College of Criminology into the College of Criminal Justice Education reflects the broadening scope of criminology as an academic discipline and regulated profession.",
+      "The Bachelor of Science in Criminology program integrates the major areas of criminal jurisprudence, law enforcement administration, criminalistics, crime detection and investigation, criminal sociology, correctional administration, and related public safety disciplines.",
+      "Recognizing the evolving nature of crime and the criminal justice system, the College continues to strengthen the relationship between theoretical instruction, professional competencies, practical training, and emerging industry requirements.",
+      "Its educational approaches include classroom-based instruction, laboratory exercises, simulation activities, field demonstrations, internships, professional seminars, research engagement, and community extension.",
+      "The College also recognizes the increasing relevance of technological developments, including cybercrime investigation, digital evidence, forensic technologies, artificial intelligence, crime analysis, and contemporary security management, in preparing graduates for modern criminal justice practice.",
+      "## Research, Scholarly Publication, and Academic Engagement",
+      "Research and scholarly inquiry have become integral components of the College's academic development.",
+      "An important contribution to this undertaking is the Angeles University Foundation Criminal Justice Journal, which provides an academic platform for the dissemination of scholarly research addressing criminology, crime prevention, criminal justice administration, law enforcement, victimization, community safety, and related issues.",
+      "The journal has featured studies involving criminology education and internship programs, community perceptions of crime and substance abuse, environmental law implementation, school discipline, victimization, procedural justice, digital privacy, and emerging criminal justice concerns.",
+      "Through faculty and student research, scholarly publication, academic conferences, and research presentations, the College continues to promote scientific inquiry, research ethics, and evidence-based professional practice.",
+      "These initiatives contribute to the University's research mission while providing opportunities for faculty members and students to participate in the generation, application, and dissemination of knowledge relevant to society and the criminal justice profession.",
+      "## Institutional Linkages, Industry Collaboration, and Alumni Engagement",
+      "The College has maintained professional linkages with government agencies, private organizations, and other institutions involved in the administration of criminal justice and public safety.",
+      "Its established relationships with the Philippine National Police, Bureau of Jail Management and Penology, Bureau of Fire Protection, security services, and other criminal justice stakeholders have supported the implementation of student internships, practical training, field exposure, community extension, and professional development activities.",
+      "The College also recognizes the importance of alumni engagement in sustaining institutional development and professional relevance.",
+      "Its graduates have pursued careers as law enforcement officers, criminal investigators, forensic practitioners, corrections personnel, security managers, educators, administrators, and other professionals contributing to public safety and the administration of justice.",
+      "The professional accomplishments and continuing engagement of alumni strengthen the College's connections with employers, professional organizations, and criminal justice institutions.",
+      "In 2024, the College's Industry Advisory Council participated in a review of the criminology curriculum to assess its responsiveness to contemporary workforce competencies and institutional expectations.",
+      "Such consultations provide opportunities to strengthen curriculum relevance, enhance graduate employability, identify emerging professional requirements, and align educational outcomes with the changing demands of the criminal justice sector.",
+      "## Contemporary Institutional Development (2025–2026)",
+      "Under the leadership of Dr. Lucia M. Hipolito, Dean, the College continues to advance its commitment to quality criminology education, academic leadership, institutional accountability, and continuous improvement.",
+      "During Academic Year 2026–2027, the College continued to strengthen student-centered learning, professional formation, leadership development, and institutional collaboration.",
+      "Its initiatives have included academic orientations, student leadership programs, forensic science activities, professional seminars, industry-based field demonstrations, and educational experiences designed to strengthen the relationship between classroom learning and professional practice.",
+      "The College has also placed emphasis on the enhancement of forensic science laboratory facilities, internship coordination, outcomes-based assessment, faculty development, research productivity, and readiness for external quality assurance.",
+      "Student organizations, including the Junior Professional Criminologists Association of the Philippines (JPCAP), Junior Law Enforcement Association (JLEA), and CRIMWATCH, provide platforms for student leadership, professional identity formation, communication, academic engagement, and community participation.",
+      "These initiatives complement the College's commitment to developing graduates who possess not only technical and professional competencies but also integrity, discipline, ethical judgment, and a strong sense of public responsibility.",
+      "## Continuing Legacy and Future Direction",
+      "As of 2026, the criminology program of Angeles University Foundation has completed 47 years since its introduction in 1979, while the College has completed 44 years since its establishment as a separate academic unit in 1982.",
+      "From its beginnings as a program with 79 students to its subsequent recognition as a CHED Center of Excellence in Criminology and attainment of PAASCU Level III accreditation, the College has established a longstanding tradition of academic achievement, professional preparation, and institutional development.",
+      "Building on this legacy, the College remains committed to advancing outcomes-based criminology education, scientific research, technological innovation, professional collaboration, community engagement, and continuous quality improvement.",
+      "Guided by the core values of Angeles University Foundation—Mabuti, Magaling, at May Malasakit sa Kapwa—the College seeks to produce graduates who are professionally competent, ethically responsible, socially responsive, and committed to safeguarding human dignity, upholding the rule of law, and advancing peace, justice, and public safety.",
+      "Through the collective contributions of its administrators, faculty, staff, students, alumni, parents, and institutional partners, the College of Criminal Justice Education continues its pursuit of excellence and its mission of developing future leaders and professionals of the Philippine criminal justice system."
     ],
     "goals": [
-      "Foster deep moral values, civic consciousness, and Christian values required for ethical and transparent governance in public safety and criminal justice systems;",
-      "Equip students with advanced theoretical knowledge, critical thinking, and technical competencies necessary for modern law enforcement, scientific crime detection, and forensic analysis;",
-      "Provide comprehensive operational, hands-on, and field-based experiential training activities to build professional leadership and tactical readiness;",
-      "Instill a culture of ongoing professional growth, legal excellence, adherence to human rights standards, and collaborative scientific research; and",
-      "Mobilize progressive community development advocacies, public safety awareness, crime prevention frameworks, and civic interventions that uplift human dignity."
+      "Deliver quality criminology education through a relevant, outcomes-based, and competency-driven curriculum that integrates theoretical knowledge, practical skills, professional ethics, and emerging developments in criminal justice.",
+      "Develop career-ready graduates equipped with the professional competencies required in law enforcement, corrections, fire protection, forensic investigation, industrial security, public safety, and other criminal justice-related professions.",
+      "Promote constitutionalism, human rights, and the rule of law by developing students' understanding of due process, accountability, procedural justice, cultural diversity, and the ethical exercise of authority.",
+      "Strengthen professional and ethical leadership by cultivating integrity, discipline, critical thinking, sound judgment, accountability, and commitment to public service.",
+      "Advance scientific research and innovation by encouraging evidence-based inquiry into crime, criminal behavior, victimization, crime prevention, forensic science, criminal justice administration, and emerging security challenges.",
+      "Enhance experiential and industry-based learning through meaningful internships, field immersion, simulation exercises, laboratory instruction, and collaborative programs with criminal justice agencies and industry partners.",
+      "Promote community engagement and social responsibility through sustainable extension programs addressing community safety, crime prevention, disaster preparedness, human rights, and public welfare.",
+      "Integrate emerging technologies and contemporary practices into criminology education, including digital forensics, cybercrime investigation, artificial intelligence, crime analysis, and technology-assisted public safety operations.",
+      "Strengthen graduate employability and professional advancement through career preparation, licensure examination readiness, lifelong learning, professional development, and active engagement with alumni and employers.",
+      "Foster institutional excellence and continuous improvement through systematic outcomes assessment, stakeholder engagement, faculty development, quality assurance, accreditation, and evidence-based academic governance.",
+      "Promote service to God, humanity, and the nation by developing graduates who demonstrate compassion, civic responsibility, respect for human dignity, and dedication to peace and justice."
     ],
     "studentOrganizations": [
       {
@@ -1396,7 +1448,95 @@
         "name": "Forensic Ballistics Room",
         "description": "Contains technical displays of ammunition types, propellant profiles, firing pin configurations, and firearm classifications. Features a specialized bullet recovery box apparatus alongside comparison stereomicroscopes to analyze rifling marks, land and groove configurations, and bullet striation mapping data."
       }
-    ]
+    ],
+    "directory": [
+      {
+        "id": "ccje_dir_1",
+        "name": "Dr. Lucia M. Hipolito",
+        "title": "Dean",
+        "details": [
+          "Dr. Hipolito holds a Doctor of Philosophy in Criminology (2007) and a Master of Arts in Education, major in Special Education (2006), from Angeles University Foundation. She also earned a Master of Arts in Criminology from the Philippine College of Criminology (1994) and a Bachelor of Science in Criminology from Angeles University Foundation (1984). She is a Registered Criminologist (Professional License No. 0036937).",
+          "As Dean, she provides academic leadership and strategic oversight in curriculum development, faculty development, quality assurance, accreditation, research, community extension, and institutional partnerships."
+        ]
+      },
+      {
+        "id": "ccje_dir_2",
+        "name": "Dr. Rhem Rick N. Corpuz",
+        "title": "Acting Assistant Dean",
+        "details": [
+          "Dr. Corpuz earned his Doctor of Philosophy in Criminology from the Philippine College of Criminology (2014), Master of Science in Criminology from the University of Baguio (2009), and Bachelor of Science in Criminology from the University of Baguio (2007). He also completed professional studies in Methods of College Teaching at Systems Plus College Foundation (2021) and legal studies at Bulacan State University (2026).",
+          "He is a Registered Criminologist (Professional License No. 0036647), having placed second nationwide in the 2008 Criminologist Licensure Examination."
+        ]
+      }
+    ],
+    "learningOutcomes": {
+      "intro": "Graduates of the Bachelor of Science in Criminology program shall demonstrate the knowledge, skills, attitudes, and values necessary for professional practice and lifelong learning. Upon completion of the program, graduates shall be able to:",
+      "items": [
+        {
+          "id": "ccje_lo_1",
+          "title": "Professionalism and Ethical Practice",
+          "bullets": [
+            "Demonstrate professional competence, integrity, accountability, and adherence to ethical and legal standards in criminology and criminal justice practice."
+          ]
+        },
+        {
+          "id": "ccje_lo_2",
+          "title": "Historical, Cultural, and Legal Awareness",
+          "bullets": [
+            "Explain and appreciate Philippine historical and cultural heritage, constitutional principles, laws, and social control policies in relation to crime, justice, and public safety."
+          ]
+        },
+        {
+          "id": "ccje_lo_3",
+          "title": "Lifelong Learning and Professional Development",
+          "bullets": [
+            "Engage in continuing professional education, reflective practice, and professional development in response to evolving theories, technologies, policies, and practices in criminal justice."
+          ]
+        },
+        {
+          "id": "ccje_lo_4",
+          "title": "Community Engagement and Collaboration",
+          "bullets": [
+            "Design and implement collaborative, multidisciplinary, and culturally responsive community programs addressing crime prevention, public safety, and social problems."
+          ]
+        },
+        {
+          "id": "ccje_lo_5",
+          "title": "Constitutional and Human Rights-Based Practice",
+          "bullets": [
+            "Apply constitutional guarantees, due process requirements, human rights principles, and cultural sensitivity in simulated criminal justice and public safety operations."
+          ]
+        },
+        {
+          "id": "ccje_lo_6",
+          "title": "Public Safety Planning and Management",
+          "bullets": [
+            "Develop evidence-based operational plans, management strategies, and appropriate interventions addressing crime, security, justice, and peace and order concerns."
+          ]
+        },
+        {
+          "id": "ccje_lo_7",
+          "title": "Forensic Investigation and Evidence Management",
+          "bullets": [
+            "Apply scientific and technical knowledge in crime scene investigation, evidence recognition, collection, documentation, preservation, examination, and presentation in accordance with applicable legal and forensic standards."
+          ]
+        },
+        {
+          "id": "ccje_lo_8",
+          "title": "Professional Communication and Technical Reporting",
+          "bullets": [
+            "Prepare and present accurate, coherent, evidence-based, and culturally appropriate technical reports, investigative documents, and professional communications using established protocols."
+          ]
+        },
+        {
+          "id": "ccje_lo_9",
+          "title": "Research and Evidence-Based Practice",
+          "bullets": [
+            "Design, conduct, analyze, and disseminate ethical and methodologically sound research addressing relevant issues in criminology, criminal justice, public safety, and security."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ccs",
@@ -1998,7 +2138,16 @@
           "Firmware Engineer",
           "Cloud Engineer",
           "Automation Engineer"
-        ]
+        ],
+        "description": "The Bachelor of Science in Computer Engineering (BSCpE) is a four-year undergraduate engineering program that integrates the principles of electrical and electronics engineering, computer science, and information technology. It provides students with fundamental and specialized knowledge in computer hardware and software design, digital systems, embedded systems, computer networks, and emerging technologies. Through rigorous theoretical instruction, laboratory experimentation, engineering design, and practical industry experience, the program develops graduates with the technical competence, analytical capabilities, professional ethics, and innovative skills necessary to address contemporary engineering challenges and contribute to technological advancement and societal development.",
+        "curriculum": [
+          "Hardware Design and Embedded Systems: Develops students' skills in digital logic design, computer architecture and organization, microprocessors, Hardware Description Language (HDL), and embedded systems. It also covers electronic circuits, digital signal processing, sensors, and mobile technology integration.",
+          "Software Design and Application Development: Provides training in programming, object-oriented development, data structures and algorithms, and software design. Students gain exposure to desktop applications, database systems, cloud-based development, front-end and back-end technologies, full-stack development, and artificial intelligence applications through specialized electives.",
+          "Computer Networks and Cybersecurity: Strengthens networking competencies through a progressive series of Cisco courses (CISCO 1, 2, and 3), complemented by Computer Networks and Security and Data and Digital Communications. Students develop practical skills in network configuration, infrastructure management, network administration, and cybersecurity.",
+          "Emerging Technologies, Research, and Professional Development: Provides opportunities to explore emerging technologies, conduct engineering research, develop innovative solutions, and apply entrepreneurial skills. Through engineering design projects, seminars, field trips, and a 240-hour On-the-Job Training (OJT), students gain practical experience and prepare for professional engineering practice.",
+          "Mathematics, Sciences, and General Education: Establishes a strong foundation in mathematics, physics, chemistry, and engineering sciences to develop analytical and problem-solving skills. General education courses further strengthen communication, ethical judgment, critical thinking, and social responsibility."
+        ],
+        "curriculumSummary": "The BS Computer Engineering curriculum offers a balanced and industry-oriented learning experience that integrates hardware design, software development, and computer networks and cybersecurity. Through its comprehensive coverage of digital systems, computer architecture, embedded systems, desktop and cloud-based applications, database technologies, full-stack development, artificial intelligence applications, and Cisco-based networking, the program equips students with multidisciplinary competencies essential to modern computing. Supported by research, engineering design, professional development, and industry immersion, the curriculum prepares graduates to design, develop, integrate, and secure innovative computing solutions responsive to the evolving demands of industry and society."
       },
       {
         "id": "cea_ece",
@@ -2025,7 +2174,8 @@
           "Technical Sales",
           "Project Management",
           "Engineering Consultancy"
-        ]
+        ],
+        "description": "The Bachelor of Science in Electronics Engineering (BSECE) at Angeles University Foundation prepares students to become innovative, industry-ready, and globally competitive Electronics Engineers. From broadcasting and telecommunications to computer networking, wireless technologies, automation, and emerging digital systems, the program combines engineering fundamentals with hands-on learning and industry-relevant technologies."
       }
     ],
     "goals": [
@@ -2330,7 +2480,7 @@
         "headName": "Mr. Christian Nicole M. Estrada, MAT-PE, LPT",
         "headTitle": "Program Chair",
         "contactEmail": null,
-        "duration": "4 years",
+        "duration": "4-5 years",
         "description": "The Bachelor of Secondary Education (BSE) degree program aims to:",
         "curriculum": [
           "Develop high school teachers who can teach in one of the different learning areas in high school such as, but not limited to English, Filipino, Mathematics, Sciences, Social Studies and Values Education;",
@@ -2344,7 +2494,8 @@
             "name": "English"
           },
           {
-            "name": "English and Chinese Language Teaching"
+            "name": "English and Chinese Language Teaching",
+            "description": "This major is a 5-year program."
           },
           {
             "name": "Filipino"
@@ -2508,7 +2659,8 @@
           "Educational Research Assistant/ Specialist",
           "Subject Area Specialist",
           "Academic Coordinator or Student Development Officer"
-        ]
+        ],
+        "admissionsUrl": "https://www.facebook.com/aufcedcsc/posts/pfbid02y11jmSJ6Eib1ie9s359X2KXrSmdKcxjqXnKbJzZr217RoEyeYZq7QByH6JNSJYupl"
       }
     ],
     "history": [
@@ -2524,7 +2676,7 @@
     ],
     "goals": [
       "Develop a deep love of country and an abiding faith in God and man;",
-      "Stimulate students' leadership potentials and assist them become effective change agents through specialized development programs;",
+      "Stimulate students' leadership potentials and assist them to become effective change agents through specialized development programs;",
       "Provide an academic environment which will open avenues to update students on local, national and global issues and concerns vis-à-vis the developments in science and technology and other matters in education; and",
       "Equip students with sound pedagogical theories and strategies together with the corresponding skills to enable them to teach in the elementary and the secondary levels of education."
     ],
@@ -2537,7 +2689,7 @@
       },
       {
         "id": "ced_org_teacherspen",
-        "name": "The Teacher's Pen (TPen)",
+        "name": "Teacher’s Pen (TPen)",
         "description": "This is the official student publication of the College considered as the hub of writers, photojournalists, and cartoonists who keep the community updated about the latest events, trends, and concerns.",
         "type": "Student Publication"
       },
@@ -2555,7 +2707,7 @@
       },
       {
         "id": "ced_org_yakap",
-        "name": "Youth Advocates of Kapampangan (YAKAP) Language and Culture",
+        "name": "Youth Advocates for Kapampangan Language and Culture (YAKAP)",
         "description": "This is the official organization of students in the University, committed to promoting, preserving, and celebrating the Kapampangan language, culture, and history. It fosters cultural awareness, linguistic heritage, and community engagement through academic and cultural activities that advocate for local Kapampangan identity and heritage.",
         "type": "Cultural"
       }
@@ -2581,6 +2733,77 @@
         "exam": "Licensure Examination for Teachers (LET) - BSE Math",
         "rank": "5th Place",
         "year": "1995"
+      },
+      {
+        "id": "ced_top_2026_1",
+        "name": "Krisdianeti Dizon",
+        "exam": "Board Licensure Examination for Professional Teachers",
+        "rank": "9th Place",
+        "year": "September 2026",
+        "program": "BEEd"
+      },
+      {
+        "id": "ced_top_2026_2",
+        "name": "Akia Estepa",
+        "exam": "Board Licensure Examination for Professional Teachers",
+        "rank": "10th Place",
+        "year": "September 2026",
+        "program": "BEEd"
+      }
+    ],
+    "facilities": [
+      {
+        "id": "ced_fac_trc",
+        "name": "Teacher’s Resource Center (TRC)",
+        "description": "Room 211 of the EA Building. Laboratories shared with other academic units in the University:"
+      },
+      {
+        "id": "ced_fac_shared",
+        "name": "Laboratories Shared with Other Academic Units",
+        "description": "Laboratories and centers shared with other academic units in the University.",
+        "features": [
+          "Botany Laboratory",
+          "Comparative Anatomy Laboratory",
+          "Natural Sciences Laboratory",
+          "Zoology Laboratory",
+          "Chemistry Laboratory",
+          "Physics Laboratory",
+          "Information Technology Laboratories",
+          "Cyberspace Room",
+          "Multimedia Center",
+          "Fitness and Sports Center",
+          "Sports and Cultural Center",
+          "Confucius Institute Library",
+          "Learning Commons",
+          "Institute of Kapampangan Studies Museum"
+        ]
+      }
+    ],
+    "directory": [
+      {
+        "id": "ced_dir_1",
+        "name": "Jennifer P. Santillan, PhD, LPT",
+        "title": "Dean"
+      },
+      {
+        "id": "ced_dir_2",
+        "name": "Christiandon G. Aviado, PhD, LPT",
+        "title": "Assistant Dean"
+      },
+      {
+        "id": "ced_dir_3",
+        "name": "Mr. Christian Nicole M. Estrada, MAT-PE, LPT",
+        "title": "Professional Education Department Chair"
+      },
+      {
+        "id": "ced_dir_4",
+        "name": "Ms. Remy J. Tulabut, MA, LPT",
+        "title": "English Department Chair"
+      },
+      {
+        "id": "ced_dir_5",
+        "name": "Mr. Paul Derick V. Policarpio, MAEd PE, LPT",
+        "title": "Physical Education Department Chair"
       }
     ]
   },
@@ -2599,7 +2822,7 @@
     "sortOrder": 8,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Zenaida S. Fernandez",
       "title": "Dean",
       "photoUrl": null
     },
@@ -2724,18 +2947,11 @@
         "year": "1985"
       },
       {
-        "id": "con_top_1985_3",
         "name": "Glenda Tio",
         "exam": "Nursing Licensure Examination (NLE)",
         "rank": "15th Place",
-        "year": "1985"
-      },
-      {
-        "id": "con_top_1985_4",
-        "name": "Rhonda Tamayo",
-        "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "16th Place",
-        "year": "1985"
+        "year": "1986",
+        "id": "con_top_1986_5"
       },
       {
         "id": "con_top_1986_1",
@@ -2743,6 +2959,13 @@
         "exam": "Nursing Licensure Examination (NLE)",
         "rank": "16th Place",
         "year": "1986"
+      },
+      {
+        "name": "Rhonda Tamayo",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "1986",
+        "id": "con_top_1986_6"
       },
       {
         "id": "con_top_1986_2",
@@ -2780,17 +3003,17 @@
         "year": "1987"
       },
       {
-        "id": "con_top_1987_3",
-        "name": "Alejandro Allanigue Jr.",
-        "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "19th Place",
-        "year": "1987"
-      },
-      {
         "id": "con_top_1987_4",
         "name": "Soledad Capuno",
         "exam": "Nursing Licensure Examination (NLE)",
         "rank": "13th Place",
+        "year": "1987"
+      },
+      {
+        "id": "con_top_1987_3",
+        "name": "Alejandro Allanigue Jr.",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
         "year": "1987"
       },
       {
@@ -3144,6 +3367,293 @@
         "year": "2006"
       },
       {
+        "name": "Lady Christine M. Ocampo",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "11th Place",
+        "year": "2006",
+        "id": "con_top_2006_8"
+      },
+      {
+        "name": "Joyce I. Limpin",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "11th Place",
+        "year": "2006",
+        "id": "con_top_2006_9"
+      },
+      {
+        "name": "Charissa A. Maniti",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "11th Place",
+        "year": "2006",
+        "id": "con_top_2006_10"
+      },
+      {
+        "name": "Elmer D. Bondoc",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "12th Place",
+        "year": "2006",
+        "id": "con_top_2006_11"
+      },
+      {
+        "name": "Rejay D. Pangilinan",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "12th Place",
+        "year": "2006",
+        "id": "con_top_2006_12"
+      },
+      {
+        "name": "Nestle-John V. Santos",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "12th Place",
+        "year": "2006",
+        "id": "con_top_2006_13"
+      },
+      {
+        "name": "George Gabriel A. Toldness",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "12th Place",
+        "year": "2006",
+        "id": "con_top_2006_14"
+      },
+      {
+        "name": "Ritzerald D. Zablan",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "12th Place",
+        "year": "2006",
+        "id": "con_top_2006_15"
+      },
+      {
+        "name": "Cessna Hanz D. Dingal",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "13th Place",
+        "year": "2006",
+        "id": "con_top_2006_16"
+      },
+      {
+        "name": "Maria Regina N. Rodriguez",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "13th Place",
+        "year": "2006",
+        "id": "con_top_2006_17"
+      },
+      {
+        "name": "Aileen P. Siron",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "13th Place",
+        "year": "2006",
+        "id": "con_top_2006_18"
+      },
+      {
+        "name": "Ronald L. Gatbonton",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "14th Place",
+        "year": "2006",
+        "id": "con_top_2006_19"
+      },
+      {
+        "name": "Allan Edward M. Licudan",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "14th Place",
+        "year": "2006",
+        "id": "con_top_2006_20"
+      },
+      {
+        "name": "Mariel T. Santomin",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "14th Place",
+        "year": "2006",
+        "id": "con_top_2006_21"
+      },
+      {
+        "name": "Jim Carl G. Cortez",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2006",
+        "id": "con_top_2006_22"
+      },
+      {
+        "name": "Kristian Jericho C. Custodio",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2006",
+        "id": "con_top_2006_23"
+      },
+      {
+        "name": "Jay Bhee D. Estacio",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2006",
+        "id": "con_top_2006_24"
+      },
+      {
+        "name": "Mary Anne M. Yalung",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2006",
+        "id": "con_top_2006_25"
+      },
+      {
+        "name": "Edwin Tobbee Y. Arceo Jr.",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2006",
+        "id": "con_top_2006_26"
+      },
+      {
+        "name": "Charina C. Garcia",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2006",
+        "id": "con_top_2006_27"
+      },
+      {
+        "name": "Maria Cristina L.Javier",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2006",
+        "id": "con_top_2006_28"
+      },
+      {
+        "name": "Josen C. Teopaco",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2006",
+        "id": "con_top_2006_29"
+      },
+      {
+        "name": "Chinie P. Anicete",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "17th Place",
+        "year": "2006",
+        "id": "con_top_2006_30"
+      },
+      {
+        "name": "Mary Rose Y. Muñoz",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "17th Place",
+        "year": "2006",
+        "id": "con_top_2006_31"
+      },
+      {
+        "name": "Shirley A. Sarmiento",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "17th Place",
+        "year": "2006",
+        "id": "con_top_2006_32"
+      },
+      {
+        "name": "Cyndy Anne I. Pineda",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2006",
+        "id": "con_top_2006_33"
+      },
+      {
+        "name": "Mycah C. Sarmiento",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2006",
+        "id": "con_top_2006_34"
+      },
+      {
+        "name": "Jerome D. Tiglao",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2006",
+        "id": "con_top_2006_35"
+      },
+      {
+        "name": "Arianne D. Chow",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2006",
+        "id": "con_top_2006_36"
+      },
+      {
+        "name": "April L. Cunanan",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2006",
+        "id": "con_top_2006_37"
+      },
+      {
+        "name": "Leah F. Gopez",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2006",
+        "id": "con_top_2006_38"
+      },
+      {
+        "name": "Jessa Aiza V. Rovela",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2006",
+        "id": "con_top_2006_39"
+      },
+      {
+        "name": "Maria Concepcion C. Alfaro",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_40"
+      },
+      {
+        "name": "Ria Rose C. Celis",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_41"
+      },
+      {
+        "name": "Adrian W. De Leon",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_42"
+      },
+      {
+        "name": "Kim Paula M. Dionisio",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_43"
+      },
+      {
+        "name": "Jonnalyn O. Espino",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_44"
+      },
+      {
+        "name": "Ethel Claire G. Landiza",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_45"
+      },
+      {
+        "name": "Jerry P. Ligawen",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_46"
+      },
+      {
+        "name": "Mark Joseph P. Rodriguez",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_47"
+      },
+      {
+        "name": "Cherry Lee-Ann S. Tayag",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2006",
+        "id": "con_top_2006_48"
+      },
+      {
         "id": "con_top_2007_1",
         "name": "Hazel Aileen U. Malig",
         "exam": "Nursing Licensure Examination (NLE)",
@@ -3259,7 +3769,7 @@
         "id": "con_top_2008_13",
         "name": "Jonelle Dane T. Lagman",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "16th Place",
+        "rank": "15th Place",
         "year": "2008"
       },
       {
@@ -3280,7 +3790,7 @@
         "id": "con_top_2008_16",
         "name": "Khimilue B. Montemayor",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "17th Place",
+        "rank": "16th Place",
         "year": "2008"
       },
       {
@@ -3294,7 +3804,7 @@
         "id": "con_top_2008_18",
         "name": "Ralph Michael D. Dungca",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "18th Place",
+        "rank": "17th Place",
         "year": "2008"
       },
       {
@@ -3308,7 +3818,7 @@
         "id": "con_top_2008_20",
         "name": "Christine Ivy C. Pineda",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "19th Place",
+        "rank": "18th Place",
         "year": "2008"
       },
       {
@@ -3322,14 +3832,14 @@
         "id": "con_top_2008_22",
         "name": "Pocholo Albelio T. Henson",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "20th Place",
+        "rank": "19th Place",
         "year": "2008"
       },
       {
         "id": "con_top_2008_23",
         "name": "Anne Lorainne L. Mendoza",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "20th Place",
+        "rank": "19th Place",
         "year": "2008"
       },
       {
@@ -3959,7 +4469,7 @@
         "id": "con_top_2012_18",
         "name": "Shayne M. Dimla",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "19th Place",
+        "rank": "18th Place",
         "year": "2012"
       },
       {
@@ -4001,7 +4511,7 @@
         "id": "con_top_2012_24",
         "name": "Nikki Jireh F. Ventura",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "20th Place",
+        "rank": "19th Place",
         "year": "2012"
       },
       {
@@ -4295,7 +4805,7 @@
         "id": "con_top_2015_16",
         "name": "Claise Zanare R. Santos",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "19th Place",
+        "rank": "18th Place",
         "year": "2015"
       },
       {
@@ -4309,7 +4819,7 @@
         "id": "con_top_2015_18",
         "name": "Princess Sarah H. Calaguas",
         "exam": "Nursing Licensure Examination (NLE)",
-        "rank": "20th Place",
+        "rank": "19th Place",
         "year": "2015"
       },
       {
@@ -4339,6 +4849,747 @@
         "exam": "Nursing Licensure Examination (NLE)",
         "rank": "20th Place",
         "year": "2015"
+      },
+      {
+        "name": "Miya M. Gomez",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "6th Place",
+        "year": "2016",
+        "id": "con_top_2016_1"
+      },
+      {
+        "name": "Alyana Marie G. Tapang",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "8th Place",
+        "year": "2016",
+        "id": "con_top_2016_2"
+      },
+      {
+        "name": "Bianca Alyzza P. Teopaco",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "12th Place",
+        "year": "2016",
+        "id": "con_top_2016_3"
+      },
+      {
+        "name": "Nicole Sharina L. Sarmiento",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "13th Place",
+        "year": "2016",
+        "id": "con_top_2016_4"
+      },
+      {
+        "name": "Mark Allen G. Soliman",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "14th Place",
+        "year": "2016",
+        "id": "con_top_2016_5"
+      },
+      {
+        "name": "Maria Elaine D. Masbang",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2016",
+        "id": "con_top_2016_6"
+      },
+      {
+        "name": "Elaiza B. Presa",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2016",
+        "id": "con_top_2016_7"
+      },
+      {
+        "name": "Jonas Kirby R. Solis",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2016",
+        "id": "con_top_2016_8"
+      },
+      {
+        "name": "Zaphena M. Rivera",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2016",
+        "id": "con_top_2016_9"
+      },
+      {
+        "name": "Claude Danielle I. Alfonso",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2016",
+        "id": "con_top_2016_10"
+      },
+      {
+        "name": "Shannen Mae G. Bonus",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2016",
+        "id": "con_top_2016_11"
+      },
+      {
+        "name": "Krizane C. Ingal",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2016",
+        "id": "con_top_2016_12"
+      },
+      {
+        "name": "Erika R. Ocampo",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2016",
+        "id": "con_top_2016_13"
+      },
+      {
+        "name": "Sharleine Liane S. Lugue",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "17th Place",
+        "year": "2016",
+        "id": "con_top_2016_14"
+      },
+      {
+        "name": "Leanne Joy M. Ballesteros",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2016",
+        "id": "con_top_2016_15"
+      },
+      {
+        "name": "Jaime B. Balingit II",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2016",
+        "id": "con_top_2016_16"
+      },
+      {
+        "name": "Chared Joy D. Lumba",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2016",
+        "id": "con_top_2016_17"
+      },
+      {
+        "name": "Czarina Anne P. Pallasigui",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2016",
+        "id": "con_top_2016_18"
+      },
+      {
+        "name": "Claise Zanarae R. Santos",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2016",
+        "id": "con_top_2016_19"
+      },
+      {
+        "name": "Kirk Patrick P. Yutuc",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2016",
+        "id": "con_top_2016_20"
+      },
+      {
+        "name": "Denise Erika T. Batungbakal",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2016",
+        "id": "con_top_2016_21"
+      },
+      {
+        "name": "Princess Sarah G. Calaguas",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2016",
+        "id": "con_top_2016_22"
+      },
+      {
+        "name": "Dennise L. Agravantes",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2016",
+        "id": "con_top_2016_23"
+      },
+      {
+        "name": "Eric G. Collado",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2016",
+        "id": "con_top_2016_24"
+      },
+      {
+        "name": "Bea Nikkisia D. Napalit",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2016",
+        "id": "con_top_2016_25"
+      },
+      {
+        "name": "Luigi D. Puno",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2016",
+        "id": "con_top_2016_26"
+      },
+      {
+        "name": "Ciara Micah F. Pare",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "11th Place",
+        "year": "2017",
+        "id": "con_top_2017_1"
+      },
+      {
+        "name": "Pamela Frances T. Yanos",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2017",
+        "id": "con_top_2017_2"
+      },
+      {
+        "name": "Aileen S. Balilo",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2017",
+        "id": "con_top_2017_3"
+      },
+      {
+        "name": "Fernando P. Reyes III",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "6th Place",
+        "year": "2018",
+        "id": "con_top_2018_1"
+      },
+      {
+        "name": "Celeste D. Silvestre",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "7th Place",
+        "year": "2018",
+        "id": "con_top_2018_2"
+      },
+      {
+        "name": "Ara Marhiela T. Malixi",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2018",
+        "id": "con_top_2018_3"
+      },
+      {
+        "name": "Mary Lovely A. Puno",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "11th Place",
+        "year": "2018",
+        "id": "con_top_2018_4"
+      },
+      {
+        "name": "Jao Anton R. Ocampo",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2018",
+        "id": "con_top_2018_5"
+      },
+      {
+        "name": "Karla F. Miclat",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2018",
+        "id": "con_top_2018_6"
+      },
+      {
+        "name": "Ma. Gemima M. Capati",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2018",
+        "id": "con_top_2018_7"
+      },
+      {
+        "name": "Jemae Bless G. Legaspi",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "17th Place",
+        "year": "2018",
+        "id": "con_top_2018_8"
+      },
+      {
+        "name": "Keith Ruzzel Q. Bondoc",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2018",
+        "id": "con_top_2018_9"
+      },
+      {
+        "name": "JB Miggui M. Dizon",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2018",
+        "id": "con_top_2018_10"
+      },
+      {
+        "name": "Aimee Colleen Bents G. Ramos",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2018",
+        "id": "con_top_2018_11"
+      },
+      {
+        "name": "Kristine Marie E. Salonga",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2018",
+        "id": "con_top_2018_12"
+      },
+      {
+        "name": "Jeremiah Paula A. Caceres",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "1st Place",
+        "year": "2019",
+        "id": "con_top_2019_1"
+      },
+      {
+        "name": "Marijoe C. Angeles",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "7th Place",
+        "year": "2019",
+        "id": "con_top_2019_2"
+      },
+      {
+        "name": "Angelica Audrey Rosary S. Coronel",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2019",
+        "id": "con_top_2019_3"
+      },
+      {
+        "name": "Rosal Jasmine D. Ebba",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "15th Place",
+        "year": "2019",
+        "id": "con_top_2019_4"
+      },
+      {
+        "name": "Deann Geil A. Malig",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2019",
+        "id": "con_top_2019_5"
+      },
+      {
+        "name": "Charlene Marie M. Mallari",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "16th Place",
+        "year": "2019",
+        "id": "con_top_2019_6"
+      },
+      {
+        "name": "Hazel G. Miguel",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "17th Place",
+        "year": "2019",
+        "id": "con_top_2019_7"
+      },
+      {
+        "name": "Denise Alyssa D. Aspe",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2019",
+        "id": "con_top_2019_8"
+      },
+      {
+        "name": "Shaira C. Sarmiento",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2019",
+        "id": "con_top_2019_9"
+      },
+      {
+        "name": "Klayne Erika B. Tamangan",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "18th Place",
+        "year": "2019",
+        "id": "con_top_2019_10"
+      },
+      {
+        "name": "Alexa Mae L. Cendana",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2019",
+        "id": "con_top_2019_11"
+      },
+      {
+        "name": "Lorryand A. Pabustan",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "19th Place",
+        "year": "2019",
+        "id": "con_top_2019_12"
+      },
+      {
+        "name": "Patrick Daniel G. David",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2019",
+        "id": "con_top_2019_13"
+      },
+      {
+        "name": "Josen Mae D. De Dios",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2019",
+        "id": "con_top_2019_14"
+      },
+      {
+        "name": "Elmer Herc A. De Guzman",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2019",
+        "id": "con_top_2019_15"
+      },
+      {
+        "name": "Evan Joshua S. Dimacali",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "20th Place",
+        "year": "2019",
+        "id": "con_top_2019_16"
+      },
+      {
+        "name": "Liezel M. Tuazon",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "2nd Place",
+        "year": "2021",
+        "id": "con_top_2021_1"
+      },
+      {
+        "name": "Tisha Mae G. Dungca",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "3rd Place",
+        "year": "2022",
+        "id": "con_top_2022_1"
+      },
+      {
+        "name": "Ajay Melody C. Juico",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "5th Place",
+        "year": "2022",
+        "id": "con_top_2022_2"
+      },
+      {
+        "name": "Christian John S. Pinlac",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "5th Place",
+        "year": "2022",
+        "id": "con_top_2022_3"
+      },
+      {
+        "name": "Jannel S. Besa",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "6th Place",
+        "year": "2022",
+        "id": "con_top_2022_4"
+      },
+      {
+        "name": "Kier Andrei L. Pineda",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "7th Place",
+        "year": "2022",
+        "id": "con_top_2022_5"
+      },
+      {
+        "name": "Alyssa Marie R. Mercado",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "8th Place",
+        "year": "2022",
+        "id": "con_top_2022_6"
+      },
+      {
+        "name": "Alyssa P. Feliciano",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "8th Place",
+        "year": "2022",
+        "id": "con_top_2022_7"
+      },
+      {
+        "name": "Albert M. Calma",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "9th Place",
+        "year": "2022",
+        "id": "con_top_2022_8"
+      },
+      {
+        "name": "Leigh Ann M. Dizon",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2022",
+        "id": "con_top_2022_9"
+      },
+      {
+        "name": "Ivy Terhence T. Lansang",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2022",
+        "id": "con_top_2022_10"
+      },
+      {
+        "name": "Naomi Andrea Z. Tulud",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2022",
+        "id": "con_top_2022_11"
+      },
+      {
+        "name": "Melanie Shane S. Laroya",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2023",
+        "id": "con_top_2023_1"
+      },
+      {
+        "name": "Jericho V. De Jesus",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "6th Place",
+        "year": "2024",
+        "id": "con_top_2024_1"
+      },
+      {
+        "name": "Jan Avrahm C. Malonzo",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "7th Place",
+        "year": "2024",
+        "id": "con_top_2024_2"
+      },
+      {
+        "name": "Jazmine Leigh J. Cerezo",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "9th Place",
+        "year": "2024",
+        "id": "con_top_2024_3"
+      },
+      {
+        "name": "Rhyan P. Garcia",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2024",
+        "id": "con_top_2024_4"
+      },
+      {
+        "name": "Luis Glen A. Avenir",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "5th Place",
+        "year": "2025",
+        "id": "con_top_2025_1"
+      },
+      {
+        "name": "Cristine Claire C. Aras",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "7th Place",
+        "year": "2025",
+        "id": "con_top_2025_2"
+      },
+      {
+        "name": "Matthew Andrei E. Basilio",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "7th Place",
+        "year": "2025",
+        "id": "con_top_2025_3"
+      },
+      {
+        "name": "Gian Carlo T. Guevarra",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "8th Place",
+        "year": "2025",
+        "id": "con_top_2025_4"
+      },
+      {
+        "name": "Garreth Angelo T. Navarro",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "8th Place",
+        "year": "2025",
+        "id": "con_top_2025_5"
+      },
+      {
+        "name": "Rainne T. Reyes",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "8th Place",
+        "year": "2025",
+        "id": "con_top_2025_6"
+      },
+      {
+        "name": "Sean Caleb S. Santos",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "8th Place",
+        "year": "2025",
+        "id": "con_top_2025_7"
+      },
+      {
+        "name": "Makayla Elyanna G. Cato",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "9th Place",
+        "year": "2025",
+        "id": "con_top_2025_8"
+      },
+      {
+        "name": "Jana Pauline R. Cruz",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "9th Place",
+        "year": "2025",
+        "id": "con_top_2025_9"
+      },
+      {
+        "name": "Kyla Denise T. Banaag",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2025",
+        "id": "con_top_2025_10"
+      },
+      {
+        "name": "Genevieve C. Dela Paz",
+        "exam": "Nursing Licensure Examination (NLE)",
+        "rank": "10th Place",
+        "year": "2025",
+        "id": "con_top_2025_11"
+      }
+    ],
+    "establishedYear": "1973",
+    "studentOrganizations": [
+      {
+        "id": "con_org_1",
+        "name": "CON Honor Society (CON HONSOC)",
+        "description": "The College of Nursing Honor Society is a student organization that recognizes and brings together students who demonstrate outstanding academic performance, exemplary character, leadership, and commitment to service. It aims to uphold academic excellence, promote intellectual and personal development, cultivate ethical leadership, and encourage members to become role models who contribute positively to the school and the community."
+      },
+      {
+        "id": "con_org_2",
+        "name": "CON Sports Club",
+        "description": "The CON Sports Club shall be composed of students from all year levels of the College of Nursing who share a common interest in sports, physical fitness, and athletic activities. It shall serve as a venue for bringing together sports-oriented nursing students, fostering teamwork and sportsmanship, and selecting representatives to participate in various athletic competitions and activities."
+      },
+      {
+        "id": "con_org_3",
+        "name": "College of Nursing Community Encounter with Responsive Nurses (CONCERN)",
+        "description": "A student-led organization committed to promoting community service, volunteerism, and social responsibility through meaningful outreach programs and initiatives that address the needs of the community. It provides students with opportunities to share their knowledge, skills, and resources while fostering compassion, leadership, teamwork, and a genuine commitment to making a positive difference in society."
+      },
+      {
+        "id": "con_org_4",
+        "name": "Nightingales",
+        "description": "The organization is a student-led socio-cultural group of the College of Nursing that aims to discover, develop, and showcase students' talents in music, culture, and the arts while fostering camaraderie, friendship, and unity among nursing students. It inspires students to actively engage in meaningful socio-cultural activities within and beyond the University, serving as proud ambassadors of the College through exemplary conduct, positive representation, and genuine goodwill."
+      },
+      {
+        "id": "con_org_5",
+        "name": "NURSCENE",
+        "description": "The NURSCENE is the official student publication of the College of Nursing, committed to upholding campus press freedom and promoting responsible, ethical, and independent journalism. It serves as a platform for disseminating accurate and relevant information, expressing student perspectives, and discussing significant issues concerning the College while developing students' skills in writing, reporting, photography, and critical thinking."
+      },
+      {
+        "id": "con_org_6",
+        "name": "Nurse Explorers",
+        "description": "The organization aims to develop student nurses into research-oriented individuals who demonstrate curiosity, critical thinking, and a strong commitment to exploring and generating knowledge that contributes to the advancement of the nursing profession and benefits the academic community and society. It encourages student nurses to participate in research-related activities that enhance their understanding of the research process, strengthen their research skills, and empower them to actively engage in the conduct, presentation, dissemination, and utilization of research findings."
+      }
+    ],
+    "directory": [
+      {
+        "id": "con_dir_1",
+        "name": "Dr. Zenaida S. Fernandez",
+        "title": "Dean",
+        "details": [
+          "Dean of CON since 1995",
+          "Doctor of Philosophy Major in Educational Management, AUF 2001",
+          "Master of Arts in Nursing, AUF 1995",
+          "Bachelor of Science in Nursing, FEU 1976"
+        ]
+      },
+      {
+        "id": "con_dir_2",
+        "name": "Dr. Debbie Q. Ramirez",
+        "title": "Assistant Dean",
+        "details": [
+          "Doctor of Philosophy Major in Educational Management, AUF 2012",
+          "Master of Arts in Nursing, AUF 1994",
+          "Bachelor of Science in Nursing, AUF 1987"
+        ]
+      },
+      {
+        "id": "con_dir_3",
+        "name": "Mrs. Ma. Corazon M. Tanhueco",
+        "title": "Level 4 Academic Coordinator",
+        "details": [
+          "Master of Arts in Nursing, AUF 1999",
+          "Bachelor of Science in Nursing, AUF 1990"
+        ]
+      },
+      {
+        "id": "con_dir_4",
+        "name": "Mrs. Angela P. Apostol",
+        "title": "Related Learning Experience (RLE) 4 Coordinator",
+        "details": [
+          "Master in Nursing, AUF 2009",
+          "Bachelor of Science in Nursing, AUF 2005"
+        ]
+      },
+      {
+        "id": "con_dir_5",
+        "name": "Mrs. Anna Lyn M. Paano",
+        "title": "Level 3 Academic Coordinator",
+        "details": [
+          "Master of Arts in Nursing, AUF 2005",
+          "Bachelor of Science in Nursing, AUF 1995"
+        ]
+      },
+      {
+        "id": "con_dir_6",
+        "name": "Mr. Jerry P. Ligawen",
+        "title": "Related Learning Experience (RLE) 3 Coordinator",
+        "details": [
+          "Master in Nursing, AUF 2010",
+          "Bachelor of Science in Nursing, AUF 2006"
+        ]
+      },
+      {
+        "id": "con_dir_7",
+        "name": "Mrs. Jennie C. Junio",
+        "title": "Level 2 Academic Coordinator",
+        "details": [
+          "Master of Arts in Nursing, AUF 2005",
+          "Bachelor of Science in Nursing, Perpetual Help College, Manila 1993"
+        ]
+      },
+      {
+        "id": "con_dir_8",
+        "name": "Mrs. Brenda B. Policarpio",
+        "title": "Related Learning Experience (RLE) 2 Coordinator",
+        "details": [
+          "Master in Nursing, AUF 2006",
+          "Bachelor of Science in Nursing, SLU 2004"
+        ]
+      },
+      {
+        "id": "con_dir_9",
+        "name": "Mrs. Mary Angelica P. Bagaoisan",
+        "title": "Level 1 Academic Coordinator",
+        "details": [
+          "Master of Arts in Nursing, AUF 2005",
+          "Bachelor of Science in Nursing, AUF 1994"
+        ]
+      },
+      {
+        "id": "con_dir_10",
+        "name": "Mrs. Annabelle G. Nacpil",
+        "title": "Related Learning Experience (RLE) 1 Coordinator",
+        "details": [
+          "Master of Arts in Nursing, HAU 2009",
+          "Bachelor of Science in Nursing, AUF 2000"
+        ]
+      },
+      {
+        "id": "con_dir_11",
+        "name": "Mr. Doroteo S. Dizon",
+        "title": "Nursing Research Coordinator",
+        "details": [
+          "Master of Arts in Nursing, AUF 1996",
+          "Bachelor of Science in Nursing, AUF 1994"
+        ]
+      },
+      {
+        "id": "con_dir_12",
+        "name": "Mrs. Hydee M. Pangilinan",
+        "title": "Community Health Nursing Coordinator",
+        "details": [
+          "Master in Nursing, AUF 2009",
+          "Bachelor of Science in Nursing, AUF 2005"
+        ]
       }
     ]
   },
@@ -4367,12 +5618,13 @@
       "address": "Ground Floor, Professional Schools Building MacArthur Highway Angeles City Philippines 2009",
       "emailAlt": "sol.admissions@auf.edu.ph"
     },
-    "vision": "To be a premier law school producing competent, ethical, and socially responsible legal professionals.",
-    "mission": "To develop lawyers and legal professionals with a deep commitment to justice, human dignity, and the common good through rigorous legal education.",
+    "vision": "The AUF School of Law envisions to emerge as the center of excellence in legal education north of Metro Manila.",
+    "mission": "In keeping with Christian values and virtues, the AUF School of Law is committed to providing quality legal education that is accessible to students in the Central Luzon area; committed to the observance of the highest standard of professional conduct and competencies; and responsive to technological advances, globalization and socio-economic conditions.",
     "history": [
       "The AUF School of Law was established in response to the clamor for quality legal education in Central Luzon. The establishment of the School earned approval from the AUF Board of Trustees on August 19, 2003 during its 56th Regular Meeting presided over by Pampanga Archbishop Paciano B. Aniceto, D.D., in his capacity as Chairman of the Board. The approval was followed by immense planning and preparation that spanned three years which included the construction of the AUF Professional Schools Building, now home to the School.",
       "The Commission on Higher Education, upon the recommendation of the Technical Panel for Legal Education, resolved to grant AUF the permit to operate the School of Law on March 13, 2006. Under the leadership of Retired Supreme Court Justice Jose C. Vitug as Founding Dean and Atty. Domingo M. Navarro as Vice Dean, the School boasts of a roster of faculty members composed of jurists and distinguished law professors. The School is equipped with a modern law library, a moot court and state-of-the-art facilities which provide for a conducive teaching and learning environment.",
-      "The School of Law received a Certificate of Recognition from the Legal Education Board for its notable performance in the 2012, 2013 and 2014 Bar Examinations as certified by the Office of the Bar Confidant. It was listed as the top performing law school among those with 19 or less examinees. Today, the School of Law is consistently among the Top 10 law schools nationwide and the No. 1 in Northern and Central Luzon."
+      "The School of Law received a Certificate of Recognition from the Legal Education Board for its notable performance in the 2012, 2013 and 2014 Bar Examinations as certified by the Office of the Bar Confidant. It was listed as the top performing law school among those with 19 or less examinees.",
+      "Today, the School of Law is consistently among the Top 10 law schools nationwide and the No. 1 in Northern and Central Luzon."
     ],
     "goals": [
       "Prepare students for the practice of law;",
@@ -4474,7 +5726,8 @@
         "headTitle": "Program Chair",
         "contactEmail": null
       }
-    ]
+    ],
+    "establishedYear": "2006"
   },
   {
     "id": "som",
@@ -4497,17 +5750,17 @@
     },
     "contact": {
       "email": "som@auf.edu.ph",
-      "emailAlt": "som.admissions@auf.edu.ph",
+      "emailAlt": "admissions.aufsom@auf.edu.ph",
       "phone": "(+63-45) 625-2888 loc. 1709",
       "address": "3/F San Agustin Hall, AUF Main Campus, MacArthur Highway, Angeles City, Philippines 2009"
     },
     "vision": "The School of Medicine envisions itself as a center for quality and relevant medical education as evidenced by its programs and services recognized locally and internationally, resulting in the total satisfaction of its customers and other stakeholders around the world.",
     "mission": "To realize its vision, the School of Medicine is committed to produce quality and compassionate medical practitioners imbued with a social conscience and dedication to the service of God and humanity.",
     "history": [
-      "The Angeles University Foundation School of Medicine (AUF-SOM) was established in June 1983 by the authority of the Board of Medical Education and the Department of Education, Culture, and Sports with Dr. Rodolfo C. Dimayuga as founding dean, Dr. Presentacion C. Peralta as assistant dean and concurrently school secretary, and a faculty of 18, eight of whom boast of 20 years teaching experience. The AUF-SOM was initially housed in the AUF San Lorenzo Ruiz Building until it was gutted down by fire in 1993. This tragedy gave way to the construction of a new health sciences building which now houses the AUF-SOM office, lecture rooms and laboratories.",
-      "The AUF-SOM was solely affiliated with Jose B. Lingad Memorial Regional Hospital for the clinical training of students until the establishment of the AUF Medical Center on February 23, 1990. The 125-bed AUFMC is the only private tertiary teaching, training and research hospital in Central Luzon which serves as the base hospital of AUF medical and allied medical students. Acknowledged for their expertise and integrity, the AUF-SOM faculty play an active role in elevating the standards of Philippine medical education through their involvement as accreditors, technical panelists and board specialty examiners.",
-      "The AUF Doctor of Medicine program is the only PAASCU accredited program in Central Luzon. It was the first in the region given ISO 9001-2000 certification by TUV-SUD in 2008 and the only one north of Manila that is ISO 9001-2008 certified by TUV-SUD.",
-      "The AUF Doctor of Medicine program has produced outstanding board performance in the Philippine medical board exam, stellar performance at the Indian Medical Council Screening Test, and a 100% pass rate in the 2014 Nepal Medical Council Screening Test. As a result, an increased number of Indian students are now enrolled in the AUF BS Psychology program leading to the degree Doctor of Medicine."
+      "The Angeles University Foundation College of Medicine, which was established by the authority of the Board of Medical Education and the Department of Education, Culture, and Sports, started its operations in June 1983. The College of Medicine was the eleventh academic unit organized by the University with 150 students in 1983. Dr. Rodolfo C. Dimayuga was appointed as the first Dean, Dr. Presentacion C. Peralta as Assistant Dean, concurrently College Secretary. The College of Medicine was situated on the 3rd and 4th floor of San Lorenzo Ruiz Hall with a seating capacity of 160. In March 1985, the outpatient department was established within the university campus. In April 1987, the College of Medicine graduated 48 medical students out of the original 150 as its first graduate. In December 1994, the San Lorenzo Ruiz and San Agustin Twin Buildings were inaugurated to house the College of Medicine after the old building was gutted by fire on March 17, 1993. The Central Luzon Regional Hospital now known as Jose B. Lingad Medical Memorial Hospital (JBLMGH), a 250 bed service and training hospital for Region III, became its base hospital for clinical teaching which was approved by the Department of Health. On February 23, 1990 the St Martin de Porres Hall, a 150-bed teaching hospital owned by the University was inaugurated with former President Corazon C. Aquino as principal sponsor. It was on May 25, 1990 the hospital now known as the AUF Medical Center, opened its doors to serve the community with Dr. Rodolfo D. Dimayuga as the first Director of the hospital.",
+      "Upon approval by the Board of Trustees, an innovative curriculum utilizing problem-based learning was implemented as a teaching-learning approach in June 2000. On August 2, 2007, the Angeles University Foundation College of Medicine changed its name and officially became the Angeles University Foundation School of Medicine. After one year, in June 2008, the School of Medicine reverted back to the traditional approach but maintained the small group learning activities.",
+      "From 2001 to 2005, the College of Medicine collaborated with the University of Santo Tomas to strengthen its research capabilities through a grant awarded by the Philippine Council for Health Research and Development. In November 2005, the AUF College of Medicine spearheaded the development of the Regional Health Research Agenda (RUHRA) for Region III. This was participated by Institutions of Higher Learning in the region, Government and Non-government Agencies and Professional Societies funded by the Philippine Council for Health Research and Development (PCHRD) . Recognizing its role in research and community extension, the School of Medicine conducted several research projects on Tuberculosis. It also became the training center for Physicians on TB DOTS in Angeles City which was funded by the USAID in July 2004 through the “The Master TB Educator Award”. The School of Medicine established the first Institutional Ethics Review Board in Central Luzon in 2007. In March 2010, the AUF-School of Medicine held its first Research Colloquium to provide a venue for student research. This activity paved the way for student research being presented in international and national fora.",
+      "The Angeles University Foundation School of Medicine was certified by TUV SUD ISO 9001: 2000 on February 18, 2009. It was granted Level 3 PAASCU Accreditation by the Federation of Accrediting Agencies of the Philippines (FAAP) on January 20, 2020. It also received several recognition from the Professional Regulation Commission as one of the top performing medical schools nationwide.The Angeles University Foundation School of Medicine adheres to its quality policy of continual improvement in its programs, structures, systems and processes to achieve its vision and mission of providing quality medical education."
     ],
     "goals": [
       "Prepare students to practise medicine in the service of God and humanity;",
@@ -4575,7 +5828,8 @@
         "headTitle": "Program Chair",
         "contactEmail": null
       }
-    ]
+    ],
+    "establishedYear": "1983"
   },
   {
     "id": "gs",

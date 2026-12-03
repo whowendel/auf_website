@@ -1,5 +1,19 @@
 # Activity Log
 
+## 2026-12-03 - Pre-launch security fixes
+
+Commits 33a6fd9..23a9047 on tqm-part1 (not pushed).
+
+- `package.json`, `package-lock.json`: `npm audit fix`, Prisma packages aligned at 7.10.1, unused Tiptap removed, version floors raised to the patched versions.
+- `src/config/build.ts`, `src/server/auth/auth.ts`: 2601-next hardcoded fallback key removed, provider disabled without DEV_ACCESS_KEY; lockout via new `src/lib/rate-limit.ts` (in-memory, single instance only).
+- `docker-compose.prod.yml`: passes DEV_ACCESS_KEY to the web container.
+- `prisma/seed.ts`: requires SEED_PASSWORD (12+ chars).
+- `src/server/services/posts.ts`: admin list scope spread last; college tags filtered by `isValidCollegeId`. `src/server/validators/post.ts`: cover URL must be http(s).
+- `next.config.ts`: CSP header (base-uri, object-src, frame-ancestors only).
+- `.gitignore`: `*.dump`, `*.sql.gz`, `.claude/settings.local.json`; dump and settings removed from the index.
+- Verified: typecheck clean, build passes, lint has no new errors (8 errors already in untouched files), production smoke test (headers, admin redirect, old key rejected, lockout), dev render of all public pages.
+- Still open (manual): rewrite git history to remove the dump, reset the 13 leaked accounts, rotate NEXTAUTH_SECRET, set DEV_ACCESS_KEY, strong DB passwords, NEXTAUTH_URL, keep port 3000 behind TLS.
+
 ## 2026-11-03 - Student Discipline Handbook download & Academic Scholarships copy update
 
 - `src/data/student-services.json`:
