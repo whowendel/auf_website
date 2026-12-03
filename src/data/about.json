@@ -136,7 +136,7 @@
       { "id": "bot-12", "name": "ATTY. AGUSTIN L. ANGELES", "role": "Corporate Secretary" }
     ],
     "administration": [
-      { "id": "adm-1", "name": "Dr. Joseph Emmanuel L. Angeles", "role": "University President" },
+      { "id": "adm-1", "name": "Joseph Emmanuel L. Angeles", "role": "University President" },
       { "id": "adm-2", "name": "Dr. Olga Angelinetta P. Tulabut", "role": "Vice President for Academic Affairs" },
       { "id": "adm-3", "name": "Dr. Annalyn T. Navarro", "role": "Vice President for Research and Innovation" },
       { "id": "adm-4", "name": "Dr. Maria Loreto A. Canlas", "role": "Vice President for Finance" },

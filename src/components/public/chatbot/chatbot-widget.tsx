@@ -45,7 +45,7 @@ const QA: { keywords: string[]; answer: string }[] = [
   {
     keywords: ["contact", "reach", "phone", "email", "call", "inquir"],
     answer:
-      "📞 Phone: +63 (045) 888-8691\n📧 Email: info@auf.edu.ph\n📧 Admissions: admissions@auf.edu.ph\n📧 Registrar: registrar@auf.edu.ph\n📍 Address: MacArthur Highway, Angeles City, Pampanga 2009\n\nOffice hours: Monday–Friday, 8:00 AM – 5:00 PM",
+      "📞 Phone: (+63-45) 625-2888\n📧 Email: universityrelations@auf.edu.ph\n📧 Admissions: admissions@auf.edu.ph\n📧 Registrar: registrar@auf.edu.ph\n📍 Address: MacArthur Highway, Angeles City, Pampanga 2009\n\nOffice hours: Monday–Friday, 8:00 AM – 5:00 PM",
   },
   {
     keywords: ["accreditation", "ched", "paascu", "faap", "iso", "autonomous", "accredited", "ranking"],
@@ -55,7 +55,7 @@ const QA: { keywords: string[]; answer: string }[] = [
   {
     keywords: ["president", "chancellor", "rector", "administration", "leader", "head"],
     answer:
-      "For the current university president and administration details, please visit the About AUF section on our website or contact the Office of the President at info@auf.edu.ph.",
+      "For the current university president and administration details, please visit the About AUF section on our website or contact the Office of the President at universityrelations@auf.edu.ph.",
   },
   {
     keywords: ["myau", "my au", "portal", "student portal", "lms", "online"],
@@ -75,7 +75,7 @@ const QA: { keywords: string[]; answer: string }[] = [
   {
     keywords: ["dormitory", "dorm", "housing", "accommodation", "boarding"],
     answer:
-      "AUF provides on-campus dormitory facilities for students. For availability and rates, contact the Student Affairs Office at info@auf.edu.ph or visit the campus directly.",
+      "AUF provides on-campus dormitory facilities for students. For availability and rates, contact the Student Affairs Office at universityrelations@auf.edu.ph or visit the campus directly.",
   },
   {
     keywords: ["calendar", "schedule", "semester", "term", "enrollment period", "academic year"],
@@ -132,7 +132,7 @@ function getAnswer(query: string): string {
       return item.answer;
     }
   }
-  return "I'm sorry, I don't have specific information on that. If you want to talk to a human, please message our support team on our Facebook page:\n www.facebook.com/aufconnect/\n\nFor detailed inquiries, you can also contact us directly:\n📧 info@auf.edu.ph\n📞 +63 (045) 888-8691\n\nOur staff will be happy to assist you during office hours (Mon–Fri, 8 AM–5 PM).";
+  return "I'm sorry, I don't have specific information on that. If you want to talk to a human, please message our support team on our Facebook page:\n www.facebook.com/aufconnect/\n\nFor detailed inquiries, you can also contact us directly:\n📧 universityrelations@auf.edu.ph\n📞 (+63-45) 625-2888\n\nOur staff will be happy to assist you during office hours (Mon–Fri, 8 AM–5 PM).";
 }
 
 // ─── Types ────────────────────────────────────────────────────────────
