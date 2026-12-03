@@ -129,6 +129,7 @@ export function MicrositeHeader({ college }: { college: College }) {
                     src={college.mascotLogoWithTextUrl}
                     alt={`${college.shortName} ${college.mascotName ?? "logo"}`}
                     fill
+                    sizes="(min-width: 768px) 112px, 96px"
                     className="object-contain drop-shadow-lg p-2"
                     priority
                   />

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { getCollegeBySlug } from "@/data/colleges";
 import { listPublishedPostsForCollege } from "@/server/services/posts";
@@ -31,8 +31,12 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: college.name,
     description: college.description,
-    themeColor: college.brandColor,
   };
+}
+
+export async function generateViewport({ params }: Params): Promise<Viewport> {
+  const { slug } = await params;
+  return { themeColor: getCollegeBySlug(slug)?.brandColor };
 }
 
 export default async function CollegeMicrositePage({ params }: Params) {
