@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
-// Baseline hardening headers. A CSP is intentionally not set here (needs an inline-script audit first).
+// Baseline hardening headers; the CSP only sets directives that cannot block scripts, styles, images or embeds.
 const securityHeaders = [
+  { key: "Content-Security-Policy", value: "base-uri 'self'; object-src 'none'; frame-ancestors 'self'" },
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
