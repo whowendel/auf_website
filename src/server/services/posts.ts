@@ -17,6 +17,7 @@ import {
 import { isValidCollegeId } from "@/data/colleges";
 import { ForbiddenError } from "@/server/auth/session";
 import { toSlug, asSdgNumbers } from "@/lib/utils";
+import { availableImageUrl } from "@/lib/legacy-images";
 import {
   postCreateSchema,
   postUpdateSchema,
@@ -31,8 +32,9 @@ import { audit } from "./audit";
 
 // Coerce the JSON `sdgs` column back to a number[] so UI consumers keep a
 // stable `number[]` type (MySQL stores it as JSON, typed JsonValue by Prisma).
-function withSdgNumbers<T extends { sdgs: Prisma.JsonValue }>(post: T) {
-  return { ...post, sdgs: asSdgNumbers(post.sdgs) };
+// Legacy covers whose files are not uploaded yet are hidden so cards show their placeholder.
+function withSdgNumbers<T extends { sdgs: Prisma.JsonValue; coverImageUrl: string | null }>(post: T) {
+  return { ...post, sdgs: asSdgNumbers(post.sdgs), coverImageUrl: availableImageUrl(post.coverImageUrl) };
 }
 
 export async function listPublishedPostsForCollege(
