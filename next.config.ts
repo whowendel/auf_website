@@ -15,7 +15,12 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: { qualities: [75, 90] },
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    const noIndex = [{ key: "X-Robots-Tag", value: "noindex, nofollow" }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // Keep the admin panel and sign-in surfaces out of search engines.
+      ...["/admin/:path*", "/login", "/2601-next"].map((source) => ({ source, headers: noIndex })),
+    ];
   },
 };
 

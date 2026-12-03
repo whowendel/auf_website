@@ -61,7 +61,7 @@ export default async function AuditPage({
   const limit = 50;
   const offset = (page - 1) * limit;
 
-  const { rows, total } = await listAuditLogs({ limit, offset });
+  const { rows, total } = await listAuditLogs(actor, { limit, offset });
   const totalPages = Math.ceil(total / limit);
 
   return (

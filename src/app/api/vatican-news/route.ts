@@ -5,7 +5,7 @@ const YT_ID = /^[A-Za-z0-9_-]{11}$/;
 const isVaticanLink = (u: string) => {
   try {
     const url = new URL(u);
-    return url.protocol === "https:" && url.hostname.endsWith("vaticannews.va");
+    return url.protocol === "https:" && (url.hostname === "vaticannews.va" || url.hostname.endsWith(".vaticannews.va"));
   } catch {
     return false;
   }

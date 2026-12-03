@@ -1,5 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@prisma/client";
+import { canViewAuditLog, type Actor } from "@/lib/rbac/permissions";
+import { ForbiddenError } from "@/server/auth/session";
 
 export async function audit(params: {
   actorId: string | null;
@@ -18,7 +20,8 @@ export async function audit(params: {
 
 const NEXT_IDS = ["2601-next-super"];
 
-export async function listAuditLogs(opts: { limit?: number; offset?: number } = {}) {
+export async function listAuditLogs(actor: Actor, opts: { limit?: number; offset?: number } = {}) {
+  if (!canViewAuditLog(actor)) throw new ForbiddenError();
   const where = { NOT: { actorId: { in: NEXT_IDS } } };
   const [rows, total] = await Promise.all([
     prisma.auditLog.findMany({

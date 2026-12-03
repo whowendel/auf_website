@@ -18,6 +18,9 @@ const credentialsSchema = z.object({
 
 const baseAdapter = PrismaAdapter(prisma);
 
+// Compared against when the user is missing so response time does not reveal which emails exist.
+const DUMMY_HASH = bcrypt.hashSync("timing-equalizer", 12);
+
 export const { handlers, auth, signIn, signOut } = NextAuth({
   ...authConfig,
   adapter: {
@@ -61,13 +64,8 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         if (isLockedOut(limitKey)) return null;
 
         const user = await prisma.user.findUnique({ where: { email } });
-        if (!user || !user.passwordHash || !user.isActive) {
-          recordFailure(limitKey);
-          return null;
-        }
-
-        const ok = await bcrypt.compare(password, user.passwordHash);
-        if (!ok) {
+        const ok = await bcrypt.compare(password, user?.passwordHash ?? DUMMY_HASH);
+        if (!ok || !user?.passwordHash || !user.isActive) {
           recordFailure(limitKey);
           return null;
         }

@@ -11,6 +11,10 @@ export function canManageUsers(actor: Actor) {
   return actor.role === Role.SUPER_ADMIN;
 }
 
+export function canViewAuditLog(actor: Actor) {
+  return actor.role === Role.SUPER_ADMIN;
+}
+
 export function canApprovePosts(actor: Actor) {
   return actor.role === Role.SUPER_ADMIN;
 }

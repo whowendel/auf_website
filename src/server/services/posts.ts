@@ -286,6 +286,9 @@ export async function updatePost(actor: Actor, input: PostUpdateInput) {
     data.status = actor.role === Role.SUPER_ADMIN
       ? PostStatus.DRAFT
       : PostStatus.PENDING_REVIEW;
+  } else if (existing.status === PostStatus.APPROVED && actor.role !== Role.SUPER_ADMIN) {
+    // Approval covers the reviewed content only, so a college edit needs a fresh review.
+    data.status = PostStatus.PENDING_REVIEW;
   }
   if (rest.title !== undefined) data.title = rest.title;
   if (rest.excerpt !== undefined) data.excerpt = rest.excerpt;
