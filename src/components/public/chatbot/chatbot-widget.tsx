@@ -186,7 +186,7 @@ function Bubble({ msg }: { msg: Message }) {
         </div>
       )}
       <div
-        className={`max-w-[80%] rounded-2xl px-3.5 py-2.5 text-sm leading-relaxed ${
+        className={`min-w-0 max-w-[85%] rounded-2xl px-3.5 py-2.5 text-sm leading-relaxed [overflow-wrap:anywhere] ${
           isUser
             ? "rounded-tr-sm bg-[var(--auf-navy)] text-white"
             : "rounded-tl-sm bg-white text-[var(--auf-text)] shadow-sm border border-[var(--auf-border)]"
