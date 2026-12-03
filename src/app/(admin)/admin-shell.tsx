@@ -115,7 +115,7 @@ export function AdminShell({
       {/* ── Great Dane mascot — bottom-right watermark ───────────── */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/assets/great-dane.png"
+        src="/assets/great-dane.webp"
         alt=""
         aria-hidden
         className="pointer-events-none fixed bottom-0 right-0 w-56 select-none"

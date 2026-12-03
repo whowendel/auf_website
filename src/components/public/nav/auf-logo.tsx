@@ -24,7 +24,7 @@ export function AufLogo({
         <>
         <div className={`relative shrink-0 ${logoSizeClassName}`.trim()}>
             <Image
-            src="/assets/auf-logo-only.png"
+            src="/assets/auf-logo-only.webp"
             alt="Angeles University Foundation logo"
             sizes="64px"
             fill

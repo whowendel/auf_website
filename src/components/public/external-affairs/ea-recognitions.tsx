@@ -132,7 +132,7 @@ export function EaRecognitions({ recognitions }: { recognitions: ExternalAffairs
           <div className="flex items-center gap-4 md:gap-6 mb-6">
             <div className="relative h-20 w-32 md:h-24 md:w-44 shrink-0 flex items-center justify-center bg-white p-1.5 rounded-lg border border-auf-border shadow-sm">
               <Image
-                src="/assets/intl_recog/THE Sustainability Impact Ratings 2026 cmyk logo_COL.jpg"
+                src="/assets/intl_recog/THE Sustainability Impact Ratings 2026 cmyk logo_COL.webp"
                 alt="Times Higher Education Impact Rankings Logo"
                 fill
                 className="object-contain p-1"

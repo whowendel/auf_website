@@ -59,7 +59,7 @@ export function SplashScreen() {
             className="relative h-20 w-20 md:h-24 md:w-24"
           >
             <Image
-              src="/assets/auf-logo-only.png"
+              src="/assets/auf-logo-only.webp"
               alt="AUF"
               fill
               priority

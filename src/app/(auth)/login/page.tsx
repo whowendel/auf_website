@@ -20,7 +20,7 @@ export default async function LoginPage() {
         <div className="flex items-center gap-3">
           <div className="relative h-9 w-9 shrink-0">
             <Image
-              src="/assets/auf-logo-only.png"
+              src="/assets/auf-logo-only.webp"
               alt="AUF"
               fill
               className="object-contain"

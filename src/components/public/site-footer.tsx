@@ -48,7 +48,7 @@ export function SiteFooter() {
                 className="relative h-16 w-16 shrink-0"
               >
                 <Image
-                  src="/assets/auf-data-privacy-seal.png"
+                  src="/assets/auf-data-privacy-seal.webp"
                   alt="National Privacy Commission Seal of Registration"
                   fill
                   className="object-contain"

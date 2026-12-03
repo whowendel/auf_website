@@ -182,7 +182,7 @@ function Bubble({ msg }: { msg: Message }) {
     >
       {!isUser && (
         <div className="relative mt-0.5 h-7 w-7 shrink-0 overflow-hidden rounded-full border border-white/10 bg-[var(--auf-navy)]">
-          <Image src="/assets/great-dane.png" alt="AUF" fill className="object-contain p-0.5" sizes="28px" />
+          <Image src="/assets/great-dane.webp" alt="AUF" fill className="object-contain p-0.5" sizes="28px" />
         </div>
       )}
       <div
@@ -249,7 +249,7 @@ function ChatPanel({ onClose }: { onClose: () => void }) {
       {/* Header */}
       <div className="flex items-center gap-3 bg-[var(--auf-navy)] px-4 py-3">
         <div className="relative h-8 w-8 shrink-0 overflow-hidden rounded-full bg-white/10 border border-white/15">
-          <Image src="/assets/great-dane.png" alt="AUF" fill className="object-contain p-0.5" sizes="32px" />
+          <Image src="/assets/great-dane.webp" alt="AUF" fill className="object-contain p-0.5" sizes="32px" />
         </div>
         <div className="flex-1 min-w-0">
           <p className="text-xs font-bold text-white">AUF Assistant</p>
@@ -276,7 +276,7 @@ function ChatPanel({ onClose }: { onClose: () => void }) {
             className="flex items-center gap-2"
           >
             <div className="relative h-7 w-7 shrink-0 overflow-hidden rounded-full border border-white/10 bg-[var(--auf-navy)]">
-              <Image src="/assets/great-dane.png" alt="" fill className="object-contain p-0.5" sizes="28px" />
+              <Image src="/assets/great-dane.webp" alt="" fill className="object-contain p-0.5" sizes="28px" />
             </div>
             <div className="flex items-center gap-1 rounded-2xl rounded-tl-sm bg-white border border-[var(--auf-border)] px-3.5 py-2.5 shadow-sm">
               {[0, 0.18, 0.36].map((delay) => (
@@ -435,7 +435,7 @@ export function ChatbotWidget() {
                 className="relative h-14 w-14"
               >
                 <Image
-                  src="/assets/great-dane.png"
+                  src="/assets/great-dane.webp"
                   alt="Close chat"
                   fill
                   className="object-contain bg-white border border-blue-500 rounded-full"
@@ -458,7 +458,7 @@ export function ChatbotWidget() {
                 className="relative h-16 w-16 sm:h-18 sm:w-18"
               >
                 <Image
-                  src="/assets/great-dane.png"
+                  src="/assets/great-dane.webp"
                   alt="Talk with GD"
                   fill
                   className="object-contain bg-white border border-navy rounded-full"

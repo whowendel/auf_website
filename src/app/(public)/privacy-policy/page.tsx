@@ -89,7 +89,7 @@ export default function PrivacyPolicyPage() {
                 className="relative h-20 w-20 shrink-0"
               >
                 <Image
-                  src="/assets/auf-data-privacy-seal.png"
+                  src="/assets/auf-data-privacy-seal.webp"
                   alt="National Privacy Commission Seal of Registration"
                   fill
                   className="object-contain"

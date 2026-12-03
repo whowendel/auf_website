@@ -23,7 +23,7 @@ export function CtaSection() {
         className="pointer-events-none absolute -left-6 bottom-0 h-40 w-40 opacity-[0.06] md:h-56 md:w-56 lg:h-72 lg:w-72"
       >
         <Image
-          src="/assets/auf-logo-only.png"
+          src="/assets/auf-logo-only.webp"
           alt=""
           fill
           className="object-contain"
@@ -75,7 +75,7 @@ export function CtaSection() {
             />
             <div className="absolute bottom-0 left-1/2 h-80 w-80 -translate-x-1/2 md:h-[26rem] md:w-[26rem] lg:left-auto lg:right-0 lg:translate-x-0 lg:h-[32rem] lg:w-[32rem]">
               <Image
-                src="/assets/great-dane.png"
+                src="/assets/great-dane.webp"
                 alt="AUF Great Dane mascot"
                 fill
                 className="object-contain"

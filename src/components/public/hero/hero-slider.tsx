@@ -16,7 +16,7 @@ type Slide = {
 
 const SLIDES: Slide[] = [
   {
-    src: "/slider/11.jpg",
+    src: "/slider/11.webp",
     alt: "AUF Campus",
     eyebrow: "Angeles University Foundation",
     headline: "Forming Truly Excellent Professionals",
@@ -24,7 +24,7 @@ const SLIDES: Slide[] = [
     cta: { label: "Explore AUF", href: "/about#history" },
   },
   {
-    src: "/slider/12.jpg",
+    src: "/slider/12.webp",
     alt: "AUF Students",
     eyebrow: "Admissions Open",
     headline: "Begin Your Journey Here",
@@ -32,7 +32,7 @@ const SLIDES: Slide[] = [
     cta: { label: "How to Apply", href: "/admissions#application-guide" },
   },
   {
-    src: "/slider/2.jpg",
+    src: "/slider/2.webp",
     alt: "AUF Academics",
     eyebrow: "8 Colleges · 30+ Programs",
     headline: "Find Your Academic Path",
@@ -40,7 +40,7 @@ const SLIDES: Slide[] = [
     cta: { label: "Browse Programs", href: "#colleges" },
   },
   {
-    src: "/slider/7.jpg",
+    src: "/slider/7.webp",
     alt: "AUF Campus Life",
     eyebrow: "Campus Life",
     headline: "A Community That Grows Together",
@@ -48,7 +48,7 @@ const SLIDES: Slide[] = [
     cta: { label: "Student Life", href: "/student-services#student-affairs" },
   },
   {
-    src: "/slider/9.jpg",
+    src: "/slider/9.webp",
     alt: "AUF Research",
     eyebrow: "Research & Innovation",
     headline: "Knowledge for the Nation",

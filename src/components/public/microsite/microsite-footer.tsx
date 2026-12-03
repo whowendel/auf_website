@@ -12,7 +12,7 @@ export function MicrositeFooter({ college }: { college: College }) {
           <div className="flex items-center gap-3">
             <div className="relative h-8 w-8 shrink-0">
               <Image
-                src="/assets/auf-logo-only.png"
+                src="/assets/auf-logo-only.webp"
                 alt="AUF"
                 fill
                 className="object-contain"

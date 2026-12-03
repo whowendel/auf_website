@@ -6,7 +6,7 @@ import { getSdg } from "@/data/sdgs";
 
 type Post = Awaited<ReturnType<typeof listPublishedUniversityPosts>>[number];
 
-const FALLBACK_COVER = "/assets/auf-logo-only.png";
+const FALLBACK_COVER = "/assets/auf-logo-only.webp";
 
 const TYPE_BADGE: Record<string, string> = {
   NEWS:         "bg-blue-50/80 text-blue-700",

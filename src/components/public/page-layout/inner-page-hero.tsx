@@ -42,7 +42,7 @@ export function InnerPageHero({
         className="pointer-events-none absolute right-12 top-1/2 -translate-y-1/2 h-48 w-48 opacity-[0.1] md:h-72 md:w-72"
       >
         <Image
-          src="/assets/auf-logo-only.png"
+          src="/assets/auf-logo-only.webp"
           alt=""
           fill
           className="object-contain"

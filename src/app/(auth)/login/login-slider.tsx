@@ -4,10 +4,10 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 
 const SLIDES = [
-  { src: "/slider/7.jpg",  caption: "Shaping Leaders" },
-  { src: "/slider/9.jpg", caption: "Advancing Knowledge" },
-  { src: "/slider/11.jpg",  caption: "Serving Humanity" },
-  { src: "/slider/12.jpg",  caption: "Be An Angelenean" },
+  { src: "/slider/7.webp",  caption: "Shaping Leaders" },
+  { src: "/slider/9.webp", caption: "Advancing Knowledge" },
+  { src: "/slider/11.webp",  caption: "Serving Humanity" },
+  { src: "/slider/12.webp",  caption: "Be An Angelenean" },
 ];
 
 export function LoginSlider() {

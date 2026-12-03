@@ -148,7 +148,7 @@ export function AccreditationsSection() {
                   {r.name.includes("THE") && (
                     <div className="relative h-12 w-24 shrink-0 flex items-center justify-center bg-white p-1 rounded shadow-sm overflow-hidden">
                       <Image
-                        src="/assets/intl_recog/THE Sustainability Impact Ratings 2026 cmyk logo_COL.jpg"
+                        src="/assets/intl_recog/THE Sustainability Impact Ratings 2026 cmyk logo_COL.webp"
                         alt="THE Logo"
                         fill
                         className="object-contain p-0.5"
