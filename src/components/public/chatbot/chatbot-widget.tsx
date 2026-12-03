@@ -294,13 +294,13 @@ function ChatPanel({ onClose }: { onClose: () => void }) {
       </div>
 
       {/* Quick replies */}
-      <div className="flex max-h-[72px] flex-wrap gap-1.5 overflow-y-auto border-t border-[var(--auf-border)] px-4 py-2">
+      <div className="flex flex-wrap gap-1.5 border-t border-[var(--auf-border)] px-4 py-2">
           {QUICK_REPLIES.map((q) => (
             <button
               key={q}
               type="button"
               onClick={() => send(q)}
-              className="rounded-full border border-[var(--auf-navy)]/15 bg-white px-2.5 py-0.5text-[11px] font-medium text-[var(--auf-navy)] transition-colors hover:border-[var(--auf-navy)] hover:bg-[var(--auf-navy)] hover:text-white"
+              className="rounded-full border border-[var(--auf-navy)]/15 bg-white px-3 py-1 text-[11px] font-medium text-[var(--auf-navy)] transition-colors hover:border-[var(--auf-navy)] hover:bg-[var(--auf-navy)] hover:text-white"
             >
               {q}
             </button>
