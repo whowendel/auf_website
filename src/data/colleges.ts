@@ -21,6 +21,8 @@ export type Program = {
     bullets?: string[];
   }[];
   category?: string;          // groups programs under a heading, e.g. "Health Sciences Programs"
+  curriculumSummary?: string; // short paragraph shown under the curriculum highlights
+  admissionsUrl?: string;     // external link to the program admissions process
 };
 
 // ─── Optional microsite section data ──────────────────────────────────
@@ -165,6 +167,14 @@ export type Faculty = {
   roster: string[];
 };
 
+// ─── Leadership / directory entry (dean, assistant dean, coordinators) ──
+export type DirectoryEntry = {
+  id: string;
+  name: string;
+  title: string;
+  details?: string[];         // bio paragraphs or degree lines
+};
+
 // ─── Main College record ──────────────────────────────────────────────
 export type College = {
   id: string;
@@ -185,7 +195,9 @@ export type College = {
   vision: string;
   mission: string;
   programs: Program[];
-  history?: string | string[];
+  history?: string | string[];   // entries starting with "## " render as sub-headings
+  establishedYear?: string;      // "Part of AUF since" (defaults to 1962)
+  directory?: DirectoryEntry[];
   deanHistory?: { name: string; years: string }[];
   // ─── Optional microsite sections (conditional rendering) ──────────
   goals?: string[];

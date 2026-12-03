@@ -11,6 +11,7 @@ import { MicrositePrograms } from "@/components/public/microsite/microsite-progr
 import { MicrositeCurriculum } from "@/components/public/microsite/microsite-curriculum";
 import { MicrositeAdmissions } from "@/components/public/microsite/microsite-admissions";
 import { MicrositeOrgs } from "@/components/public/microsite/microsite-orgs";
+import { MicrositeDirectory } from "@/components/public/microsite/microsite-directory";
 import { MicrositeFaculty } from "@/components/public/microsite/microsite-faculty";
 import { MicrositeActivities } from "@/components/public/microsite/microsite-activities";
 import { MicrositeAffiliations } from "@/components/public/microsite/microsite-affiliations";
@@ -64,6 +65,7 @@ export default async function CollegeMicrositePage({ params }: Params) {
       <MicrositeCurriculum college={college} />
       <MicrositeAdmissions college={college} />
       <MicrositeOrgs college={college} />
+      <MicrositeDirectory college={college} />
       <MicrositeFaculty college={college} />
       <MicrositeActivities college={college} />
       <MicrositeAffiliations college={college} />

@@ -173,7 +173,7 @@ export function MicrositeHeader({ college }: { college: College }) {
             <div className="flex shrink-0 flex-wrap gap-3 lg:flex-col lg:items-end">
               {[
                 { label: "Programs offered", value: String(college.programs.length) },
-                { label: "Part of AUF since", value: "1962" },
+                { label: "Part of AUF since", value: college.establishedYear ?? "1962" },
               ].map((s) => (
                 <div
                   key={s.label}

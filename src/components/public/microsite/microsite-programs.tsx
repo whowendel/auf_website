@@ -27,7 +27,8 @@ function ProgramCard({
     program.curriculum?.length ||
     program.careers?.length ||
     program.admissionRequirements?.length ||
-    program.specializations?.length
+    program.specializations?.length ||
+    program.admissionsUrl
   );
 
   return (
@@ -129,6 +130,12 @@ function ProgramCard({
                 </div>
               )}
 
+              {program.curriculumSummary && (
+                <p className="text-sm leading-relaxed text-[var(--auf-text)] md:text-base">
+                  {program.curriculumSummary}
+                </p>
+              )}
+
               {program.specializations && program.specializations.length > 0 && (
                 <div>
                   <p
@@ -173,6 +180,18 @@ function ProgramCard({
                     ))}
                   </div>
                 </div>
+              )}
+
+              {program.admissionsUrl && (
+                <a
+                  href={program.admissionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block text-sm font-semibold underline underline-offset-4"
+                  style={{ color: brandColor }}
+                >
+                  View the admissions process
+                </a>
               )}
 
               {program.admissionRequirements && program.admissionRequirements.length > 0 && (
