@@ -390,9 +390,10 @@ function SubPanel({
                     <li key={ii}>
                       <Link
                         href={item.href}
-                        onClick={onClose}
                         className="group block py-1"
-                        {...(item.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                        {...(item.href.startsWith("http") || item.href.startsWith("/c/")
+                          ? { target: "_blank", rel: "noopener noreferrer" }
+                          : { onClick: onClose })}
                       >
                         <span className={`block text-[13px] font-medium transition-colors ${t.subText} ${t.subHover}`}>
                           {item.label}
