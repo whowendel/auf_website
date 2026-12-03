@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUF - Launching Soon</title>
+<meta name="robots" content="noindex">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; display: grid; align-items: center; overflow: hidden; position: relative;
+    font-family: system-ui, sans-serif; color: #fff;
+    background: radial-gradient(circle at 75% 45%, #1b50a7, #0d2a5e 70%); }
+  .dane { position: absolute; right: 2%; bottom: 0; max-height: 88vh; max-width: 40vw; z-index: 1;
+    filter: drop-shadow(0 0 60px rgba(242,195,0,.35)); }
+  main { position: relative; z-index: 2; width: min(1100px, 92%); margin: 0 auto; padding: 32px 0; }
+  .logo { height: 52px; margin-bottom: 28px; }
+  h1 { font: 900 clamp(22px,3vw,34px) system-ui; text-transform: uppercase; letter-spacing: .06em; }
+  h1 em { color: #F2C300; font-style: normal; }
+  .t { display: flex; gap: clamp(16px,3vw,40px); margin-top: 24px; flex-wrap: wrap; }
+  .t div { min-width: clamp(110px,16vw,210px); padding: 20px 12px 14px; text-align: center;
+    background: rgba(255,255,255,.08); border: 1px solid #C9A227; border-radius: 8px; }
+  .t b { display: block; font: 900 clamp(56px,10vw,130px)/1 system-ui; color: #F2C300; font-variant-numeric: tabular-nums; }
+  .t small { display: block; margin-top: 10px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #cfd9ee; }
+  .live { display: none; }
+  .live a { display: inline-block; margin-top: 24px; padding: 16px 36px; background: #F2C300; color: #0d2a5e;
+    font-weight: 800; border-radius: 8px; text-decoration: none; }
+  .is-live .wait { display: none; } .is-live .live { display: block; }
+  @media (max-width: 760px) {
+    body { align-items: start; } .dane { max-width: 70vw; opacity: .35; right: -10%; }
+    main { text-align: center; } .t { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<img class="dane" src="/countdown/assets/great-dane.png" alt="AUF Great Dane mascot">
+<main>
+  <img class="logo" src="/countdown/assets/auf-logo-with-text.png" alt="Angeles University Foundation">
+  <div class="wait">
+    <h1>Something special is about to unfold</h1>
+    <div class="t" id="t"></div>
+  </div>
+</main>
+<script>
+  const TARGET = new Date("2026-12-04T08:00:00+08:00");
+  const units = [["Hours", 36e5], ["Minutes", 6e4], ["Seconds", 1e3]];
+  let offset = 0; // server time minus device time, ms
+
+  function tick() {
+    let ms = Math.max(0, TARGET - (Date.now() + offset));
+    if (ms === 0 && !window.done) { window.done = 1; setTimeout(() => location.reload(), 2000); } // middleware stops serving this page at the target
+    document.getElementById("t").innerHTML = units.map(([l, u]) => {
+      const v = Math.floor(ms / u); ms %= u;
+      return `<div><b>${String(v).padStart(2, "0")}</b><small>${l}</small></div>`;
+    }).join("");
+  }
+
+  // Sync to the host's Date header; on failure the device clock is used.
+  fetch(location.href, { method: "HEAD", cache: "no-store" })
+    .then(r => { offset = new Date(r.headers.get("Date")) - Date.now() || 0; })
+    .catch(() => {})
+    .finally(() => { tick(); setInterval(tick, 1000); });
+</script>
+</body>
+</html>
