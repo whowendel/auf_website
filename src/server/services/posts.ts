@@ -154,7 +154,6 @@ export async function listPostsForAdmin(
 
   return prisma.post.findMany({
     where: {
-      ...scope,
       ...(filters.status
         ? { status: filters.status }
         : { status: { not: PostStatus.ARCHIVED } }),
@@ -165,6 +164,8 @@ export async function listPostsForAdmin(
       // MySQL's utf8mb4_unicode_ci collation is case-insensitive by default,
       // so no Postgres-style `mode: "insensitive"` is needed here.
       ...(filters.search ? { title: { contains: filters.search } } : {}),
+      // Spread last so a caller-supplied collegeId filter can never widen a college actor's scope.
+      ...scope,
     },
     orderBy: { updatedAt: "desc" },
     take: 100,
@@ -225,7 +226,7 @@ export async function createPost(actor: Actor, input: PostCreateInput) {
   const slug = await ensureUniqueSlug(baseSlug, data.originCollegeId);
 
   // Always self-tag origin college so the college feed query stays simple.
-  const tagIds = new Set(data.collegeTagIds);
+  const tagIds = new Set(data.collegeTagIds.filter(isValidCollegeId));
   if (data.originCollegeId) tagIds.add(data.originCollegeId);
 
   const post = await prisma.post.create({
@@ -315,7 +316,7 @@ export async function updatePost(actor: Actor, input: PostUpdateInput) {
     const u = await tx.post.update({ where: { id }, data });
 
     if (rest.collegeTagIds !== undefined) {
-      const tagIds = new Set(rest.collegeTagIds);
+      const tagIds = new Set(rest.collegeTagIds.filter(isValidCollegeId));
       if (existing.originCollegeId) tagIds.add(existing.originCollegeId);
       await tx.postCollegeTag.deleteMany({ where: { postId: id } });
       await tx.postCollegeTag.createMany({
