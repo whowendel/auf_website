@@ -24,7 +24,11 @@ const dbUrl = getDbUrl(process.env.DATABASE_URL || "");
 const adapter = new PrismaMariaDb(dbUrl);
 const prisma = new PrismaClient({ adapter });
 
-const SEED_PASSWORD = process.env.SEED_PASSWORD ?? "password";
+const SEED_PASSWORD = process.env.SEED_PASSWORD ?? "";
+if (SEED_PASSWORD.length < 12) {
+  console.error("SEED_PASSWORD must be set to at least 12 characters; refusing to seed default credentials.");
+  process.exit(1);
+}
 
 const emptyDoc = {
   type: "doc",

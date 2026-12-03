@@ -62,7 +62,18 @@ export function MicrositeIdentity({ college }: { college: College }) {
             </h3>
             <div className="mt-6 space-y-4 text-sm leading-relaxed text-[var(--auf-text)] md:text-base">
               {Array.isArray(college.history) ? (
-                college.history.map((p, idx) => <p key={idx}>{p}</p>)
+                college.history.map((p, idx) =>
+                  p.startsWith("## ") ? (
+                    <h4
+                      key={idx}
+                      className="pt-4 font-display text-lg font-medium text-[var(--auf-navy)]"
+                    >
+                      {p.slice(3)}
+                    </h4>
+                  ) : (
+                    <p key={idx}>{p}</p>
+                  ),
+                )
               ) : (
                 <p>{college.history}</p>
               )}

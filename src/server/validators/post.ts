@@ -16,7 +16,7 @@ export const postCreateSchema = z.object({
   excerpt: z.string().max(500).optional().nullable(),
   content: tiptapDoc,
   contentText: z.string().optional().nullable(),
-  coverImageUrl: z.string().url().optional().nullable(),
+  coverImageUrl: z.string().url().refine((u) => /^https?:\/\//i.test(u), "Cover image must be an http(s) URL").optional().nullable(),
   coverImageAlt: z.string().max(250).optional().nullable(),
   // null = university-wide (only SUPER_ADMIN may pass null).
   originCollegeId: z.string().nullable(),

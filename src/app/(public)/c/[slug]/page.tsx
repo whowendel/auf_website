@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { getCollegeBySlug } from "@/data/colleges";
 import { listPublishedPostsForCollege } from "@/server/services/posts";
@@ -11,6 +11,7 @@ import { MicrositePrograms } from "@/components/public/microsite/microsite-progr
 import { MicrositeCurriculum } from "@/components/public/microsite/microsite-curriculum";
 import { MicrositeAdmissions } from "@/components/public/microsite/microsite-admissions";
 import { MicrositeOrgs } from "@/components/public/microsite/microsite-orgs";
+import { MicrositeDirectory } from "@/components/public/microsite/microsite-directory";
 import { MicrositeFaculty } from "@/components/public/microsite/microsite-faculty";
 import { MicrositeActivities } from "@/components/public/microsite/microsite-activities";
 import { MicrositeAffiliations } from "@/components/public/microsite/microsite-affiliations";
@@ -30,8 +31,12 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: college.name,
     description: college.description,
-    themeColor: college.brandColor,
   };
+}
+
+export async function generateViewport({ params }: Params): Promise<Viewport> {
+  const { slug } = await params;
+  return { themeColor: getCollegeBySlug(slug)?.brandColor };
 }
 
 export default async function CollegeMicrositePage({ params }: Params) {
@@ -64,6 +69,7 @@ export default async function CollegeMicrositePage({ params }: Params) {
       <MicrositeCurriculum college={college} />
       <MicrositeAdmissions college={college} />
       <MicrositeOrgs college={college} />
+      <MicrositeDirectory college={college} />
       <MicrositeFaculty college={college} />
       <MicrositeActivities college={college} />
       <MicrositeAffiliations college={college} />

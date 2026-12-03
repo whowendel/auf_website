@@ -51,14 +51,14 @@ export function CtaSection() {
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <Link
-                href="#"
+                href="/admissions#application-guide"
                 className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-[var(--auf-gold)] px-8 py-4 text-sm font-semibold text-[var(--auf-navy)] transition-all hover:bg-[var(--auf-gold-light)] hover:shadow-lg hover:shadow-[var(--auf-gold)]/25"
               >
                 Apply now
                 <span className="transition-transform group-hover:translate-x-0.5">→</span>
               </Link>
               <Link
-                href="#"
+                href="/external-affairs/connect#directory"
                 className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/25 px-8 py-4 text-sm font-medium text-white/90 transition-all hover:border-white/50 hover:bg-white/5"
               >
                 Contact us

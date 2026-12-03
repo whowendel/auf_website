@@ -24,6 +24,11 @@
 .DS_Store
 *.pem
 
+# database dumps and local agent settings must never be committed
+*.dump
+*.sql.gz
+.claude/settings.local.json
+
 # debug
 npm-debug.log*
 yarn-debug.log*

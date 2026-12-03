@@ -2030,10 +2030,76 @@
         "Sustainable commuting"
       ],
       "featured": false,
-      "intro": [],
-      "sections": [],
-      "draft": true,
-      "sourceNote": "Excel D12: Link to the article. E12: To add pictures of AUF BYD Vehicles"
+      "intro": [
+        "Angeles University Foundation (AUF) is working to make the daily trip to campus more sustainable. Through a free employee shuttle service and a growing electric vehicle fleet, the University is helping its people spend less time driving alone and leave a smaller carbon footprint."
+      ],
+      "sections": [
+        {
+          "heading": "A free shuttle for employees",
+          "paragraphs": [
+            "Since April 10, 2023, the Office of the Vice President for Administration (OVPAD) has run a free employee shuttle bus service on fixed schedules, reducing single-occupancy vehicle use. The shuttle runs between the Sta. Barbara Campus and the Main Campus. It also makes selected stops at common commuter transit points, so employees can combine public transportation and the shuttle on a single trip."
+          ]
+        },
+        {
+          "heading": "New commuter routes this semester",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "As part of its continuing commitment to employee well-being and support, AUF has offered a free employee shuttle service from Monday through Friday since October 15, 2026. It runs on two routes, each served by an AUF Commuter Van with 12 passenger seats."
+            },
+            {
+              "type": "table",
+              "head": [
+                "",
+                "Route 1: Dau-Marquee-AUF",
+                "Route 2: Cutcut-Essel Park-AUF"
+              ],
+              "rows": [
+                [
+                  "Morning pick-up",
+                  "Jollibee Dau, 7:20 AM",
+                  "Caltex Gas Station, Cutcut, 7:20 AM"
+                ],
+                [
+                  "Route",
+                  "Via NLEX to Marquee Mall",
+                  "Via APU Road to Essel Park Subdivision"
+                ],
+                [
+                  "Second pick-up",
+                  "Mercury Drugstore, Marquee Mall, 7:35 AM, then to AUF",
+                  "7-Eleven, Essel Park Subdivision, 7:35 AM, then to AUF"
+                ],
+                [
+                  "Afternoon departure",
+                  "AUF front gate, 5:10 PM, following the morning route",
+                  "AUF front gate, 5:10 PM, via Sto. Entierro Street to the Porac Jeepney Station in Sto. Rosario, then to 7-Eleven, Essel Park Subdivision"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Seats are limited and available on a first-come, first-served basis. For inquiries, please contact the Administrative Services office at local 1705."
+            },
+            {
+              "type": "p",
+              "text": "The service aims to improve employee mobility, punctuality, and overall welfare, particularly for those who rely on public transportation and are affected by rising commuting costs, multiple vehicle transfers, travel delays, and adverse weather conditions."
+            }
+          ]
+        },
+        {
+          "heading": "Electric vehicles for the shuttle fleet",
+          "paragraphs": [
+            "In 2026, AUF purchased three (3) BYD electric vehicles for the shuttle service. These vehicles lower the carbon footprint of the service and move the University's commuting fleet toward zero tailpipe emissions."
+          ]
+        }
+      ],
+      "closing": "Sustainable commuting is part of how AUF cares for its community and its campuses. By offering a free shuttle service, supporting the use of public transportation, and adding electric vehicles to its fleet, AUF will continue to look for practical ways to make commuting cleaner, easier, and shared.",
+      "cover": {
+        "file": "byd-vehicles",
+        "w": 1600,
+        "h": 1200
+      }
     },
     {
       "slug": "after-school-program-for-auf-families",
@@ -3002,6 +3068,299 @@
       },
       "closing": "Through these accommodation facilities, AUF reaffirms its commitment to the well-being of its employees and the university community by extending practical support to those in need.",
       "sourceNote": "Excel E16: Link to images (Images will be replaced if there are more recent pictures of the hostel and residences)"
+    },
+    {
+      "slug": "free-chinese-mandarin-training",
+      "title": "Free Chinese Mandarin Training and Online Learning for Teachers and Students Nationwide",
+      "sdgs": [
+        4
+      ],
+      "tags": [
+        "Education for all"
+      ],
+      "cover": {
+        "file": "cover",
+        "w": 1600,
+        "h": 900
+      },
+      "intro": [
+        "Through its Confucius Institute (CI-AUF), Angeles University Foundation (AUF) shares educational resources with people beyond its campus. Teachers and students across the Philippines, whether or not they are enrolled at AUF, can take part in Chinese Mandarin training and learning at no cost.",
+        "AUF believes that education should reach as many learners as possible. Opening its training courses and learning modules to teachers and students outside the University is one way AUF puts that belief into practice."
+      ],
+      "sections": [
+        {
+          "heading": "Lead institution for SPFL-Chinese Mandarin",
+          "paragraphs": [
+            "AUF is the official partner of the Special Program in Foreign Language (SPFL) in Chinese Mandarin of the Department of Education (DepEd). It is designated as the \"lead institution for the training of local Chinese teachers.\""
+          ]
+        },
+        {
+          "heading": "Free training for public school teachers",
+          "paragraphs": [
+            "Since 2011, CI-AUF has offered free training courses in Chinese language teaching to public secondary school teachers in the Philippines. In that time, 13 batches of DepEd teachers have received intensive training to teach Chinese as a Foreign Language, bringing the total number of DepEd teachers trained to 646."
+          ]
+        },
+        {
+          "heading": "2026–2027 Follow-Through Training and Mentoring Program",
+          "paragraphs": [
+            "The 2026–2027 SPFL–Chinese Mandarin Follow-Through Training Program and Mentoring Session officially began on August 1, 2026, bringing together DepEd SPFL–Chinese Mandarin teachers from across the Philippines in a shared commitment to advancing excellence in Chinese language education.",
+            "The opening ceremony was graced by Dr. Ebenezer R. Beloy, Officer-in-Charge, Office of the Director III of the Department of Education – Bureau of Curriculum Development (DepEd BCD), who reaffirmed the Department's commitment to strengthening the SPFL – Chinese Mandarin program through sustained professional development and capacity-building for teachers. Ms. Jannin Mendoza and Mr. Enrique Palacio, Supervising Education Program Specialists of DepEd BCD, were also present.",
+            "Representing the Confucius Institute at Angeles University Foundation (CI-AUF) were Dr. Cavin F. Pamintuan, Vice President for External Affairs of AUF and Philippine Director of CI-AUF, and Dr. Yang Zhengchao, Chinese Director of CI-AUF. In their messages, they emphasized continuous professional learning, innovation in language teaching, and stronger educational cooperation to elevate the quality of Chinese language education in the Philippines.",
+            "Organized by CI-AUF, this year-long program is designed to enhance the Mandarin language proficiency, pedagogical competence, and professional growth of DepEd SPFL–Chinese Mandarin teachers through continuous learning, collaboration, mentoring, and best practice sharing."
+          ],
+          "images": [
+            {
+              "file": "opening-remarks",
+              "w": 1575,
+              "h": 882
+            }
+          ]
+        }
+      ],
+      "featured": false
+    },
+    {
+      "slug": "opening-doors-for-women-scholarships",
+      "title": "Opening Doors for Women: Scholarships and Support at AUF",
+      "sdgs": [
+        5
+      ],
+      "tags": [
+        "Scholarship Support"
+      ],
+      "intro": [
+        "Angeles University Foundation (AUF) provides women with access to education through inclusive scholarships. In A.Y. 2025-2026, women made up the majority of AUF's scholars, at both the college and the AUF Integrated School levels.",
+        "AUF believes that no one should be denied an education, and that women should have the means and the support to begin their studies, stay in school, and thrive."
+      ],
+      "sections": [
+        {
+          "heading": "Inclusive scholarships",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The Office of Student Affairs and Financial Aid (OSAFA) administers the University's scholarships and grants. These are open to all genders, and they help deserving students pursue their studies at AUF. They include:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Barbara Yap-Angeles (BYA) Scholarship",
+                "Expanded Agustin P. Angeles Memorial (E-APA) Scholarship Program",
+                "Academic Scholarships (College and University Scholars)",
+                "Activity Grants for University Athletic Teams and University Performing Arts",
+                "Service Grants for student aides",
+                "Other grants and external scholarships offered with partner institutions"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Women make up the majority of current scholarship beneficiaries. In A.Y. 2025-2026, 1st Semester, OSAFA recorded the following:"
+            },
+            {
+              "type": "table",
+              "head": [
+                "Level",
+                "Total scholars",
+                "Female",
+                "Male"
+              ],
+              "rows": [
+                [
+                  "College",
+                  "1,214",
+                  "751 (61.86%)",
+                  "463 (38.14%)"
+                ],
+                [
+                  "AUF Integrated School",
+                  "342",
+                  "203 (59.36%)",
+                  "139 (40.64%)"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Source: Office of Student Affairs and Financial Aid (OSAFA), A.Y. 2025-2026, 1st Semester."
+            }
+          ]
+        }
+      ],
+      "featured": false
+    },
+    {
+      "slug": "e-apa-scholarship-financial-aid",
+      "title": "AUF Expands Financial Aid via E-APA Scholarship Program",
+      "sdgs": [
+        5
+      ],
+      "tags": [
+        "Scholarship Support"
+      ],
+      "cover": {
+        "file": "cover",
+        "w": 1600,
+        "h": 1600
+      },
+      "intro": [
+        "Angeles University Foundation (AUF) reaffirms its commitment to providing accessible, inclusive, and affordable education through the Expanded Agustin P. Angeles Memorial Scholarship (E-APA) Program. Established in honor of AUF co-founder Mr. Agustin P. Angeles, the initiative provides comprehensive financial aid and housing support to incoming students across multiple academic levels.",
+        "Recognizing that accommodation expenses present a major barrier to higher education for low-income families, the program integrates direct housing subsidies to ensure students secure safe and affordable living conditions throughout their studies."
+      ],
+      "sections": [
+        {
+          "heading": "Comprehensive Housing and Financial Support",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Under the E-APA 1 Category, qualified applicants receive full financial assistance designed to relieve the cost of living and study:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Accommodation & Living Allowance: Coverage of monthly housing/accommodation expenses alongside a living allowance to support food and day-to-day living needs.",
+                "Tuition & Institutional Fees: 100% free tuition, miscellaneous fees, and all other institutional charges.",
+                "Educational Assets: Fully subsidized textbooks, instructional materials, and official school uniforms."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Eligibility Criteria & Targeted Socio-Economic Assistance",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "To ensure that affordable housing and living subsidies reach students with the greatest financial need, the E-APA 1 grant targets lower-income households under strict socio-economic profiling conducted by the Center for Christian Formation and Praxis (CCFP):"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Income Threshold: Open to families with an annual gross household income not exceeding Php 300,000.",
+                "Academic Criteria: Filipino citizens with good moral character, a General Weighted Average (GWA) of at least 85 with no failing grades, and qualifying scores in respective entrance examinations.",
+                "Covered Programs: Eligible across Grade 1, Grade 7, incoming college freshmen in selected degree programs (such as Health Sciences, Computer Studies, Engineering, Business, and Education), and first-year students in the School of Law (SOL) and School of Medicine (SOM)."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "In addition, the E-APA 2 Category provides a 50% discount on tuition and miscellaneous fees for applicants belonging to families with an annual gross income of not more than Php 525,999."
+            }
+          ]
+        },
+        {
+          "heading": "Application Process & Verifiable Documentation",
+          "paragraphs": [
+            "Applicants for the program submit verifiable proof of financial need—including Parents’/Guardians' latest Income Tax Return (ITR), BIR Tax Exemption Certificate, or DSWD Certificate of Indigency—to the AUF Office of the University Registrar and Admissions."
+          ]
+        }
+      ],
+      "closing": "Through the E-APA program, AUF continuously ensures that financial constraints and housing burdens do not restrict deserving students from attaining quality education.",
+      "featured": false
+    },
+    {
+      "slug": "friendship-highway-tree-conservation-dialogue",
+      "title": "AUF Biological Sciences Society Partners with Local Government and NGO for Friendship Highway Tree Conservation Dialogue",
+      "sdgs": [
+        17
+      ],
+      "tags": [
+        "Save the Trees Coalition"
+      ],
+      "featured": false,
+      "cover": {
+        "file": "cover",
+        "w": 1600,
+        "h": 1200
+      },
+      "intro": [
+        "Angeles University Foundation (AUF), through the AUF Biological Sciences Society, demonstrated its commitment to Sustainable Development Goal 15 (Life on Land) and SDG 17 (Partnerships for the Goals) by engaging in a multi-sectoral environmental dialogue on June 9, 2026.",
+        "In collaboration with the Save the Trees Coalition (STC), an environmental non-governmental organization, AUF student leaders and technical experts convened with key local governance bodies, including the Angeles City Council and the City Environment and Natural Resources Office (CENRO). The cross-sectoral summit focused on establishing sustainable management strategies and protective policy measures for the 259 Friendship Trees situated along Friendship Highway."
+      ],
+      "sections": [
+        {
+          "heading": "Addressing Urban Environmental Challenges",
+          "paragraphs": [
+            "The dialogue tackled pressing issues surrounding urban environmental sustainability, balancing infrastructure development with ecological preservation. Key agenda items included assessing the impacts of ongoing road development projects, establishing regulated pruning procedures, ensuring public safety, and safeguarding urban greenery within Angeles City."
+          ]
+        },
+        {
+          "heading": "Data-Driven Environmental Monitoring",
+          "paragraphs": [
+            "As an immediate outcome of the collaborative session, the initiative launched a comprehensive e-survey and field monitoring project targeting the 259 Friendship Trees. AUF researchers and volunteers revisited trees documented in previous environmental baseline studies from 2020 to 2023 to evaluate their current physiological condition and track structural changes caused by recent road construction and extensive pruning.",
+            "The gathered scientific data serves as a vital foundation for evidence-based decision-making, providing local government units with actionable insights for urban forest management."
+          ],
+          "images": [
+            {
+              "file": "tree-measurement",
+              "w": 1536,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "heading": "Policy Framework and Technical Working Group",
+          "paragraphs": [
+            "To translate dialogue into long-term policy, participants agreed to establish a dedicated Technical Working Group (TWG). Comprising representatives from the Save the Trees Coalition, CENRO, the Angeles City Council, and technical academic experts, the TWG is tasked with drafting standard operating guidelines for urban tree pruning, maintenance, and structural assessment, alongside proposing municipal ordinances for permanent tree protection."
+          ]
+        }
+      ],
+      "closing": "Through active participation in cross-sectoral governance and science-backed advocacy, Angeles University Foundation continues to bridge academic expertise, civil society, and local policy formulation to advance urban sustainability across the region."
+    },
+    {
+      "slug": "hcu-conference-thailand-research-collaboration",
+      "title": "AUF Advances Global Sustainability Through Research Collaboration at the 13th HCU Conference in Thailand",
+      "sdgs": [
+        17
+      ],
+      "tags": [
+        "Collaborations for Sustainability"
+      ],
+      "featured": false,
+      "cover": {
+        "file": "cover",
+        "w": 1600,
+        "h": 900
+      },
+      "embed": {
+        "title": "Facebook video",
+        "src": "https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1246874204236649%2F&show_text=false&width=560&t=0"
+      },
+      "intro": [
+        "Demonstrating its commitment to international academic partnership and evidence-based SDG implementation, Angeles University Foundation (AUF) participated in the 13th HCU Conference held on July 23–24, 2026, at Huachiew Chalermprakiet University (HCU) in Samutprakarn, Thailand. Centered on the theme \"Research to Serve Society,\" the international conference brought together global researchers, institutions, and practitioners dedicated to comparative approaches and advancing knowledge for community development."
+      ],
+      "sections": [
+        {
+          "heading": "Benchmarking Comparative Approaches and International Best Practice",
+          "paragraphs": [
+            "Through active participation in the international forum, AUF reviewed comparative approaches to tackling sustainability challenges alongside global peers. Representing AUF, a delegation of academic leaders and student researchers delivered six oral presentations and one poster presentation showcasing diverse research initiatives designed to address pressing societal needs.",
+            "The institution's oral paper presenters were Dr. Jeffrey Esteron, Dr. Roselle Arbas, Ms. Jonee Cruz, and Dr. Annalyn T. Navarro, alongside student poster presenters Mr. Carl Nathan Suazon and Ms. Angel Delos Santos. The research contributions highlighted institutional best practices across core global priorities:"
+          ],
+          "bullets": [
+            "SDG 3 (Good Health and Well-Being): Community-based health interventions and medical research.",
+            "SDG 4 (Quality Education): Innovative pedagogical strategies and equitable learning access.",
+            "SDG 5 (Gender Equality): Inclusive institutional policies and gender-responsive community frameworks.",
+            "SDG 11 (Sustainable Cities and Communities): Urban resiliency, environmental protection, and community development practices."
+          ],
+          "images": [
+            {
+              "file": "aufs-banner",
+              "w": 1600,
+              "h": 900
+            }
+          ]
+        },
+        {
+          "heading": "International Collaboration on Gathering and Measuring SDG Data",
+          "paragraphs": [
+            "A central highlight of AUF’s participation was the team's presentation and discussion of the university's SDG initiatives with an international audience. Through these sessions, AUF delegates shared institutional performance data, metrics, and outcomes from its comprehensive report, \"AUF-SDG in Action: Challenges and Practices.\"",
+            "By presenting and discussing these initiatives on an international stage, AUF actively participated in gathering and measuring SDG data alongside regional peers. The team highlighted how AUF translates global targets into measurable outcomes across teaching, research, community engagement, and institutional practices, providing concrete data on addressing real-world sustainability challenges."
+          ],
+          "images": [
+            {
+              "file": "welcome-party",
+              "w": 1600,
+              "h": 1200
+            }
+          ]
+        }
+      ]
     }
   ]
 }
