@@ -224,16 +224,11 @@
     "navLabel": "Leadership",
     "eyebrow": "University President",
     "president": {
-      "name": "Atty. Joseph E. L. Angeles, Ph.D",
+      "name": "Joseph E. L. Angeles",
       "credentials": "TBA",
       "title": "University President",
       "photoUrl": "/assets/president.jpg",
-      "profileHighlights": [
-        "Holds a doctoral degree in TBA",
-        "Decades of academic leadership at AUF",
-        "Advocates for inclusive, values-based education",
-        "Active in national and international academic bodies"
-      ],
+      "profileHighlights": [],
       "message": [
         "The Angeles University Foundation is governed by its Board of Trustees, composed of distinguished men and women from education, business, government, the judiciary, and the clergy, and is led by its President, Atty. Joseph Emmanuel L. Angeles, and the Management Committee.",
         "On behalf of the Angelenean community, it is my distinct honor to welcome you to Angeles University Foundation (AUF), a university committed to academic excellence, global engagement, and transformative education.",

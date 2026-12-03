@@ -5,8 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { university } from "@/data/colleges";
 import { AufLogo } from "@/components/public/nav/auf-logo";
-import { FaFacebook, FaLinkedin } from "react-icons/fa";
-import { MdEmail } from "react-icons/md";
+import { FaFacebook } from "react-icons/fa";
 
 const NPC_SEAL_URL =
   "https://npcregistration.privacy.gov.ph/certificate/organizationRegistration/63ec52a16733827aab83e35c";
@@ -109,14 +108,6 @@ export function SiteFooter() {
                   {university.email}
                 </a>
               </li>
-              <li>
-                <Link
-                  href="/external-affairs/connect"
-                  className="hover:text-white transition-colors"
-                >
-                  Connect@AUF
-                </Link>
-              </li>
               <li className="pt-4">
                 <div className="flex items-center gap-4">
                   {university.socialLinks?.facebook && (
@@ -128,26 +119,6 @@ export function SiteFooter() {
                     >
                       <FaFacebook className="h-5 w-5" />
                       <span className="sr-only">Facebook</span>
-                    </a>
-                  )}
-                  {university.socialLinks?.linkedin && (
-                    <a
-                      href={university.socialLinks.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-white/60 hover:text-white transition-colors"
-                    >
-                      <FaLinkedin className="h-5 w-5" />
-                      <span className="sr-only">LinkedIn</span>
-                    </a>
-                  )}
-                  {university.email && (
-                    <a
-                      href={`mailto:${university.email}`}
-                      className="text-white/60 hover:text-white transition-colors"
-                    >
-                      <MdEmail className="h-5 w-5" />
-                      <span className="sr-only">Gmail</span>
                     </a>
                   )}
                 </div>
