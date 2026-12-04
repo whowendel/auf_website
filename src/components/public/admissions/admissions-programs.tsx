@@ -90,9 +90,8 @@ export function AdmissionsPrograms({ programs }: { programs: AdmissionsPrograms 
                         ))}
                       </ul>
                       <Link
-                        href={`/c/${college.slug}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href={college.slug === "cba" ? "/" : `/c/${college.slug}`}
+                        {...(college.slug !== "cba" ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                         className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold transition-colors hover:opacity-80"
                         style={{ color: college.brandColor }}
                       >

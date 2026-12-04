@@ -112,9 +112,8 @@ export function CollegesDropdown({ currentCollegeId, accentColor, brandColor }: 
                   return (
                     <li key={c.id}>
                       <Link
-                        href={`/c/${c.slug}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href={c.slug === "cba" ? "/" : `/c/${c.slug}`}
+                        {...(c.slug !== "cba" ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                         onClick={close}
                         className="group flex items-center gap-3 bg-white px-4 py-3 transition-colors hover:bg-[var(--auf-off-white)]"
                       >
