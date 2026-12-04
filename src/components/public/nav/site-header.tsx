@@ -56,7 +56,7 @@ export function SiteHeader({
               {[
                 { label: "MyAU",    href: "https://sblive.auf.edu.ph/index.jsp" },
                 { label: "MyClass", href: "https://auf.instructure.com/login/canvas" },
-                { label: "Gmail",   href: "https://mail.google.com/" },
+                { label: "MyAUF Email", href: "https://mail.google.com/" },
               ].map(({ label, href }) => (
                 <a
                   key={label}

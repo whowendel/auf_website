@@ -9,11 +9,11 @@ const { auth: middleware } = NextAuth(authConfig);
 
 // TEMPORARY launch lock: remove LAUNCH_AT, OPEN_PREFIXES and the check below, plus public/countdown, after launch.
 const LAUNCH_AT = Date.parse("2026-12-04T08:00:00+08:00");
-const OPEN_PREFIXES = ["/2601-next", "/admin", "/login", "/api"];
+const OPEN_PREFIXES = ["/admin", "/login", "/api"];
 
 export default middleware((req) => {
   const { pathname } = req.nextUrl;
-  if (Date.now() < LAUNCH_AT && !OPEN_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + "/"))) {
+  if (process.env.NODE_ENV === "production" && Date.now() < LAUNCH_AT && !OPEN_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + "/"))) {
     const url = req.nextUrl.clone();
     url.pathname = "/countdown/index.html";
     const res = NextResponse.rewrite(url);
