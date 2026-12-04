@@ -32,9 +32,8 @@ export function PostArticleFooter({
               return (
                 <Link
                   key={t.collegeId}
-                  href={`/c/${t.collegeId}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={t.collegeId === "cba" ? "/" : `/c/${t.collegeId}`}
+                  {...(t.collegeId !== "cba" ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   className="rounded-full border border-auf-border px-3 py-1 text-[11px] font-medium text-navy transition-colors hover:bg-navy hover:text-white"
                 >
                   {c?.shortName ?? t.collegeId}

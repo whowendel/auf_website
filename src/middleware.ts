@@ -21,6 +21,11 @@ export default middleware((req) => {
     return res;
   }
 
+  // TEMPORARY: block all access to CBA college microsite and redirect to main menu.
+  if (pathname === "/c/cba" || pathname.startsWith("/c/cba/")) {
+    return NextResponse.redirect(new URL("/", req.url));
+  }
+
   // The `authorized` callback in authConfig already gates /admin.
   // This middleware also serves as the tenant-resolution hook: when we
   // later switch from path-based (/c/<slug>) to subdomain-based microsites,

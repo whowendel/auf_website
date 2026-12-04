@@ -32,7 +32,8 @@ export const navSections: NavSection[] = [
         items: [
           { label: "CAMP", href: "/c/camp", description: "Allied and Medical Professions" },
           { label: "CAS",  href: "/c/cas",  description: "Arts and Science" },
-          { label: "CBA",  href: "/c/cba",  description: "Business Administration" },
+          // TEMPORARY: CBA microsite blocked, route back to main menu
+          { label: "CBA",  href: "/",  description: "Business Administration" },
           { label: "CCJE", href: "/c/ccje", description: "Criminal Justice Education" },
           { label: "CCS",  href: "/c/ccs",  description: "Computer Studies" },
           { label: "CEA",  href: "/c/cea",  description: "Engineering and Architecture" },

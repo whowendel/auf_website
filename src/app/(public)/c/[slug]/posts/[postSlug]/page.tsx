@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { getCollegeBySlug } from "@/data/colleges";
 import { getPostForView } from "@/server/services/posts";
 import { PostContent } from "@/components/public/post-content";
@@ -19,6 +19,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function CollegePostPage({ params }: Params) {
   const { slug, postSlug } = await params;
+  // TEMPORARY: block access to CBA microsite posts
+  if (slug === "cba") redirect("/");
   const college = getCollegeBySlug(slug);
   if (!college) notFound();
 
