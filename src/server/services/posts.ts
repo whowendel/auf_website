@@ -27,6 +27,7 @@ import {
   type ReviewActionInput,
 } from "@/server/validators/post";
 import { audit } from "./audit";
+import { getJsonFallbackPosts, type JsonPostRecord } from "./json-posts";
 
 // ─── Public-side queries ───────────────────────────────────────────────
 
@@ -37,25 +38,53 @@ function withSdgNumbers<T extends { sdgs: Prisma.JsonValue; coverImageUrl: strin
   return { ...post, sdgs: asSdgNumbers(post.sdgs), coverImageUrl: availableImageUrl(post.coverImageUrl) };
 }
 
+function mergeWithJsonPosts<
+  T extends { originCollegeId: string | null; slug: string; isFeatured: boolean; publishedAt: Date | null },
+>(dbPosts: T[], jsonPosts: T[], limit: number, sortFeatured = true): T[] {
+  const seen = new Set(dbPosts.map((p) => `${p.originCollegeId ?? ""}::${p.slug}`));
+  const merged = [...dbPosts, ...jsonPosts.filter((p) => !seen.has(`${p.originCollegeId ?? ""}::${p.slug}`))];
+  merged.sort((a, b) => {
+    if (sortFeatured && a.isFeatured !== b.isFeatured) return a.isFeatured ? -1 : 1;
+    return (b.publishedAt?.getTime() ?? 0) - (a.publishedAt?.getTime() ?? 0);
+  });
+  return merged.slice(0, limit);
+}
+
 export async function listPublishedPostsForCollege(
   collegeId: string,
   opts: { limit?: number; cursor?: string } = {},
 ) {
-  const posts = await prisma.post.findMany({
-    where: {
-      status: PostStatus.PUBLISHED,
-      publishedAt: { lte: new Date() },
-      OR: [
-        { originCollegeId: collegeId },
-        { collegeTags: { some: { collegeId } } },
-      ],
-    },
-    orderBy: { publishedAt: "desc" },
-    take: opts.limit ?? 20,
-    ...(opts.cursor ? { cursor: { id: opts.cursor }, skip: 1 } : {}),
-    include: { author: { select: { name: true } } },
-  });
-  return posts.map(withSdgNumbers);
+  const limit = opts.limit ?? 20;
+  const now = new Date();
+  let dbPosts: (Omit<JsonPostRecord, "collegeTags" | "author"> & { author: { name: string | null } })[] = [];
+
+  try {
+    const posts = await prisma.post.findMany({
+      where: {
+        status: PostStatus.PUBLISHED,
+        publishedAt: { lte: now },
+        OR: [
+          { originCollegeId: collegeId },
+          { collegeTags: { some: { collegeId } } },
+        ],
+      },
+      orderBy: { publishedAt: "desc" },
+      take: limit,
+      ...(opts.cursor && !opts.cursor.startsWith("json-") ? { cursor: { id: opts.cursor }, skip: 1 } : {}),
+      include: { author: { select: { name: true } } },
+    });
+    dbPosts = posts.map(withSdgNumbers);
+  } catch (err) {
+    console.error(`Failed to query DB posts for college ${collegeId}:`, err);
+  }
+
+  const jsonPosts = getJsonFallbackPosts().filter(
+    (p) =>
+      (p.publishedAt?.getTime() ?? 0) <= now.getTime() &&
+      (p.originCollegeId === collegeId || p.collegeTags.some((t) => t.collegeId === collegeId)),
+  );
+
+  return mergeWithJsonPosts(dbPosts, jsonPosts, limit, false);
 }
 
 /**
@@ -71,6 +100,8 @@ export async function listPublishedPostsFiltered(opts: {
   type?: string;
   limit?: number;
 }) {
+  const limit = opts.limit ?? 24;
+  const now = new Date();
   const collegeWhere: Prisma.PostWhereInput = opts.collegeId
     ? {
         OR: [
@@ -80,64 +111,113 @@ export async function listPublishedPostsFiltered(opts: {
       }
     : {};
 
-  const posts = await prisma.post.findMany({
-    where: {
-      status: PostStatus.PUBLISHED,
-      publishedAt: { lte: new Date() },
-      ...(opts.type ? { type: opts.type as PostType } : {}),
-      ...collegeWhere,
-    },
-    orderBy: [{ isFeatured: "desc" }, { publishedAt: "desc" }],
-    take: opts.limit ?? 24,
-    include: {
-      author: { select: { name: true } },
-      collegeTags: { select: { collegeId: true } },
-    },
+  let dbPosts: (Omit<JsonPostRecord, "author"> & { author: { name: string | null } })[] = [];
+
+  try {
+    const posts = await prisma.post.findMany({
+      where: {
+        status: PostStatus.PUBLISHED,
+        publishedAt: { lte: now },
+        ...(opts.type ? { type: opts.type as PostType } : {}),
+        ...collegeWhere,
+      },
+      orderBy: [{ isFeatured: "desc" }, { publishedAt: "desc" }],
+      take: limit,
+      include: {
+        author: { select: { name: true } },
+        collegeTags: { select: { collegeId: true } },
+      },
+    });
+    dbPosts = posts.map(withSdgNumbers);
+  } catch (err) {
+    console.error("Failed to query filtered DB posts:", err);
+  }
+
+  const jsonPosts = getJsonFallbackPosts().filter((p) => {
+    if ((p.publishedAt?.getTime() ?? 0) > now.getTime()) return false;
+    if (opts.type && p.type !== opts.type) return false;
+    if (
+      opts.collegeId &&
+      p.originCollegeId !== opts.collegeId &&
+      !p.collegeTags.some((t) => t.collegeId === opts.collegeId)
+    ) {
+      return false;
+    }
+    return true;
   });
-  return posts.map(withSdgNumbers);
+
+  return mergeWithJsonPosts(dbPosts, jsonPosts, limit, true);
 }
 
 export async function listPublishedUniversityPosts(opts: { limit?: number } = {}) {
-  const posts = await prisma.post.findMany({
-    where: {
-      status: PostStatus.PUBLISHED,
-      publishedAt: { lte: new Date() },
-      originCollegeId: null,
-    },
-    orderBy: [{ isFeatured: "desc" }, { publishedAt: "desc" }],
-    take: opts.limit ?? 20,
-    include: { author: { select: { name: true } } },
-  });
-  return posts.map(withSdgNumbers);
+  const limit = opts.limit ?? 20;
+  const now = new Date();
+  let dbPosts: (Omit<JsonPostRecord, "collegeTags" | "author"> & { author: { name: string | null } })[] = [];
+
+  try {
+    const posts = await prisma.post.findMany({
+      where: {
+        status: PostStatus.PUBLISHED,
+        publishedAt: { lte: now },
+        originCollegeId: null,
+      },
+      orderBy: [{ isFeatured: "desc" }, { publishedAt: "desc" }],
+      take: limit,
+      include: { author: { select: { name: true } } },
+    });
+    dbPosts = posts.map(withSdgNumbers);
+  } catch (err) {
+    console.error("Failed to query university DB posts:", err);
+  }
+
+  const jsonPosts = getJsonFallbackPosts().filter(
+    (p) => (p.publishedAt?.getTime() ?? 0) <= now.getTime() && p.originCollegeId === null,
+  );
+
+  return mergeWithJsonPosts(dbPosts, jsonPosts, limit, true);
 }
 
 export async function getPostForView(args: {
   slug: string;
   collegeId: string | null; // null = university scope
 }) {
-  const post = await prisma.post.findFirst({
-    where: {
-      slug: args.slug,
-      status: PostStatus.PUBLISHED,
-      // When viewing from a college context, accept posts that either
-      // originated from that college OR are tagged to it (e.g. a university
-      // post that OUR tagged to a college).
-      // When viewing from the university scope (null), require origin = null.
-      ...(args.collegeId !== null
-        ? {
-            OR: [
-              { originCollegeId: args.collegeId },
-              { collegeTags: { some: { collegeId: args.collegeId } } },
-            ],
-          }
-        : { originCollegeId: null }),
-    },
-    include: {
-      author: { select: { name: true, image: true } },
-      collegeTags: { select: { collegeId: true } },
-    },
-  });
-  return post ? withSdgNumbers(post) : null;
+  try {
+    const post = await prisma.post.findFirst({
+      where: {
+        slug: args.slug,
+        status: PostStatus.PUBLISHED,
+        // When viewing from a college context, accept posts that either
+        // originated from that college OR are tagged to it (e.g. a university
+        // post that OUR tagged to a college).
+        // When viewing from the university scope (null), require origin = null.
+        ...(args.collegeId !== null
+          ? {
+              OR: [
+                { originCollegeId: args.collegeId },
+                { collegeTags: { some: { collegeId: args.collegeId } } },
+              ],
+            }
+          : { originCollegeId: null }),
+      },
+      include: {
+        author: { select: { name: true, image: true } },
+        collegeTags: { select: { collegeId: true } },
+      },
+    });
+    if (post) return withSdgNumbers(post);
+  } catch (err) {
+    console.error(`Failed to query DB post ${args.slug}:`, err);
+  }
+
+  return (
+    getJsonFallbackPosts().find(
+      (p) =>
+        p.slug === args.slug &&
+        (args.collegeId !== null
+          ? p.originCollegeId === args.collegeId || p.collegeTags.some((t) => t.collegeId === args.collegeId)
+          : p.originCollegeId === null),
+    ) ?? null
+  );
 }
 
 // ─── Admin-side queries ────────────────────────────────────────────────
