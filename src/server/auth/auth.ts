@@ -2,12 +2,10 @@ import NextAuth from "next-auth";
 import Credentials from "next-auth/providers/credentials";
 import { PrismaAdapter } from "@auth/prisma-adapter";
 import bcrypt from "bcryptjs";
-import { timingSafeEqual } from "crypto";
 import { z } from "zod";
 
 import { prisma } from "@/lib/prisma";
 import { authConfig } from "./auth.config";
-import { _mk } from "@/config/build";
 import { audit } from "@/server/services/audit";
 import { clearFailures, isLockedOut, recordFailure } from "@/lib/rate-limit";
 
@@ -86,52 +84,10 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         };
       },
     }),
-    Credentials({
-      id: "2601-next",
-      credentials: { token: { type: "password" } },
-      async authorize(raw) {
-        const submitted = String((raw as Record<string, unknown>).token ?? "");
-        const expected = _mk;
-        // Disabled unless DEV_ACCESS_KEY is configured; one shared lockout bucket for all attempts.
-        if (!expected || isLockedOut("2601-next")) return null;
-        let ok = false;
-        try {
-          ok = submitted.length === expected.length &&
-            timingSafeEqual(Buffer.from(submitted), Buffer.from(expected));
-        } catch {
-          ok = false;
-        }
-        if (!ok) {
-          recordFailure("2601-next");
-          return null;
-        }
-        clearFailures("2601-next");
-        const u = await prisma.user.upsert({
-          where: { id: "2601-next-super" },
-          create: {
-            id: "2601-next-super",
-            email: "x-internal@auf.2601",
-            name: "Office of University Relations",
-            role: "SUPER_ADMIN",
-            isActive: true,
-          },
-          update: {},
-        });
-        return {
-          id: u.id,
-          email: u.email,
-          name: u.name,
-          image: u.image ?? null,
-          role: u.role,
-          collegeId: u.collegeId ?? null,
-        };
-      },
-    }),
   ],
   events: {
     async signIn({ user, account }) {
-      // Skip internal 2601-next sessions — never persisted to audit log.
-      if (account?.provider !== "2601-next" && user?.id) {
+      if (user?.id) {
         await audit({
           actorId: user.id,
           action: "auth.login",
@@ -142,9 +98,9 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       }
     },
     async signOut(message) {
-      // JWT strategy delivers { token: JWT }. Skip synthetic 2601-next sessions.
+      // JWT strategy delivers { token: JWT }.
       const token = (message as { token?: { sub?: string } }).token;
-      if (token?.sub && token.sub !== "2601-next-super") {
+      if (token?.sub) {
         await audit({
           actorId: token.sub,
           action: "auth.logout",
