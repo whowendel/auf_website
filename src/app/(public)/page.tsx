@@ -8,6 +8,8 @@ import { CtaSection } from "@/components/public/sections/cta-section";
 import { VisionMissionSection } from "@/components/public/sections/vision-mission-section";
 import { listPublishedUniversityPosts } from "@/server/services/posts";
 
+export const dynamic = "force-dynamic";
+
 export default async function HomePage() {
   let posts: Awaited<ReturnType<typeof listPublishedUniversityPosts>> = [];
   try {
