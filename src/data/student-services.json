@@ -112,6 +112,51 @@
                     "A student can enjoy only one scholarship or grant during a particular semester or term.",
                     "Scholarships and grants are revocable if the scholar is found to have violated university rules and regulations, or to have joined an unauthorized student organization or activity."
                   ]
+                },
+                {
+                  "heading": "Grants and Scholarships Application/Renewal",
+                  "subtitle": "ATTENTION: COLLEGE SCHOLARSHIP GRANTEES AND DEPENDENTS FOR SECOND SEMESTER, AY 2026-2027",
+                  "body": "Please be informed that the application/renewal for ALL COLLEGE SCHOLARSHIPS AND GRANTS for the SECOND SEMESTER of AY 2026-2027 is now OPEN. Kindly accomplish the appropriate form until JANUARY 6, 2027.",
+                  "links": [
+                    {
+                      "label": "College BYA",
+                      "tag": "Renewal only",
+                      "url": "https://bit.ly/AUF-BYA-RENEWAL"
+                    },
+                    {
+                      "label": "College Academic Scholarships",
+                      "tag": "New/Renewal",
+                      "url": "https://bit.ly/AUF-ACAD-SCHOLARSHIPS"
+                    },
+                    {
+                      "label": "College E-APA",
+                      "tag": "Renewal only",
+                      "url": "https://bit.ly/AUF-E-APA-RENEWAL"
+                    },
+                    {
+                      "label": "College Dependent's Discount",
+                      "tag": "New/Renewal",
+                      "url": "https://bit.ly/AUF-DEPENDENT-DISC"
+                    },
+                    {
+                      "label": "College Activity & Service Grants",
+                      "tag": "New/Renewal",
+                      "url": "https://bit.ly/AUF-ACT-SERV-GRANT"
+                    },
+                    {
+                      "label": "College PNP/BFP/AFP Dependents",
+                      "tag": "Renewal only",
+                      "url": "https://bit.ly/AUF-PNP_AFP_BFP-DEPENDENT"
+                    },
+                    {
+                      "label": "Other Scholarships/Grants",
+                      "note": "Visit the OSAFA at Room A-208, 2nd Floor, Angeles Hall, AUF Main Campus"
+                    }
+                  ],
+                  "importantNote": [
+                    "All submitted entries will be subject to verification by the College, the Registrar's Office, and the Office of Student Affairs and Financial Aid (OSAFA). Any adjustments to your Student Ledger will be reflected only after your application has been approved.",
+                    "Failure to apply/renew and missing the deadline will result in the forfeiture of the scholarship grant/discount."
+                  ]
                 }
               ]
             },
