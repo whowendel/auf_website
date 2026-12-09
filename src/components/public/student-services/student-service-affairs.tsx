@@ -65,8 +65,67 @@ function ContentBlock({ item, color }: { item: OfficeItem; color: string }) {
               >
                 <div>
                   <p className="mb-1.5 text-sm font-bold" style={{ color }}>{section.heading}</p>
+                  {section.subtitle && (
+                    <p
+                      className="mb-2 rounded-md px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wide"
+                      style={{ background: `${color}10`, color }}
+                    >
+                      {section.subtitle}
+                    </p>
+                  )}
                   {section.body && <p className="text-sm leading-relaxed text-auf-muted">{section.body}</p>}
                   {section.bullets && section.bullets.length > 0 && <BulletList bullets={section.bullets} color={color} />}
+                  {section.links && section.links.length > 0 && (
+                    <ul className="mt-3 space-y-1.5">
+                      {section.links.map((link) => (
+                        <li key={link.label}>
+                          {link.url ? (
+                            <a
+                              href={link.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="group flex items-center justify-between gap-2 rounded-lg border border-auf-border bg-white px-3 py-2 text-xs transition-colors hover:border-navy hover:bg-navy hover:text-white"
+                            >
+                              <span className="flex flex-wrap items-center gap-1.5">
+                                <span className="font-semibold text-navy group-hover:text-white">{link.label}</span>
+                                {link.tag && (
+                                  <span
+                                    className="rounded px-1.5 py-0.5 text-[10px] font-medium group-hover:bg-white/15 group-hover:text-white"
+                                    style={{ background: `${color}12`, color }}
+                                  >
+                                    {link.tag}
+                                  </span>
+                                )}
+                              </span>
+                              <span className="shrink-0 text-[11px] font-semibold text-auf-muted transition-colors group-hover:text-white">
+                                ↗
+                              </span>
+                            </a>
+                          ) : (
+                            <div className="rounded-lg border border-dashed border-auf-border bg-white/70 px-3 py-2 text-xs">
+                              <span className="font-semibold" style={{ color }}>{link.label}: </span>
+                              <span className="text-auf-muted">{link.note}</span>
+                            </div>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {section.importantNote && section.importantNote.length > 0 && (
+                    <div
+                      className="mt-3 rounded-lg border p-3 text-xs leading-relaxed text-auf-muted"
+                      style={{ background: `${color}08`, borderColor: `${color}25` }}
+                    >
+                      <p className="mb-1 text-[10px] font-bold uppercase tracking-[0.15em]" style={{ color }}>
+                        Important
+                      </p>
+                      <div className="space-y-1.5">
+                        {section.importantNote.map((note) => (
+                          <p key={note}>{note}</p>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                 </div>
 
                 {downloads.length > 0 && (
