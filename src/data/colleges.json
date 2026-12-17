@@ -14,7 +14,7 @@
     "sortOrder": 1,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Lilibeth T. Cuison",
       "title": "Dean",
       "photoUrl": null
     },
@@ -1553,7 +1553,7 @@
     "sortOrder": 5,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Lilibeth T. Cuison",
       "title": "Dean",
       "photoUrl": null
     },
@@ -1570,7 +1570,7 @@
         "id": "ccs_cs",
         "slug": "computer-science",
         "name": "Bachelor of Science in Computer Science",
-        "headName": "Ms. Melissa Pantig",
+        "headName": "Ms. Melissa M. Pantig",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "4 years",
@@ -1617,7 +1617,7 @@
         "id": "ccs_it",
         "slug": "information-technology",
         "name": "Bachelor of Science in Information Technology",
-        "headName": "Dr. Joey Avilles",
+        "headName": "Dr. Joey S. Aviles",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "duration": "4 years",
@@ -1722,31 +1722,80 @@
         "id": "ccs_org_jpcs",
         "name": "Junior Philippine Computer Society (JPCS) — AUF Chapter",
         "description": "A recognized student organization for Information Technology and Computer Science students that promotes leadership, technical excellence, academic activities, and participation in technology-related events and competitions.",
-        "advisor": "TBA",
+        "advisor": "Ms. Jenice Anne Visperas",
         "type": "Academic"
       },
       {
         "id": "ccs_org_honsoc",
         "name": "Honor Society (HonSoc)",
         "description": "An academic organization that recognizes and promotes scholastic excellence, leadership, professionalism, and student engagement among high-performing CCS students.",
-        "advisor": "TBA",
+        "advisor": "Dr. James Esquivel",
         "type": "Academic"
       },
       {
         "id": "ccs_org_msd",
         "name": "Multimedia and System Developers (MSD)",
         "description": "A student organization focused on multimedia production, creative design, system development, and collaboration on digital and technology-driven projects.",
-        "advisor": "TBA",
+        "advisor": "Mr. Ulysses Raymond Monsalle & Mr. Jaypee Patdu",
         "type": "Creative"
       },
       {
         "id": "ccs_org_datalink",
         "name": "Datalink",
         "description": "A student-led publication and technology organization dedicated to communication, information dissemination, digital media, and student engagement within the College of Computer Studies.",
-        "advisor": "TBA",
+        "advisor": "Mr. Richard Dilan",
         "type": "Community"
+      },
+      {
+        "id": "ccs_org_acm",
+        "name": "Association for Computing Machinery AUF Chapter",
+        "description": "A student chapter of the Association for Computing Machinery dedicated to advancing computing as a science and profession through technical workshops, research, and collaborative innovation.",
+        "advisor": "Ms. Melissa Pantig",
+        "type": "Academic"
       }
     ],
+    "faculty": {
+      "leads": [
+        {
+          "id": "ccs_lead_dean",
+          "name": "Dr. Lilibeth T. Cuison",
+          "title": "Dean"
+        },
+        {
+          "id": "ccs_lead_asst_dean",
+          "name": "Dr. Adriane Brent S. Castro",
+          "title": "Assistant Dean"
+        },
+        {
+          "id": "ccs_lead_chair_cs",
+          "name": "Ms. Melissa M. Pantig",
+          "title": "Program Chair — Computer Science"
+        },
+        {
+          "id": "ccs_lead_chair_it",
+          "name": "Dr. Joey S. Aviles",
+          "title": "Program Chair — Information Technology"
+        },
+        {
+          "id": "ccs_lead_chair_mma",
+          "name": "Dr. Daisy S. Yap",
+          "title": "Program Chair — Multimedia Arts"
+        }
+      ],
+      "rosterLabel": "Full-Time Faculty",
+      "roster": [
+        "Mr. Richard E. Dilan",
+        "Dr. James A. Esquivel",
+        "Mr. Benedict M. Guarin",
+        "Ms. MA. Joyce V. Macaspac",
+        "Mr. Ullysses Monsale",
+        "Mr. Ray A. Nicolas",
+        "Mr. Jaypee B. Patdu",
+        "Mr. Lester D. Sanga",
+        "Ms. Jenice Anne Marie B. Visperas",
+        "Ms. Leilani S. Palabasan"
+      ]
+    },
     "activities": [
       {
         "id": "ccs_act_codefest",
@@ -1875,12 +1924,20 @@
         "description": "ISO 9001 – 2015 Certification by TUV-SUD."
       },
       {
+        "id": "ccs_acc_paascu_cs",
+        "body": "PAASCU",
+        "program": "BS Computer Science",
+        "level": "Level IV Accredited",
+        "year": "Current",
+        "description": "Level IV Accreditation by the Philippine Accrediting Association of Schools, Colleges and Universities (PAASCU) for the Bachelor of Science in Computer Science program."
+      },
+      {
         "id": "ccs_acc_paascu_computing",
         "body": "PAASCU",
-        "program": "BS Computer Science & BS Information Technology",
+        "program": "BS Information Technology",
         "level": "Level III Accredited",
         "year": "Current",
-        "description": "Level III Accreditation by the Philippine Accrediting Association of Schools, Colleges and Universities (PAASCU) for the Computer Science and Information Technology programs."
+        "description": "Level III Accreditation by the Philippine Accrediting Association of Schools, Colleges and Universities (PAASCU) for the Bachelor of Science in Information Technology program."
       }
     ],
     "recognitions": [
@@ -1973,32 +2030,6 @@
         ]
       }
     ],
-    "topnotches": [
-      {
-        "id": "ccs_top_1",
-        "name": "Maria Clara Delos Santos",
-        "exam": "Civil Service Exam (Professional)",
-        "rank": "1st Place — Region III",
-        "year": "2024",
-        "program": "BS Information Technology"
-      },
-      {
-        "id": "ccs_top_2",
-        "name": "Juan Miguel Reyes",
-        "exam": "ASEAN Programming Contest",
-        "rank": "Top 10 — Southeast Asia",
-        "year": "2024",
-        "program": "BS Computer Science"
-      },
-      {
-        "id": "ccs_top_3",
-        "name": "Sofia Andrea Lim",
-        "exam": "AWS Certified Solutions Architect",
-        "rank": "Top Scorer — Philippines",
-        "year": "2024",
-        "program": "BS Information Systems"
-      }
-    ],
     "cta": {
       "eyebrow": "The AI-Enhanced Advantage",
       "headline": "One College. Three AI-Powered Futures.",
@@ -2024,7 +2055,7 @@
     "sortOrder": 6,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Lilibeth T. Cuison",
       "title": "Dean",
       "photoUrl": null
     },
@@ -5608,7 +5639,7 @@
     "sortOrder": 9,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Lilibeth T. Cuison",
       "title": "Dean",
       "photoUrl": null
     },
@@ -5744,7 +5775,7 @@
     "sortOrder": 10,
     "isActive": true,
     "dean": {
-      "name": "TBA",
+      "name": "Dr. Lilibeth T. Cuison",
       "title": "Dean",
       "photoUrl": null
     },
