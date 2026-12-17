@@ -165,6 +165,8 @@ export type Faculty = {
   leads: FacultyLead[];
   rosterLabel?: string;
   roster: string[];
+  secondaryRosterLabel?: string;
+  secondaryRoster?: string[];
 };
 
 // ─── Leadership / directory entry (dean, assistant dean, coordinators) ──
