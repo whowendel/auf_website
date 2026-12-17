@@ -5,15 +5,23 @@
  * user-supplied and can come from any domain. next/image requires all external
  * hostnames to be whitelisted upfront, which is impractical for arbitrary URLs.
  */
-export function PostCoverImage({ src, alt }: { src: string; alt: string }) {
+export function PostCoverImage({
+  src,
+  alt,
+  maxWidthClass = "max-w-4xl",
+}: {
+  src: string;
+  alt: string;
+  maxWidthClass?: string;
+}) {
   return (
-    <div className="mx-auto max-w-4xl p-6">
+    <div className={`mx-auto w-full ${maxWidthClass} p-6`}>
       <div className="overflow-hidden border border-auf-border">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={src}
           alt={alt}
-          className="h-56 w-full object-cover md:h-72"
+          className="h-auto w-full"
         />
       </div>
     </div>

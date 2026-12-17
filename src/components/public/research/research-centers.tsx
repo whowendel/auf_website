@@ -93,9 +93,20 @@ export function ResearchCenters({ centers }: { centers: ResearchCenters }) {
                           </p>
                           <p className="text-sm text-navy font-semibold">{center.headName}</p>
                           <p className="text-xs text-auf-muted">{center.headTitle}</p>
+                          {center.headEmail && (
+                            <a
+                              href={`mailto:${center.headEmail}`}
+                              className="mt-1 block text-xs text-auf-muted hover:text-navy transition-colors"
+                            >
+                              {center.headEmail}
+                            </a>
+                          )}
+                          {center.phone && (
+                            <p className="mt-2 text-xs text-auf-muted">{center.phone}</p>
+                          )}
                           <a
                             href={`mailto:${center.email}`}
-                            className="mt-2 block text-xs text-navy hover:text-gold transition-colors"
+                            className="mt-1 block text-xs text-navy hover:text-gold transition-colors"
                           >
                             {center.email}
                           </a>

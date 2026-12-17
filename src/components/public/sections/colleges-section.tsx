@@ -57,14 +57,13 @@ export function CollegesSection() {
           {activeColleges.map((c) => {
             const logo = c.mascotLogoWithTextUrl ?? c.mascotLogoUrl;
             const baseColor = c.cardColor;
-            const cardColor = baseColor
-            // TEMPORARY: route CBA card back to main menu
-            const isBlocked = c.slug === "cba";
+            const cardColor = baseColor;
             return (
               <Link
                 key={c.id}
-                href={isBlocked ? "/" : `/c/${c.slug}`}
-                {...(!isBlocked ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                href={`/c/${c.slug}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group flex flex-col items-center gap-3"
               >
                 {/* ── Card (logo + animated bg) ───────────────────── */}

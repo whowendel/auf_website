@@ -1,7 +1,7 @@
 {
   "hero": {
     "eyebrow": "AUF Research and Innovation",
-    "title": "Research",
+    "title": "Welcome to AUF Research",
     "subtitle": "Advancing knowledge, driving innovation, and extending the University's impact through rigorous inquiry, meaningful discovery, and community-centered research."
   },
 
@@ -10,15 +10,15 @@
     "eyebrow": "Why research matters at AUF",
     "title": "Overview",
     "paragraphs": [
-      "Research is the lifeblood of a university committed to truth — and at AUF, it is both a mission and a mandate. Through systematic inquiry, creative exploration, and collaborative discovery, AUF researchers contribute to the advancement of knowledge in ways that directly address the needs of local communities and the global academic community.",
-      "AUF's research ecosystem brings together faculty researchers, student scholars, research centers, and external partners across disciplines — generating outputs that are not only academically rigorous but socially relevant. From health sciences breakthroughs to educational innovations and engineering solutions, AUF research touches every domain of human concern.",
-      "Guided by the Office of the Vice President for Research and Innovation (OVPRI), the university maintains an environment where curiosity is nurtured, excellence is rewarded, and the results of research flow back to the communities they serve."
+      "At Angeles University Foundation, research is more than a scholarly pursuit—it is a commitment to innovation, community impact, and academic excellence. Through the Office of the Vice President for Research and Innovation (OVPRI), AUF empowers faculty, students, and research personnel to explore ideas that shape the future.",
+      "Whether you're seeking funding opportunities, publication support, or collaborative partnerships, this portal serves as your gateway to AUF’s dynamic research ecosystem. From health sciences, business, engineering, technology to social development, our research thrusts reflect the university’s dedication to addressing real-world challenges through evidence-based inquiry.",
+      "We invite you to explore our services, discover groundbreaking projects, and become part of a growing community of scholars who are making a difference—locally and globally."
     ],
     "highlights": [
-      { "label": "Research Centers", "value": "3+" },
-      { "label": "Active Grants", "value": "2" },
-      { "label": "Faculty w/ Scopus/WoS Pubs", "value": "29" },
-      { "label": "Partner Agencies", "value": "TBA" }
+      { "label": "Research Centers", "value": "3" },
+      { "label": "Active Internal Funding Grants", "value": "6" },
+      { "label": "International Publications", "value": "272" },
+      { "label": "Partner Agencies", "value": "5" }
     ]
   },
 
@@ -27,7 +27,8 @@
     "eyebrow": "Our office",
     "title": "Office of the Vice President for Research and Innovation",
     "acronym": "OVPRI",
-    "description": "The Office of the Vice President for Research and Innovation (OVPRI) provides strategic leadership for AUF's research enterprise — coordinating research programs, managing grants, overseeing research centers, and ensuring that the university's research outputs meet national and international standards of excellence.",
+    "description": "The OVPRI serves as the central hub for advancing the research agenda of Angeles University Foundation. Committed to fostering a culture of inquiry, creativity, and evidence-based practice, OVPRI supports faculty, students, and research personnel in producing impactful scholarship that addresses local and global challenges. Through strategic programs, internal funding, and collaborative initiatives, OVPRI empowers the AUF academic community to pursue excellence in research, publication, and innovation. The office also oversees internal funding support, external grant facilitation, ethics review coordination and the development of interdisciplinary research centers.",
+    "auraSummary": "The Angeles University Foundation (AUF) envisions becoming a center of excellence in research in Central Luzon. Guided by the core values of Mabuti (Goodness), Magaling (Excellence), and Malasakit sa Kapwa (Compassion for Others), AURA 2025–2028 aligns interdisciplinary innovation, community impact, and academic excellence with the United Nations Sustainable Development Goals (SDGs).",
     "roles": [
       "Formulate and implement the University's Research and Innovation Agenda",
       "Manage and administer internal and external research grants",
@@ -38,8 +39,10 @@
       "Build partnerships with government, industry, and international research bodies"
     ],
     "contact": {
-      "email": "research@auf.edu.ph",
-      "location": "Main Building, AUF Campus",
+      "email": "ovpri@auf.edu.ph",
+      "phone": "(+63-45) 625-2888 local 1743",
+      "facebook": "https://www.facebook.com/aufovpri/",
+      "location": "AUF Main Campus",
       "hours": "Monday–Friday, 8:00 AM – 5:00 PM"
     }
   },
@@ -47,9 +50,19 @@
   "visionMission": {
     "navLabel": "Vision & Mission",
     "eyebrow": "Our purpose",
-    "title": "Vision & Mission",
-    "vision": "To be a leading research university that generates knowledge contributing to national development and global academic discourse — guided by the Catholic values of truth, excellence, and compassionate service.",
-    "mission": "To cultivate a dynamic research culture at AUF through quality instruction in research methods, provision of research support services, management of competitive grants, and translation of research findings into policies, products, and practices that benefit communities."
+    "title": "OVPRI Vision, Mission, and Goals",
+    "vision": "The Office of the Vice President for Research and Innovation (OVPRI) envisions to emerge as a Center of Excellence in Research in Region III and in the global community.",
+    "mission": "The office is dedicated to the promotion of a strong research, development, and innovation (RDI) culture in the University through the conduct of faculty and institutional researches in the various disciplines which will aid in the different aspects of university management, of curricular development, and of community concerns relevant to societal needs, inspired by a strong Catholic faith and the traditional spiritual and cultural values of the Filipinos.",
+    "goals": [
+      "To design, implement, and monitor institutional research programs;",
+      "To formulate institutional research policies that will foster strong research culture and productivity;",
+      "To spearhead and supervise the conduct of research studies commissioned by government and non-government agencies;",
+      "To extend funding and technical assistance to research activities and identifying other possible sources of funding;",
+      "To establish linkages with other research institutions, researchers, and scientists;",
+      "To facilitate the dissemination of research outputs to local, national, and international communities;",
+      "To monitor the University’s research activities; and",
+      "To address emerging issues concerning research, development, and innovation."
+    ]
   },
 
   "centers": {
@@ -71,8 +84,10 @@
           "Health Informatics and Digital Health",
           "Smart Systems and IoT Applications"
         ],
-        "headName": "TBA",
-        "headTitle": "Center Director",
+        "headName": "Mylene S. Calibjo",
+        "headTitle": "Director",
+        "headEmail": "calibjo.mylene@auf.edu.ph",
+        "phone": "(+63-45) 625-2888 local 1764",
         "email": "cdaic@auf.edu.ph"
       },
       {
@@ -88,125 +103,116 @@
           "Public Health and Epidemiology",
           "Technology Transfer and Commercialization"
         ],
-        "headName": "TBA",
+        "headName": "Mona Lisa B. Lacson, RMT, MSc.",
         "headTitle": "Center Director",
+        "headEmail": "lacson.monalisa@auf.edu.ph",
+        "phone": "(+63-45) 625-2888 local 1717",
         "email": "cari@auf.edu.ph"
       },
       {
         "id": "care",
         "acronym": "CARE",
-        "name": "Center for Applied Research in Education",
-        "description": "CARE focuses on research in teaching, learning, and educational policy — generating evidence-based insights that improve educational practice, curriculum design, and institutional effectiveness at AUF and in partner schools and communities.",
+        "name": "Center for Advanced Research in Education",
+        "description": "CARE advances curriculum, instruction, educational research, and innovation through evidence-informed and future-ready approaches that respond to evolving learner, faculty, and institutional needs.",
         "focus": [
-          "Curriculum Development and Evaluation",
-          "Assessment and Learning Outcomes",
-          "Educational Technology and Blended Learning",
-          "Special Education and Inclusive Practices",
-          "Teacher Professional Development",
-          "Community-Based Education and Literacy"
+          "Educational Platforms",
+          "Curriculum and Instruction",
+          "Language and Linguistics",
+          "Learner-Focused Innovation",
+          "Educational Technology"
         ],
-        "headName": "TBA",
-        "headTitle": "Center Director",
+        "headName": "Dr. Princess P. Santos",
+        "headTitle": "CARE Director",
+        "headEmail": null,
+        "phone": "(+63-45) 625-2888 local 1764",
         "email": "care@auf.edu.ph"
       }
     ]
   },
 
   "thrusts": {
-    "navLabel": "Research Thrusts",
-    "eyebrow": "Where we focus",
-    "title": "Research Thrusts and Priorities",
-    "description": "AUF's Research and Innovation Agenda aligns with the national Harmonized National Research and Development Agenda (HNRDA) and the Sustainable Development Goals (SDGs). The following thrusts reflect the university's disciplinary strengths and its commitment to addressing the most pressing concerns of Philippine society.",
+    "navLabel": "Research Agenda",
+    "eyebrow": "AURA 2025–2028",
+    "title": "Research Agenda",
+    "description": "The AUF Unified Research Agenda (AURA) 2025–2028 defines the university's forward-looking research direction—anchored on Mabuti, Magaling, and Malasakit sa Kapwa, and aligned with the United Nations Sustainable Development Goals (SDGs).",
     "items": [
       {
         "id": "thrust-1",
         "number": 1,
-        "title": "Health Sciences",
-        "description": "Research aimed at improving health outcomes, advancing medical and allied health practice, and addressing the burden of disease in Central Luzon and the Philippines.",
+        "title": "Sustainable Health and Inclusive Well-being",
+        "description": "Focuses on promoting physical, mental, and social well-being through accessible, culturally responsive, and evidence-based healthcare innovations across clinical and community-level approaches (Targeted SDGs: 3, 4, 17).",
         "subtopics": [
-          "Infectious and non-communicable disease research",
-          "Pharmacological and pharmaceutical studies",
-          "Public health, epidemiology, and community health",
-          "Allied health practices: nursing, pharmacy, physical therapy, medical technology",
-          "Mental health and psychosocial wellbeing"
+          "Diagnostic innovations and AI integration in healthcare",
+          "Community-based rehabilitation and participatory health interventions",
+          "Inclusive and culturally competent care in diverse populations",
+          "Herbal medicine validation and pharmaceutical access",
+          "Mental health support systems across the lifespan"
         ]
       },
       {
         "id": "thrust-2",
         "number": 2,
-        "title": "Education",
-        "description": "Research that enhances teaching practice, learning environments, and educational policy — with special focus on basic education, higher education, and inclusive learning.",
+        "title": "Digital Transformation, AI, and Smart Technologies",
+        "description": "Explores the design, integration, and ethical application of digital technologies—such as artificial intelligence (AI), data science, multimedia, and smart systems—to enhance education, governance, health, and enterprise (Targeted SDGs: 4, 9, 11, 12, 16, 17).",
         "subtopics": [
-          "Curriculum development and educational reform",
-          "Assessment, evaluation, and learning outcomes",
-          "Technology-enhanced and blended learning",
-          "Special education and inclusion",
-          "Teacher development and professional growth"
+          "AI-enabled tools for education, business, and health",
+          "Explainable AI and bias mitigation",
+          "IoT, Augmented Reality (AR)/Virtual Reality (VR), and Smart Systems",
+          "Gamification and simulations for learning",
+          "Data privacy and Cybersecurity",
+          "Technology-Enhanced and Data-Driven Library Systems"
         ]
       },
       {
         "id": "thrust-3",
         "number": 3,
-        "title": "Business and Entrepreneurship",
-        "description": "Research that advances enterprise development, economic resilience, and responsible business practice — particularly relevant to the SME landscape of Pampanga and Central Luzon.",
+        "title": "Environmental Sustainability and Climate Action",
+        "description": "Supports interdisciplinary research on environmental conservation, climate resilience, sustainable materials, infrastructure, and disaster risk reduction (Targeted SDGs: 2, 7, 9, 11, 12, 13, 14, 15).",
         "subtopics": [
-          "SME development and entrepreneurship",
-          "Tourism, hospitality, and events management",
-          "Financial literacy and economic behavior",
-          "Sustainable business models",
-          "Supply chain and logistics management"
+          "Urban sustainability and ecological studies",
+          "Disaster-resilient infrastructure",
+          "Renewable energy and circular economy",
+          "Climate change monitoring tools and models",
+          "Sustainable ecosystems and biodiversity conservation"
         ]
       },
       {
         "id": "thrust-4",
         "number": 4,
-        "title": "Engineering and Technology",
-        "description": "Applied research in engineering disciplines that addresses infrastructure, energy, manufacturing, and technological innovation in the Philippine context.",
+        "title": "Equitable and Transformative Education",
+        "description": "Encompasses inclusive, innovative, and responsive educational research aimed at enhancing curriculum, pedagogy, assessment, access, and faculty development from basic education to higher learning (Targeted SDGs: 4, 10, 17).",
         "subtopics": [
-          "Civil and structural engineering",
-          "Electrical and electronics systems",
-          "Industrial engineering and process optimization",
-          "Renewable energy and green technologies",
-          "Architectural design and sustainable construction"
+          "Curriculum reform and teaching innovations",
+          "Digital Readiness, E-Learning Support, and Inclusive Library Services for Research and Learning",
+          "Scholarship of Teaching and Learning, and faculty development",
+          "Support systems for disadvantaged learners",
+          "Inclusive education for non-traditional students"
         ]
       },
       {
         "id": "thrust-5",
         "number": 5,
-        "title": "Information and Communication Technology",
-        "description": "Research at the intersection of computing, information systems, and society — addressing digital transformation, cybersecurity, and AI-driven solutions for Philippine industries.",
+        "title": "Socioeconomic Innovation, Governance, and Public Policy",
+        "description": "Explores innovative approaches to economic development, good governance, and public policy that foster inclusive and sustainable growth (Targeted SDGs: 1, 8, 9, 10, 11, 16, 17).",
         "subtopics": [
-          "Artificial intelligence and machine learning applications",
-          "Cybersecurity and data privacy",
-          "Software engineering and systems development",
-          "Digital governance and e-government",
-          "Human-computer interaction and UX"
+          "Entrepreneurship and innovation in local businesses",
+          "Governance models and criminology research",
+          "Sustainable tourism and cultural promotion",
+          "Workforce development and labor equity",
+          "Policy integration and evidence-informed governance"
         ]
       },
       {
         "id": "thrust-6",
         "number": 6,
-        "title": "Social Sciences and Humanities",
-        "description": "Research that explores the human dimensions of society — examining culture, language, governance, and social change through rigorous social-scientific and humanistic inquiry.",
+        "title": "Cultural Identity, Values Formation, and the Creative Industry",
+        "description": "Focuses on advancing national identity, ethical values, and cultural preservation through research in the humanities, creative arts, and media (Targeted SDGs: 4, 11, 16, 17).",
         "subtopics": [
-          "Socio-cultural studies and heritage preservation",
-          "Political science and governance",
-          "Psychology and behavioral research",
-          "Communication and media studies",
-          "Language, literature, and Filipino identity"
-        ]
-      },
-      {
-        "id": "thrust-7",
-        "number": 7,
-        "title": "Environmental and Natural Sciences",
-        "description": "Research addressing environmental sustainability, biodiversity, climate change, and the responsible stewardship of natural resources in the Philippine context.",
-        "subtopics": [
-          "Biodiversity and ecosystems research",
-          "Climate change adaptation and mitigation",
-          "Water resources and waste management",
-          "Urban ecology and environmental planning",
-          "Agricultural science and food security"
+          "Preservation of Filipino heritage and local culture",
+          "Spiritual and Catholic identity in education",
+          "Creative media for education and advocacy",
+          "Youth civic engagement and values formation",
+          "Culturally-rooted multimedia content"
         ]
       }
     ]
@@ -216,7 +222,84 @@
     "navLabel": "Services & Support",
     "eyebrow": "How we support researchers",
     "title": "Research Services and Support",
-    "description": "OVPRI provides a comprehensive suite of research support services to AUF faculty and students — from conceptualization and funding to publication and dissemination.",
+    "description": "The Office of the Vice President for Research and Innovation (OVPRI) provides a comprehensive suite of services to support AUF faculty, researchers, and students throughout the research lifecycle. These services are designed to enhance research quality, increase publication success, and foster a culture of scholarly excellence.",
+    "programs": [
+      {
+        "id": "svc-ipa",
+        "title": "International Publication Award (IPA)",
+        "description": "In alignment with AUF’s commitment to becoming a recognized Center of Excellence in Research, this prestigious award serves both as a catalyst and a tribute to the outstanding scholarly contributions of AUF faculty, academic support staff, and non-teaching personnel for each qualifying publication.",
+        "bullets": [],
+        "link": { "label": "Submit IPA Application", "href": "http://bit.ly/AUF-IPA" }
+      },
+      {
+        "id": "svc-helpdesk",
+        "title": "Research Publication Help Desk",
+        "description": "A dedicated support system for underperforming units and faculty needing assistance in preparing research outputs for publication.",
+        "bullets": [
+          "Journal search and matching (top 5 indexed journals)",
+          "Statistical verification and feedback",
+          "Proofreading and language editing",
+          "Publication Analysis Report with journal recommendations"
+        ],
+        "link": null
+      },
+      {
+        "id": "svc-pmp",
+        "title": "Peer Mentoring on Developing Proposals for External Research Funding",
+        "description": "The Peer Mentoring Program (PMP) equips AUF faculty-researchers with team-focused guidance to develop competitive project proposals, connecting researchers with mentors and funding opportunities.",
+        "bullets": [
+          "Skills in proposal writing and planning",
+          "Alignment with suitable funding sources",
+          "Collaborative support to refine methodologies and project design"
+        ],
+        "link": null
+      },
+      {
+        "id": "svc-cdaic",
+        "title": "Statistical and Methodological Support",
+        "description": "CDAIC provides expert support to researchers in all stages of quantitative and computational research, helping ensure high-quality, reliable, and valid results.",
+        "bullets": [
+          "Statistical Consultation – guidance on research design, data analysis planning, and interpretation of results.",
+          "Instrument Reliability and Validity – assessment and certification of research instruments to ensure they meet required standards.",
+          "Data Processing and Analysis – handling datasets, performing statistical analyses, and guidance for predictive modeling and complex analyses."
+        ],
+        "link": { "label": "CDAIC Service Request Form", "href": "https://bit.ly/cdaic-service-request" }
+      },
+      {
+        "id": "svc-internal",
+        "title": "Internal Funding Mechanism",
+        "description": "Administered by OVPRI, the AUF Internal Funding Program provides financial support to faculty and research personnel for scholarly projects.",
+        "bullets": [
+          "Address urgent societal challenges through solution-oriented research",
+          "Support early-career researchers in launching independent studies",
+          "Strengthen institutional research capacity and interdisciplinary collaboration",
+          "Contribute to national and global development goals through evidence-based inquiry"
+        ],
+        "link": { "label": "Inquire via ovpri@auf.edu.ph", "href": "mailto:ovpri@auf.edu.ph" }
+      },
+      {
+        "id": "svc-external",
+        "title": "External Funding Facilitation",
+        "description": "OVPRI helps researchers identify and apply for grants from national and international agencies.",
+        "bullets": [
+          "DOST, CHED, CLHRDC, and private foundations",
+          "Proposal endorsement and compliance review",
+          "Monitoring and reporting support"
+        ],
+        "link": null
+      },
+      {
+        "id": "svc-advising",
+        "title": "Research Advising and Capacity Building",
+        "description": "Professional development programs for faculty and research advisors.",
+        "bullets": [
+          "Training on research ethics, publication strategies, and peer review",
+          "Mentoring for early-career researchers",
+          "Collaborative research facilitation across colleges/units"
+        ],
+        "link": null
+      }
+    ],
     "categories": [
       {
         "id": "ethics",
@@ -426,8 +509,7 @@
     "title": "Research Metrics and Impact",
     "description": "AUF's research output and funding performance, tracked against national and international benchmarks.",
     "rankings": {
-      "theQs": "The university has also achieved sustained visibility in international rankings, consistently appearing in multiple Times Higher Education (THE) Impact Rankings categories such as SDG 3, SDG 4, SDG 5, and SDG 11 between 2023 and 2025, as well as maintaining a QS World University Ranking position in 2025. Compared to regional peers, AUF's publication volume remains competitive and has shown steady year-on-year growth, enabling it to sustain its presence in global ranking tables. To maintain and improve its international standing, AUF must continue increasing high-quality indexed publications, expand participation across colleges, and strengthen research visibility initiatives to ensure higher impact and recognition in future THE and QS rankings.",
-      "wuri": "In the 2025 WURI Rankings, AUF earned two significant recognitions that underscore its commitment to innovation and transformative education. AUF placed 52nd in the Infrastructure/Technology (B6) category for its AUFlex Academy, a flagship faculty development program offering flexible, technology-driven micro-courses through the MyCLASS platform. Designed to enhance teaching effectiveness and promote student-centered learning, the AUFlex Academy engaged 616 faculty members across all colleges, achieving a 73% average completion rate. The initiative incorporated Project Zero Thinking Routines and received highly favorable feedback for its practical design and impact on classroom practices. Its success was made possible through the collaborative efforts of CARE, OVPAA, HRDC, CQICs, and AB Communication students."
+      "theQs": "The university has also achieved sustained visibility in international rankings, consistently appearing in multiple Times Higher Education (THE) Impact Rankings categories such as SDG 3, SDG 4, SDG 5, and SDG 11 between 2023 and 2025, as well as maintaining a QS World University Ranking position in 2025. Compared to regional peers, AUF's publication volume remains competitive and has shown steady year-on-year growth, enabling it to sustain its presence in global ranking tables. To maintain and improve its international standing, AUF must continue increasing high-quality indexed publications, expand participation across colleges, and strengthen research visibility initiatives to ensure higher impact and recognition in future THE and QS rankings."
     },
     "facultyPublications": {
       "title": "Full-time Faculty with Publications in Scopus, Web of Science, or ASEAN Citation-Indexed Journals",
@@ -534,6 +616,44 @@
         "date": "TBA",
         "description": "The Philippine Council for Health Research and Development is accepting applications for its competitive grant program. Contact OVPRI for endorsement processing."
       }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "question": "How do I apply for Internal Funding?",
+        "answer": "Please refer to the Internal Funding Application Guide for detailed instructions.",
+        "link": null
+      },
+      {
+        "id": "faq-2",
+        "question": "How do I apply for an Ethics Review?",
+        "answer": "You may follow the Step-by-Step Ethics Review Process provided in the OVPRI Ethics Review folder.",
+        "link": { "label": "Ethics Review Guidelines & Forms", "href": "https://drive.google.com/drive/folders/1o8t3HzbL1fOvLHfY7acQdzHAzqNoxZ-C?usp=drive_link" }
+      },
+      {
+        "id": "faq-3",
+        "question": "Do you accept Ethics Review applications from outside clients?",
+        "answer": "Yes, we welcome submissions from researchers from other institutions.",
+        "link": null
+      },
+      {
+        "id": "faq-4",
+        "question": "How much is the Ethics Review fee?",
+        "answer": "Please refer to the Table of Fees for a complete breakdown of applicable charges.",
+        "link": null
+      },
+      {
+        "id": "faq-5",
+        "question": "Who is qualified to apply for an Ethics Review?",
+        "answer": "All AUF and non-AUF graduate and undergraduate students, faculty members, researchers, and private individuals are eligible to apply.",
+        "link": null
+      },
+      {
+        "id": "faq-6",
+        "question": "What laboratory services do you offer?",
+        "answer": "Please see the Laboratory Services and Fees for a full list of available services.",
+        "link": null
+      }
     ]
   },
 
@@ -550,39 +670,71 @@
     "featuredResearchers": [
       {
         "id": "researcher-1",
-        "name": "TBA",
-        "title": "PhD",
-        "college": "College of Computer Studies",
-        "specialization": "Artificial Intelligence & Machine Learning",
+        "name": "Dr. Raphael Enrique G. Tiongco",
+        "title": "Program Chair, Health Sciences",
+        "college": "College of Allied Medical Professions / Graduate School",
+        "specialization": "Meta-analysis, Molecular diagnostics, Biomarker research, Diabetes & metabolism, Public health",
+        "email": "tiongco.raphael@auf.edu.ph",
         "photoUrl": null,
-        "researchHighlights": ["TBA publications in ISI/Scopus-indexed journals", "Active DOST-funded project", "Research mentor for graduate students"]
+        "researchHighlights": [
+          "International Publication Awardee (2019–2025); CLHRDC Best Mentor in Health Research (2023)",
+          "7 recent 2025 publications in Egyptian Journal of Internal Medicine, Journal of Cancer Education, Personalized Medicine, and Journal of Diabetes & Metabolic Disorders",
+          "Ongoing research on platelet-rich plasma therapy, in-house ELISA diagnostics, and ANN-based UTI detection"
+        ]
       },
       {
         "id": "researcher-2",
-        "name": "TBA",
-        "title": "PhD",
-        "college": "College of Nursing",
-        "specialization": "Public Health & Community Nursing",
+        "name": "Dr. Carmela S. Dizon",
+        "title": "Professor 7",
+        "college": "Graduate School",
+        "specialization": "Education, Psychology, Human Resource Management",
+        "email": "dizoncs@auf.edu.ph",
         "photoUrl": null,
-        "researchHighlights": ["Community health research in Pampanga", "Collaborative research with PCHRD", "IRB Board Member"]
+        "researchHighlights": [
+          "International Publication Awardee (2014, 2019, 2020)",
+          "Published extensively in Scopus/ISI-indexed journals (Asian EFL Journal, Tohoku Journal of Experimental Medicine, IEIT, IJRSI)",
+          "12 ongoing collaborative projects in STEM education, AI-assisted learning, student wellbeing, and educational management"
+        ]
       },
       {
         "id": "researcher-3",
-        "name": "TBA",
-        "title": "EdD",
-        "college": "College of Education",
-        "specialization": "Educational Technology & Curriculum",
+        "name": "Rudena A. Madayag",
+        "title": "RN, MAN, PhDc · Assistant Professor",
+        "college": "College of Nursing / Graduate School",
+        "specialization": "Clinical Nursing, Nursing Education, Community & Public Health, Healthcare Innovation",
+        "email": "madayag.rudena@auf.edu.ph",
         "photoUrl": null,
-        "researchHighlights": ["Published in the Asia-Pacific Journal of Education", "Curriculum consultant for DepEd Region III", "CARE Research Center affiliate"]
+        "researchHighlights": [
+          "Best Presenter / Best Abstract awards at international and national nursing research conferences (2023–2025)",
+          "9 recent 2024–2025 publications in Belitung Nursing Journal, Cureus, ScienceDirect, and Women's Health Nursing",
+          "5 ongoing studies on OSCE feedback, ICU nursing education, antimicrobial stewardship, and transcultural caring"
+        ]
       },
       {
         "id": "researcher-4",
-        "name": "TBA",
-        "title": "PhD",
-        "college": "College of Engineering and Architecture",
-        "specialization": "Environmental Engineering & Sustainability",
+        "name": "Dr. Joey S. Aviles",
+        "title": "Program Chair, IT Programs",
+        "college": "College of Computer Studies / Graduate School",
+        "specialization": "Data Science, Machine Learning, Artificial Intelligence",
+        "email": "aviles.joey@auf.edu.ph",
         "photoUrl": null,
-        "researchHighlights": ["CARI Director", "Externally funded projects in environmental remediation", "National research award recipient"]
+        "researchHighlights": [
+          "Published in Springer, AIP Conference Proceedings, and IGI Global (2025)",
+          "Research on Whale Optimization Algorithms, ML-based road accident management, and AI dependency in tertiary education"
+        ]
+      },
+      {
+        "id": "researcher-5",
+        "name": "Roselle Arbas",
+        "title": "Assistant Dean",
+        "college": "College of Allied Medical Professions",
+        "specialization": "Pharmacy & Public Health",
+        "email": "arbas.roselle@auf.edu.ph",
+        "photoUrl": null,
+        "researchHighlights": [
+          "Published meta-analysis on plasma adiponectin levels in diabetes mellitus (Egyptian Journal of Internal Medicine)",
+          "Co-adviser/co-author on women's health and targeted public health intervention frameworks"
+        ]
       }
     ]
   }

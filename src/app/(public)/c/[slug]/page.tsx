@@ -43,8 +43,6 @@ export async function generateViewport({ params }: Params): Promise<Viewport> {
 
 export default async function CollegeMicrositePage({ params }: Params) {
   const { slug } = await params;
-  // TEMPORARY: block access to CBA microsite
-  if (slug === "cba") redirect("/");
   const college = getCollegeBySlug(slug);
   if (!college || !college.isActive) notFound();
 

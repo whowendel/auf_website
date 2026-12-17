@@ -23,6 +23,20 @@ export function ResearchVisionMission({ vm }: { vm: ResearchVisionMission }) {
           </div>
         ))}
       </div>
+
+      {vm.goals && vm.goals.length > 0 && (
+        <div className="mt-8 rounded-2xl border border-auf-border bg-off-white p-6 md:p-8">
+          <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-gold">Goals</p>
+          <ul className="grid gap-3 md:grid-cols-2">
+            {vm.goals.map((goal, i) => (
+              <li key={i} className="flex items-start gap-3 text-sm text-auf-muted">
+                <span aria-hidden className="mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-navy/40" />
+                <span className="leading-relaxed">{goal}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }

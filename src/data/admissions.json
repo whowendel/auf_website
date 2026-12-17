@@ -7,10 +7,18 @@
 
   "testing": {
     "navLabel": "Testing Dates",
-    "eyebrow": "Know before you go",
-    "title": "Testing Dates",
-    "description": "AUF administers admission tests to assess applicants' academic readiness. Review the examination schedules, registration requirements, and test guidelines below.",
-    "note": "Test schedules are updated each academic term. For the most current schedule, contact the Testing and Admissions Office at admissions@auf.edu.ph.",
+    "eyebrow": "Academic Year 2027–2028",
+    "title": "Admissions Testing Schedules",
+    "description": "Plan ahead for your admission to Angeles University Foundation (AUF). Please take note of the scheduled testing dates and the corresponding deadlines for application submission and payment of the application fee.",
+    "importantNotice": "Application submission and payment of the application fee must be completed on or before the deadline indicated for the selected testing batch.",
+    "exceptions": [
+      "Covers College and Basic Education applicants only.",
+      "Grade School (GS): No admissions test is required for new applicants.",
+      "School of Law (SOL) and School of Medicine (SOM): Admissions testing schedules are arranged and managed by the respective schools."
+    ],
+    "note": "For further information and admission-related inquiries, contact the AUF Admissions Office through the Admissions Team Email Directory (https://bit.ly/AdmissionsTeam-Emails) or follow facebook.com/MagingAngelenean.",
+    "emailDirectoryUrl": "https://bit.ly/AdmissionsTeam-Emails",
+    "facebookUrl": "https://facebook.com/MagingAngelenean",
     "examTypes": [
       {
         "id": "aufcat",
@@ -19,10 +27,10 @@
         "description": "The primary admission examination for all incoming freshmen applicants to undergraduate programs. Covers verbal ability, numerical reasoning, abstract reasoning, and general knowledge.",
         "eligibility": "Senior High School graduates or incoming Grade 12 students within the academic year of application.",
         "registrationSteps": [
-          "Accomplish and submit the online application form at admissions.auf.edu.ph",
-          "Upload required documents (Form 138, Certificate of Good Moral Character, 2×2 ID photo)",
-          "Pay the non-refundable application/testing fee",
-          "Receive examination schedule and permit via email"
+          "Accomplish and submit the online application form via MyAU (http://bit.ly/myAUapply)",
+          "Upload required documents (Report Card / Form 138, PSA Birth Certificate, 2×2 ID photo, Recommendation Form)",
+          "Pay the non-refundable application and testing fee",
+          "Receive examination schedule and permit via email / MyAU"
         ],
         "testingFee": "TBA"
       },
@@ -31,10 +39,10 @@
         "name": "Transfer Admission Test",
         "acronym": "TAT",
         "description": "For applicants with at least one year of college credits from another institution. Includes a subject-area component relevant to the degree program being applied for.",
-        "eligibility": "College-level transferees with Official Transcript of Records (OTR) from previous school.",
+        "eligibility": "College-level transferees with Official Transcript of Records (TOR) and Transfer Credentials from previous school.",
         "registrationSteps": [
-          "Obtain a Transfer Credential from the previous school",
-          "Submit transfer application form with OTR and honorable dismissal",
+          "Obtain Transfer Credentials from the previous school",
+          "Submit transfer application form with TOR and Transfer Credentials via MyAU",
           "Pay the application/testing fee",
           "Await scheduling confirmation from Admissions"
         ],
@@ -48,49 +56,109 @@
         "eligibility": "Bachelor's degree holders (or equivalent) applying to graduate programs. Some programs may require additional credentials.",
         "registrationSteps": [
           "Submit Graduate School application form with academic credentials",
-          "Provide two letters of recommendation from former professors or supervisors",
+          "Provide recommendation form(s) from former professors or employers",
           "Pay the testing fee",
           "Complete personal statement/letter of intent as required by the program"
         ],
         "testingFee": "TBA"
       }
     ],
-    "schedule": [
+    "scheduleCategories": [
       {
-        "id": "sched-1",
-        "examType": "AUFCAT",
-        "batch": "Batch 1",
-        "registrationDeadline": "TBA",
-        "examDate": "TBA",
-        "venue": "AUF Main Campus, Angeles City",
-        "slots": "Limited slots available"
+        "id": "college",
+        "title": "I. College Admissions",
+        "tables": [
+          {
+            "id": "college-regular",
+            "title": "A. Regular Admission Testing Schedule",
+            "subtitle": "",
+            "reminder": "",
+            "headers": ["Testing Batch", "Testing Date", "Application and Payment Deadline"],
+            "rows": [
+              ["Batch 1", "December 12, 2026", "December 9, 2026"],
+              ["Batch 2", "January 23, 2027", "January 20, 2027"],
+              ["Batch 3", "February 27, 2027", "February 24, 2027"],
+              ["Batch 4", "April 3, 2027", "March 31, 2027"],
+              ["Batch 5", "May 8, 2027", "May 5, 2027"],
+              ["Special Batch", "June 5, 2027", "June 2, 2027"]
+            ]
+          },
+          {
+            "id": "college-nursing",
+            "title": "B. BS Nursing Admission Testing Schedule",
+            "subtitle": "The BS Nursing admission test is available during FOUR BATCHES ONLY. Please refer to the schedule below before applying.",
+            "reminder": "BS Nursing applicants may take the admission test only during the four batches listed above. The May 8, 2027 and June 5, 2027 testing dates are not included in the BS Nursing testing schedule.",
+            "headers": ["Testing Batch", "Testing Date", "Application and Payment Deadline"],
+            "rows": [
+              ["Batch 1", "December 12, 2026", "December 9, 2026"],
+              ["Batch 2", "January 23, 2027", "January 20, 2027"],
+              ["Batch 3", "February 27, 2027", "February 24, 2027"],
+              ["Batch 4", "April 3, 2027", "March 31, 2027"]
+            ]
+          },
+          {
+            "id": "college-bsot",
+            "title": "C. BS Occupational Therapy (BSOT) Admission Testing Schedule",
+            "subtitle": "The BS Occupational Therapy admission test will be offered during THREE BATCHES ONLY. Please refer to the designated testing dates below.",
+            "reminder": "BSOT applicants may take the admission test only during the three batches listed above. The April 3, May 8, and June 5, 2027 testing dates are not included in the BSOT regular testing schedule.",
+            "headers": ["Testing Batch", "Testing Date", "Application and Payment Deadline"],
+            "rows": [
+              ["Batch 1", "December 12, 2026", "December 9, 2026"],
+              ["Batch 2", "January 23, 2027", "January 20, 2027"],
+              ["Batch 3", "February 27, 2027", "February 24, 2027"]
+            ]
+          },
+          {
+            "id": "college-online",
+            "title": "D. Online Admission Testing Schedule",
+            "subtitle": "Online admission testing is available for both College and Basic Education applicants on the following dates. Please refer to the official AUF admissions guidelines for online testing procedures and requirements.",
+            "reminder": "",
+            "headers": ["Online Testing Batch", "Testing Date", "Eligible Applicants"],
+            "rows": [
+              ["Online Batch 1", "April 17, 2027", "College and Basic Education"],
+              ["Online Batch 2", "May 22, 2027", "College only"]
+            ]
+          }
+        ]
       },
       {
-        "id": "sched-2",
-        "examType": "AUFCAT",
-        "batch": "Batch 2",
-        "registrationDeadline": "TBA",
-        "examDate": "TBA",
-        "venue": "AUF Main Campus, Angeles City",
-        "slots": "Limited slots available"
-      },
-      {
-        "id": "sched-3",
-        "examType": "Transfer Admission Test",
-        "batch": "Rolling Basis",
-        "registrationDeadline": "Walk-in or by appointment",
-        "examDate": "By appointment",
-        "venue": "AUF Admissions Office",
-        "slots": "By appointment only"
-      },
-      {
-        "id": "sched-4",
-        "examType": "Graduate School Admission Test",
-        "batch": "Rolling Basis",
-        "registrationDeadline": "At least 1 week before preferred exam date",
-        "examDate": "By schedule",
-        "venue": "AUF Graduate School",
-        "slots": "By schedule"
+        "id": "basic-ed",
+        "title": "II. Basic Education Admissions",
+        "tables": [
+          {
+            "id": "basiced-regular",
+            "title": "A. Regular Admission Testing Schedule",
+            "subtitle": "The following testing schedules are for applicants entering Grade 1, Grade 7, and Grade 11.",
+            "reminder": "",
+            "headers": ["Testing Batch", "Applicants", "Testing Date", "Application and Payment Deadline"],
+            "rows": [
+              ["Batch 1", "Grade 1, Grade 7, and Grade 11", "February 27, 2027", "February 24, 2027"],
+              ["Batch 2", "Grade 1, Grade 7, and Grade 11", "April 3, 2027", "March 31, 2027"],
+              ["Batch 3", "Grade 1, Grade 7, and Grade 11", "May 8, 2027", "May 5, 2027"]
+            ]
+          },
+          {
+            "id": "basiced-online",
+            "title": "B. Online Admission Testing Schedule",
+            "subtitle": "Online admission testing is also available for Basic Education applicants.",
+            "reminder": "",
+            "headers": ["Online Testing Batch", "Testing Date", "Eligible Applicants"],
+            "rows": [
+              ["Online Batch 1", "April 17, 2027", "College and Basic Education"]
+            ]
+          },
+          {
+            "id": "basiced-transferees",
+            "title": "C. Transferee Applicants",
+            "subtitle": "The testing schedule for the following transferee applicants will be announced at a later date.",
+            "reminder": "",
+            "headers": ["Applicant Category", "Testing Schedule"],
+            "rows": [
+              ["Grade 2 to Grade 5 transferees", "TO BE ANNOUNCED"],
+              ["Grade 8 to Grade 9 transferees", "TO BE ANNOUNCED"]
+            ]
+          }
+        ]
       }
     ]
   },
@@ -100,64 +168,110 @@
     "eyebrow": "Step by step",
     "title": "Application Guide",
     "intro": "Applying to AUF is a straightforward process. Follow these steps to complete your application from start to enrollment.",
+    "detailedGuideUrl": "https://bit.ly/ApplyingMyAU",
+    "emailDirectoryUrl": "https://bit.ly/AdmissionsTeam-Emails",
+    "facebookUrl": "https://facebook.com/MagingAngelenean",
     "steps": [
       {
         "id": "step-1",
         "number": 1,
         "title": "Choose Your Program",
-        "description": "Explore AUF's colleges and programs to find the right fit for your interests and career goals. Browse the Academics section or visit college microsites for detailed program information.",
-        "tips": ["Review admission requirements specific to your chosen program", "Consider attending an open house or campus tour", "Talk to current students or alumni of the program"]
+        "description": "Explore AUF's colleges and academic programs to find the one that best matches your interests, strengths, and career goals. Visit the Academics section of the AUF website or check out the respective college microsites to learn more about each program.",
+        "tips": [
+          "Review admission requirements specific to your chosen program",
+          "Consider attending an open house or campus tour to get to know AUF",
+          "Talk to current students or alumni to learn about their experiences"
+        ]
       },
       {
         "id": "step-2",
         "number": 2,
         "title": "Accomplish the Online Application",
-        "description": "Complete the AUF online application form at admissions.auf.edu.ph. Provide accurate and complete personal, academic, and contact information.",
-        "tips": ["Prepare a valid email address — all communications will be sent there", "Double-check all information before submitting", "Note your application reference number for follow-up"]
+        "description": "Complete the online application form through MyAU (http://bit.ly/myAUapply). Make sure to provide accurate and complete personal, academic, and contact information.",
+        "link": { "label": "Apply via MyAU", "href": "http://bit.ly/myAUapply" },
+        "tips": [
+          "Use an active and valid email address, as important announcements and application updates will be sent there.",
+          "Double-check all the information you provide before submitting your application.",
+          "Take note of your temporary ID number for future reference and follow-ups."
+        ]
       },
       {
         "id": "step-3",
         "number": 3,
-        "title": "Submit Required Documents",
-        "description": "Upload or submit the following documents to the Admissions Office. Incomplete submissions may delay your application.",
+        "title": "Upload Required Documents",
+        "description": "Log in to your MyAU account and upload the following application requirements:",
         "requirements": [
-          "Original Form 138 / Report Card",
-          "Certificate of Good Moral Character (signed by the school principal)",
+          "Report Card / Form 138 from your previous grade level",
           "PSA-authenticated Birth Certificate",
-          "2×2 ID photos (recent, with white background)",
-          "School ID or any valid government ID",
-          "For transferees: Official Transcript of Records and Honorable Dismissal"
-        ]
+          "Recent 2 × 2 ID photo with a white background",
+          "For transferees: Official Transcript of Records (TOR) and Transfer Credentials",
+          "Recommendation Form: Must be accomplished by your class adviser or Guidance Counselor and submitted separately."
+        ],
+        "link": { "label": "Recommendation Form Instructions", "href": "https://bit.ly/RecoFormsAY2728" },
+        "importantReminder": "Make sure all required documents are complete and clearly uploaded. The Admissions Team will evaluate your submissions and notify you of any additional requirements or instructions. Please wait for confirmation before proceeding to the next step."
       },
       {
         "id": "step-4",
         "number": 4,
         "title": "Pay the Application and Testing Fee",
-        "description": "Settle the non-refundable application and testing fee at the AUF Cashier or via the designated online payment channels. Present proof of payment to the Admissions Office.",
-        "tips": ["Keep your official receipt — you will need it to claim your test permit", "Online payment options available at admissions.auf.edu.ph"]
+        "description": "Once you receive the payment instructions from the Admissions Team, pay the non-refundable application and testing fee through the AUF Cashier or the designated online payment channels. Submit your proof of payment to the Admissions Office as instructed.",
+        "link": { "label": "Admissions Team Email Directory", "href": "https://bit.ly/AdmissionsTeam-Emails" },
+        "tips": [
+          "Keep your official receipt or proof of payment. You will need this when claiming your test permit.",
+          "For inquiries about online payment options, contact the Admissions Team through the Admissions Team Email Directory."
+        ]
       },
       {
         "id": "step-5",
         "number": 5,
-        "title": "Take the AUF Admission Test",
-        "description": "Appear at the designated venue on your scheduled examination date. Bring your test permit and a valid ID. Arrive at least 30 minutes before the exam.",
-        "tips": ["No entrance will be allowed after the exam has started", "Calculators and electronic devices are not permitted unless specified", "Dress appropriately and follow campus policies"]
+        "title": "Take the AUF College Admission Test",
+        "description": "Get ready for your AUFCAT! Report to your designated examination venue on your scheduled test date. Bring your test permit and a valid ID, and make sure to arrive at least 30 minutes before your scheduled examination.",
+        "tips": [
+          "Read the examination reminders and instructions indicated on your test permit.",
+          "Get enough rest and be at the examination venue on time!"
+        ]
       },
       {
         "id": "step-6",
         "number": 6,
         "title": "Await Examination Results",
-        "description": "Results are typically released within a week of the examination date. You will receive an email notification at the address provided in your application. You may also check the Admissions Office in person.",
-        "tips": ["Check your spam/junk folder if you do not receive an email", "Results are valid for one academic year only"]
+        "description": "For non-quota programs, examination results are typically released within two working days after the examination, provided that all required documents have been submitted and are complete. For quota programs, applicants are required to undergo a series of evaluations, which may vary depending on the chosen program (additional examinations, interviews, and other assessment procedures).",
+        "quotaPrograms": [
+          "BS Nursing",
+          "BS Human Biology",
+          "BS Medical Technology",
+          "BS Occupational Therapy",
+          "BS Pharmacy",
+          "BS Radiologic Technology",
+          "BS Physical Therapy"
+        ],
+        "importantReminder": "All updates, evaluation schedules, and admission decisions will be issued through your MyAU account and registered email address. Regularly check both channels for announcements and instructions. The release of results and admission decisions may vary depending on your chosen program.",
+        "tips": [
+          "Regularly check your MyAU account for application updates and announcements.",
+          "Make sure all required documents have been uploaded to your MyAU account to avoid delays in the processing of your application.",
+          "Check your spam or junk folder if you do not receive an email notification.",
+          "Make sure your registered email address is active and accessible."
+        ]
       },
       {
         "id": "step-7",
         "number": 7,
-        "title": "Complete Enrollment",
-        "description": "Upon receiving your Notice of Acceptance, proceed to enrollment during the designated enrollment period. Bring all original documents and the required enrollment fees.",
-        "tips": ["Enrollment periods are strictly observed — do not miss your assigned schedule", "Secure your slot early as programs have limited enrollment capacity", "Consult the Admissions Office for scholarship and financial assistance applications"]
+        "title": "Wait for Notice to Enroll",
+        "description": "Congratulations on receiving your Notice of Acceptance! If you are accepted into a quota program, pay the required reservation fee within the prescribed period to secure your slot. Applicants accepted into non-quota programs may also pay the reservation fee to secure their place in the program. Once the enrollment period begins, follow the prescribed enrollment procedures and schedule, and prepare all required enrollment documents.",
+        "tips": [
+          "Take note of your assigned enrollment schedule. Enrollment periods and deadlines are strictly observed.",
+          "Watch your registered email address for the enrollment schedule, instructions, and other important announcements from AUF.",
+          "Prepare all the necessary documents ahead of time to make your enrollment process smoother."
+        ]
       }
     ]
+  },
+
+  "applicationRequirements": {
+    "navLabel": "Application Requirements",
+    "eyebrow": "Checklist",
+    "title": "Application Requirements",
+    "description": "Prepare the required documents for your applicant category before submitting your online application through MyAU. Detailed per-category requirements will be published here shortly."
   },
 
   "programs": {
