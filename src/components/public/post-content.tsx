@@ -48,9 +48,14 @@ function renderNode(node: Node, key: number): React.ReactNode {
       const src = availableImageUrl(String(node.attrs?.src ?? ""));
       if (!src) return null;
       return (
-        <figure key={key}>
+        <figure key={key} className="w-full">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={src} alt={String(node.attrs?.alt ?? "")} loading="lazy" />
+          <img
+            src={src}
+            alt={String(node.attrs?.alt ?? "")}
+            loading="lazy"
+            className="h-auto w-full"
+          />
         </figure>
       );
     }
