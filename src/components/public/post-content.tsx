@@ -14,27 +14,34 @@ type Node = {
 
 const SAFE_HREF = /^(https?:|mailto:)/i;
 
+const HEADING_CLASSES: Record<number, string> = {
+  1: "pt-4 font-display text-2xl font-bold text-navy md:text-3xl",
+  2: "pt-4 font-display text-xl font-bold text-navy md:text-2xl",
+  3: "pt-3 font-display text-lg font-bold text-navy md:text-xl",
+};
+
 function renderNode(node: Node, key: number): React.ReactNode {
   switch (node.type) {
     case "doc":
       return (
-        <div key={key} className="prose prose-neutral max-w-none">
+        <div key={key} className="space-y-5 text-[16px] leading-relaxed text-auf-text">
           {node.content?.map((c, i) => renderNode(c, i))}
         </div>
       );
     case "paragraph":
-      return <p key={key}>{node.content?.map((c, i) => renderNode(c, i))}</p>;
+      return <p key={key} className="leading-relaxed">{node.content?.map((c, i) => renderNode(c, i))}</p>;
     case "heading": {
-      const level = Number(node.attrs?.level ?? 2);
-      const Tag = (`h${Math.min(Math.max(level, 1), 6)}`) as keyof React.JSX.IntrinsicElements;
-      return <Tag key={key}>{node.content?.map((c, i) => renderNode(c, i))}</Tag>;
+      const level = Math.min(Math.max(Number(node.attrs?.level ?? 2), 1), 6);
+      const Tag = (`h${level}`) as keyof React.JSX.IntrinsicElements;
+      const className = HEADING_CLASSES[level] ?? "pt-2 text-base font-bold text-navy";
+      return <Tag key={key} className={className}>{node.content?.map((c, i) => renderNode(c, i))}</Tag>;
     }
     case "bulletList":
-      return <ul key={key}>{node.content?.map((c, i) => renderNode(c, i))}</ul>;
+      return <ul key={key} className="list-disc space-y-2 pl-6">{node.content?.map((c, i) => renderNode(c, i))}</ul>;
     case "orderedList":
-      return <ol key={key}>{node.content?.map((c, i) => renderNode(c, i))}</ol>;
+      return <ol key={key} className="list-decimal space-y-2 pl-6">{node.content?.map((c, i) => renderNode(c, i))}</ol>;
     case "listItem":
-      return <li key={key}>{node.content?.map((c, i) => renderNode(c, i))}</li>;
+      return <li key={key} className="leading-relaxed">{node.content?.map((c, i) => renderNode(c, i))}</li>;
     case "hardBreak":
       return <br key={key} />;
     case "image": {
@@ -55,7 +62,16 @@ function renderNode(node: Node, key: number): React.ReactNode {
         if (m.type === "code") node$ = <code>{node$}</code>;
         const href = String(m.attrs?.href ?? "");
         if (m.type === "link" && SAFE_HREF.test(href)) {
-          node$ = <a href={href} target="_blank" rel="noopener noreferrer">{node$}</a>;
+          node$ = (
+            <a
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-navy underline underline-offset-2 hover:text-navy-deep"
+            >
+              {node$}
+            </a>
+          );
         }
       }
       return <React.Fragment key={key}>{node$}</React.Fragment>;

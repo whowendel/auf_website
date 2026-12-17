@@ -24,6 +24,8 @@ import { MicrositeFooter } from "@/components/public/microsite/microsite-footer"
 
 type Params = { params: Promise<{ slug: string }> };
 
+export const dynamic = "force-dynamic";
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const college = getCollegeBySlug(slug);
