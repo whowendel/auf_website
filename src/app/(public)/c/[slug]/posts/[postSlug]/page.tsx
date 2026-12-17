@@ -19,8 +19,6 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function CollegePostPage({ params }: Params) {
   const { slug, postSlug } = await params;
-  // TEMPORARY: block access to CBA microsite posts
-  if (slug === "cba") redirect("/");
   const college = getCollegeBySlug(slug);
   if (!college) notFound();
 
@@ -40,6 +38,7 @@ export default async function CollegePostPage({ params }: Params) {
         <PostCoverImage
           src={post.coverImageUrl}
           alt={post.coverImageAlt ?? post.title}
+          maxWidthClass="max-w-3xl"
         />
       )}
 

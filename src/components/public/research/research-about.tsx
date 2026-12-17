@@ -13,7 +13,12 @@ export function ResearchAbout({ about }: { about: ResearchAbout }) {
         </span>
       </div>
 
-      <p className="mb-8 text-sm leading-relaxed text-auf-muted md:text-base">{about.description}</p>
+      <p className="mb-4 text-sm leading-relaxed text-auf-muted md:text-base">{about.description}</p>
+      {about.auraSummary && (
+        <p className="mb-8 rounded-xl border border-auf-border bg-off-white p-4 text-xs leading-relaxed text-auf-muted md:text-sm">
+          {about.auraSummary}
+        </p>
+      )}
 
       <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
         {/* Roles */}
@@ -43,6 +48,12 @@ export function ResearchAbout({ about }: { about: ResearchAbout }) {
                 {about.contact.email}
               </a>
             </div>
+            {about.contact.phone && (
+              <div className="flex items-start gap-3">
+                <span className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.12em] text-navy/50 w-16 shrink-0">Phone</span>
+                <span className="text-sm text-auf-muted">{about.contact.phone}</span>
+              </div>
+            )}
             <div className="flex items-start gap-3">
               <span className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.12em] text-navy/50 w-16 shrink-0">Location</span>
               <span className="text-sm text-auf-muted">{about.contact.location}</span>
@@ -51,6 +62,19 @@ export function ResearchAbout({ about }: { about: ResearchAbout }) {
               <span className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.12em] text-navy/50 w-16 shrink-0">Hours</span>
               <span className="text-sm text-auf-muted">{about.contact.hours}</span>
             </div>
+            {about.contact.facebook && (
+              <div className="flex items-start gap-3">
+                <span className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.12em] text-navy/50 w-16 shrink-0">Social</span>
+                <a
+                  href={about.contact.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-navy hover:text-gold transition-colors"
+                >
+                  facebook.com/aufovpri ↗
+                </a>
+              </div>
+            )}
           </div>
         </div>
       </div>

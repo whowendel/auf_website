@@ -3,11 +3,13 @@ import rawData from "./admissions.json";
 export type AdmissionsHero = typeof rawData.hero;
 
 export type ExamType = typeof rawData.testing.examTypes[number];
-export type ExamSchedule = typeof rawData.testing.schedule[number];
+export type ScheduleCategory = typeof rawData.testing.scheduleCategories[number];
 export type AdmissionsTesting = typeof rawData.testing;
 
 export type ApplicationStep = typeof rawData.applicationGuide.steps[number];
 export type AdmissionsGuide = typeof rawData.applicationGuide;
+
+export type AdmissionsRequirements = typeof rawData.applicationRequirements;
 
 export type AdmissionsPrograms = typeof rawData.programs;
 
@@ -24,6 +26,7 @@ export type AdmissionsRegistrar = typeof rawData.registrar;
 export const admissionsHero: AdmissionsHero = rawData.hero;
 export const admissionsTesting: AdmissionsTesting = rawData.testing;
 export const admissionsGuide: AdmissionsGuide = rawData.applicationGuide;
+export const admissionsRequirements: AdmissionsRequirements = rawData.applicationRequirements;
 export const admissionsPrograms: AdmissionsPrograms = rawData.programs;
 export const admissionsCalendar: AdmissionsCalendar = rawData.calendar;
 export const admissionsScholarships: AdmissionsScholarships = rawData.scholarships;

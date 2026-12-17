@@ -132,6 +132,34 @@ export async function ResearchNews({ news }: { news: ResearchNews }) {
           </div>
         </div>
       </div>
+
+      {/* D — Frequently Asked Questions */}
+      {news.faqs && news.faqs.length > 0 && (
+        <div className="mt-12 border-t border-auf-border pt-10">
+          <div className="mb-5 flex items-center gap-2.5">
+            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-navy text-[10px] font-bold text-white">D</span>
+            <h3 className="font-display text-base font-semibold text-navy">Frequently Asked Questions</h3>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2">
+            {news.faqs.map((faq) => (
+              <div key={faq.id} className="rounded-xl border border-auf-border bg-off-white p-4">
+                <p className="text-sm font-semibold text-navy">{faq.question}</p>
+                <p className="mt-1.5 text-xs leading-relaxed text-auf-muted">{faq.answer}</p>
+                {faq.link && (
+                  <a
+                    href={faq.link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-block text-xs font-semibold text-navy underline underline-offset-2 hover:text-gold"
+                  >
+                    {faq.link.label} ↗
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
     </section>
   );
 }

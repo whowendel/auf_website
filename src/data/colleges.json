@@ -862,7 +862,7 @@
       {
         "id": "cba_bsba_mktg",
         "slug": "business-administration-marketing",
-        "name": "Bachelor of Science in Business Administration major in Marketing Management (BSBA-MM)",
+        "name": "Bachelor of Science in Business Administration major in Marketing Management",
         "headName": "Dr. Wilhelmina D. Lazatin, AFBE",
         "headTitle": "Program Chair",
         "contactEmail": null,
@@ -936,7 +936,7 @@
       {
         "id": "cba_entrep",
         "slug": "entrepreneurship",
-        "name": "Bachelor of Science in Business Administration major in Management and Entrepreneurship (BSBA-ME)",
+        "name": "Bachelor of Science in Business Administration major in Management and Entrepreneurship",
         "headName": "Dr. Mary Rose M. Tayag, SPBE",
         "headTitle": "Program Chair",
         "contactEmail": null,
@@ -5883,18 +5883,19 @@
     },
     "contact": {
       "email": "graduateschool@auf.edu.ph",
-      "phone": "(045) 625 2888 loc. 1780 / 0962 154 1525",
-      "address": "Graduate School Building, AUF Campus"
+      "emailAlt": "graduateschool.admissions@auf.edu.ph",
+      "phone": "(+63-45) 625-2888 loc. 1780",
+      "address": "Ground Floor, Professional Schools Building, MacArthur Highway, Angeles City, Philippines 2009"
     },
-    "vision": "The Graduate School envisions to be the leading higher education institution in the region offering graduate programs that are responsive to the professional and executive development needs of the human resources of corporate entities and educational institutions in the private and public sectors.",
-    "mission": "The AUF Graduate School aims to produce high-level professionals capable of meeting the national and international needs in the dynamic and competitive global market through the provision of graduate and continuing professional education programs anchored on advanced theories, modern technologies, best practices and current trends in the various fields.",
+    "vision": "To be a leading multidisciplinary graduate school forming ethical scholars and professional leaders who generate specialized knowledge, advance research and innovation, and transform communities locally and globally.",
+    "mission": "The AUF Graduate School is committed to developing ethical and globally competitive scholars and professionals through advanced graduate and continuing professional education anchored on innovative research, specialized knowledge, emerging technologies, and transformative practice responsive to national and global challenges.",
     "history": [
-      "In support of the University’s mission of promoting research studies and instruction in the natural and social sciences and the humanities, the Graduate School was organized during the school year 1966–1967 with an initial enrolment of 15 in the Master of Arts in Education Program. Dr. Cristian Alcantara was appointed the first Dean of the Graduate School. During the school year 1975–1976, the Doctor of Philosophy in Education major in Educational Management and the Master of Science in Mathematics programs were added to the offerings of the Graduate School. Dr. Fredeswinda Serrano, the former Vice President for Academic Affairs of Pampanga Agricultural College (PAC), was the first Ph.D. graduate of the University. After a year, the Graduate School started offering a Master’s in Business Administration.",
+      "In support of the University’s mission to promote research and instruction in the natural and social sciences and the humanities, the Graduate School was organized during the 1966-1967 school year with an initial enrollment of 15 in the Master of Arts in Education Program. Dr. Cristian Alcantara was appointed the first Dean of the Graduate School. During the 1975-1976 school year, the Doctor of Philosophy in Education major in Educational Management and the Master of Science in Mathematics programs were added to the Graduate School's offerings. Dr. Fredeswinda Serrano, the former Vice President for Academic Affairs of Pampanga Agricultural College (PAC), was the first Ph.D. graduate of the University. After a year, the Graduate School started offering a Master's in Business Administration.",
       "From 1966 to the present, the Graduate School has offered the following degree programs: Ph.D. Educational Management, Ph.D. in Curriculum and Instruction, Ph.D. Public Administration, Ph.D. in Management, Doctor in Business Administration, Doctor of Public Health in Health Promotion and Education, Doctor of Information Technology, Master of Arts in Education, Master of Arts in Special Education, Master of Arts in Teaching, Master of Science in Mathematics, Master in Business Administration, Master in Public Administration, Master of Arts in Nursing, Master in Nursing, Master of Science in Information Technology, Master in Public Health, and Master of Science in Medical Laboratory Science among others.",
-      "The successful graduates of the Graduate School are regional directors of government agencies; school administrators, e.g., public school superintendents, supervisors, principals, and head teachers; government officials; businessmen, and military and police officers. It has likewise awarded honorary degrees to prominent educators, public officials, and well-known businessmen and dignitaries.",
-      "Having adopted the trimester scheme since the academic year 1983–1984, the Graduate School has been enrolling professionals including lawyers, medical doctors, engineers, accountants, executives in business and industry, public relations practitioners, and educational managers for professional growth.",
-      "In keeping faith with the University’s thrust of ensuring quality in its program offerings, the Graduate School embarked on its journey toward accreditation. On August 7–8, 2015, the Master of Arts in Education and Master in Business Administration were visited by PAASCU and were granted initial accreditation for three years, effective December 12, 2015. The same programs were visited by PAASCU on March 1–2, 2019, and were granted re-accreditation for five (5) years.",
-      "To ensure that its programs remain current and on par with the requirements set by globalization and internationalization of higher education and the new policies, standards, and guidelines of CHED, all curricula were revised and implemented effective AY 2021–2022.",
+      "The successful graduates of the Graduate School are regional directors of government agencies; school administrators (e.g., public school superintendents, supervisors, principals, and head teachers); government officials; businessmen; and military and police officers. It has likewise awarded honorary degrees to prominent educators, public officials, and well-known businessmen and dignitaries.",
+      "Having adopted the trimester scheme since the academic year 1983-1984, the Graduate School has been enrolling professionals, including lawyers, medical doctors, engineers, accountants, executives in business and industry, public relations practitioners, and educational managers for professional growth.",
+      "In keeping with the University’s thrust of ensuring quality in its program offerings, the Graduate School embarked on its journey toward accreditation. On August 7–8, 2015, the Master of Arts in Education and the Master in Business Administration programs were visited by PAASCU and were granted initial accreditation for three (3) years, effective December 12, 2015. The same programs were revisited by PAASCU on March 1–2, 2019, and were granted re-accreditation for five (5) years. On February 21–22, 2025, these programs underwent another PAASCU visit and were again granted re-accreditation for five (5) years.",
+      "Also on February 21–22, 2025, the Graduate School underwent its first PAASCU preliminary survey for the following programs: PhD in Education major in Educational Management, PhD in Management, Doctor of Business Administration, Doctor of Public Health Promotion and Education, MS Public Health, MA in Public Health, MS Medical Laboratory Science, MA Nursing, and Master in Nursing.",
       "Believing in the tenet that a school is only as strong as its faculty, the Graduate School continuously maintains a team of competent, experienced, and efficient faculty and administrators."
     ],
     "deanHistory": [
@@ -5986,7 +5987,7 @@
         "id": "gs_phd_ci",
         "slug": "phd-curriculum-and-instruction",
         "name": "Doctor of Philosophy in Curriculum and Instruction",
-        "headName": "TBA",
+        "headName": "Dr. Ma. Agatha Anne D. Guintu",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Education Programs",
@@ -6000,7 +6001,7 @@
         "id": "gs_phd_edm",
         "slug": "phd-education",
         "name": "Doctor of Philosophy in Education",
-        "headName": "TBA",
+        "headName": "Dr. Ma. Agatha Anne D. Guintu",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Education Programs",
@@ -6014,7 +6015,7 @@
         "id": "gs_ma_ed",
         "slug": "master-of-arts-in-education",
         "name": "Master of Arts in Education",
-        "headName": "TBA",
+        "headName": "Dr. Ma. Agatha Anne D. Guintu",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Education Programs",
@@ -6046,34 +6047,34 @@
         "id": "gs_phd_mgmt",
         "slug": "phd-management",
         "name": "Doctor of Philosophy in Management",
-        "headName": "TBA",
+        "headName": "Dr. Chere C. Yturralde",
         "headTitle": "Program Chair",
         "contactEmail": null,
-        "category": "Business and Public Administration Programs"
+        "category": "Business Programs"
       },
       {
         "id": "gs_dba",
         "slug": "doctor-of-business-administration",
         "name": "Doctor of Business Administration",
-        "headName": "TBA",
+        "headName": "Dr. Chere C. Yturralde",
         "headTitle": "Program Chair",
         "contactEmail": null,
-        "category": "Business and Public Administration Programs"
+        "category": "Business Programs"
       },
       {
         "id": "gs_mba",
         "slug": "mba",
         "name": "Master in Business Administration",
-        "headName": "TBA",
+        "headName": "Dr. Chere C. Yturralde",
         "headTitle": "Program Chair",
         "contactEmail": null,
-        "category": "Business and Public Administration Programs"
+        "category": "Business Programs"
       },
       {
         "id": "gs_dph",
         "slug": "doctor-of-public-health",
         "name": "Doctor of Public Health in Health Promotion and Education",
-        "headName": "TBA",
+        "headName": "Dr. Raphael Enrique G. Tiongco",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Health Sciences Programs"
@@ -6082,7 +6083,7 @@
         "id": "gs_phd_hs",
         "slug": "phd-health-sciences",
         "name": "Doctor of Philosophy in Health Sciences by Research",
-        "headName": "TBA",
+        "headName": "Dr. Raphael Enrique G. Tiongco",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Health Sciences Programs",
@@ -6099,7 +6100,7 @@
         "id": "gs_mph",
         "slug": "master-in-public-health",
         "name": "Master in Public Health",
-        "headName": "TBA",
+        "headName": "Dr. Raphael Enrique G. Tiongco",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Health Sciences Programs"
@@ -6108,7 +6109,7 @@
         "id": "gs_msph",
         "slug": "master-of-science-in-public-health",
         "name": "Master of Science in Public Health",
-        "headName": "TBA",
+        "headName": "Dr. Raphael Enrique G. Tiongco",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Health Sciences Programs"
@@ -6117,7 +6118,7 @@
         "id": "gs_msmls",
         "slug": "master-of-science-in-medical-laboratory-science",
         "name": "Master of Science in Medical Laboratory Science",
-        "headName": "TBA",
+        "headName": "Dr. Raphael Enrique G. Tiongco",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Health Sciences Programs"
@@ -6126,7 +6127,7 @@
         "id": "gs_dit",
         "slug": "doctor-of-information-technology",
         "name": "Doctor of Information Technology",
-        "headName": "TBA",
+        "headName": "Dr. Joey S. Aviles",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Information Technology Programs",
@@ -6140,7 +6141,7 @@
         "id": "gs_mit",
         "slug": "master-in-information-technology",
         "name": "Master in Information Technology",
-        "headName": "TBA",
+        "headName": "Dr. Joey S. Aviles",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Information Technology Programs"
@@ -6149,7 +6150,7 @@
         "id": "gs_mds",
         "slug": "master-in-data-science",
         "name": "Master in Data Science",
-        "headName": "TBA",
+        "headName": "Dr. Joey S. Aviles",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Information Technology Programs"
@@ -6158,7 +6159,7 @@
         "id": "gs_man",
         "slug": "master-of-arts-in-nursing",
         "name": "Master of Arts in Nursing",
-        "headName": "TBA",
+        "headName": "Dr. Jeffrey V. Esteron",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Nursing Programs",
@@ -6175,7 +6176,7 @@
         "id": "gs_mn",
         "slug": "master-in-nursing",
         "name": "Master in Nursing",
-        "headName": "TBA",
+        "headName": "Dr. Jeffrey V. Esteron",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Nursing Programs",
@@ -6192,7 +6193,7 @@
         "id": "gs_map",
         "slug": "master-of-arts-in-psychology",
         "name": "Master of Arts in Psychology",
-        "headName": "TBA",
+        "headName": "Ms. Angienette C. Evangelista",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Psychology Programs",
@@ -6206,7 +6207,7 @@
         "id": "gs_babamapsych",
         "slug": "ba-ma-psychology",
         "name": "Straight Bachelor of Arts in Psychology–Master of Arts in Psychology",
-        "headName": "TBA",
+        "headName": "Ms. Angienette C. Evangelista",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Psychology Programs"
@@ -6215,7 +6216,7 @@
         "id": "gs_mscj",
         "slug": "master-of-science-in-criminal-justice",
         "name": "Master of Science in Criminal Justice",
-        "headName": "TBA",
+        "headName": "Dr. Lucia M. Hipolito",
         "headTitle": "Program Chair",
         "contactEmail": null,
         "category": "Criminology Program",
@@ -6417,237 +6418,229 @@
       ]
     },
     "studentOrganizations": [
-      {
-        "id": "is_org_issc",
-        "name": "Integrated School Student Council (ISSC)",
-        "type": "Mandated"
-      },
-      {
-        "id": "is_org_hssc",
-        "name": "High School Student Council (HSSC)",
-        "type": "Mandated"
-      },
-      {
-        "id": "is_org_gssc",
-        "name": "Grade School Student Council (GSSC)",
-        "type": "Mandated"
-      },
-      {
-        "id": "is_org_cors",
-        "name": "Classroom Organizations (CORs)",
-        "type": "Mandated"
-      },
-      {
-        "id": "is_org_english",
-        "name": "English Club",
-        "type": "Academic"
-      },
-      {
-        "id": "is_org_filipino",
-        "name": "Filipino Club",
-        "type": "Academic"
-      },
-      {
-        "id": "is_org_math",
-        "name": "Math Club",
-        "type": "Academic"
-      },
-      {
-        "id": "is_org_science",
-        "name": "Science Club",
-        "type": "Academic"
-      },
-      {
-        "id": "is_org_social_studies",
-        "name": "Social Studies Club",
-        "type": "Academic"
-      },
-      {
-        "id": "is_org_tle",
-        "name": "TLE Club",
-        "type": "Academic"
-      },
-      {
-        "id": "is_org_boys_choir",
-        "name": "Boys’ Choir",
-        "type": "Cultural"
-      },
-      {
-        "id": "is_org_hs_dance",
-        "name": "HS Dance Club",
-        "type": "Cultural"
-      },
-      {
-        "id": "is_org_hs_glee",
-        "name": "HS Glee Club",
-        "type": "Cultural"
-      },
-      {
-        "id": "is_org_pangkat",
-        "name": "Pangkat Pambata",
-        "type": "Cultural"
-      },
-      {
-        "id": "is_org_mapeh",
-        "name": "MAPEH Club",
-        "type": "Physical"
-      },
-      {
-        "id": "is_org_catechists",
-        "name": "Catechists Children of Mary Immaculate",
-        "type": "Religious"
-      },
-      {
-        "id": "is_org_cya",
-        "name": "Christ Youth in Action",
-        "type": "Religious"
-      },
-      {
-        "id": "is_org_kobs",
-        "name": "Knights of the Blessed Sacrament",
-        "type": "Religious"
-      },
-      {
-        "id": "is_org_scay",
-        "name": "Student Catholic Action Youth for Christ",
-        "type": "Religious"
-      },
-      {
-        "id": "is_org_book_lovers",
-        "name": "Book Lovers Club",
-        "type": "Social / Literary"
-      },
-      {
-        "id": "is_org_foreign_students",
-        "name": "Foreign Students Club",
-        "type": "Social / Literary"
-      },
-      {
-        "id": "is_org_peer_helpers",
-        "name": "Peer Helpers Club",
-        "type": "Social / Literary"
-      }
+      { "id": "is_org_cor", "name": "Classroom Organization", "type": "Mandated" },
+      { "id": "is_org_shs_houses", "name": "SHS Houses", "type": "Mandated" },
+      { "id": "is_org_captains", "name": "House of Captains", "type": "Mandated" },
+      { "id": "is_org_patriots", "name": "House of Patriots", "type": "Mandated" },
+      { "id": "is_org_sentinels", "name": "House of Sentinels", "type": "Mandated" },
+      { "id": "is_org_stalwarts", "name": "House of Stalwarts", "type": "Mandated" },
+      { "id": "is_org_valiants", "name": "House of Valiants", "type": "Mandated" },
+      { "id": "is_org_gnews", "name": "G-NEWS", "type": "Mandated" },
+      { "id": "is_org_hinews", "name": "Hi-NEWS Jr. and Sr.", "type": "Mandated" },
+      { "id": "is_org_issc", "name": "Integrated School Student Council (GS, JHS and SHS)", "type": "Mandated" },
+      { "id": "is_org_glee", "name": "Glee Club (JHS/SHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_pangkat", "name": "Pangkat Pambata (GS)", "type": "School-Initiated Club" },
+      { "id": "is_org_sanggalaw", "name": "Sanggalaw (JHS/SHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_young_musicians", "name": "Young Musicians Club (JHS/SHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_athletics", "name": "Athletics Club (GS-SHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_ycs", "name": "Youth Community Service Club (GS–SHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_kayantabe", "name": "Kayantabe Peer Helpers’ Club (GS–SHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_book_lovers", "name": "Book Lovers’ Club (GS–SHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_bsp", "name": "Boy Scouts of the Philippines (GS-JHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_honor_society", "name": "Honor Society Club (GS-SHS)", "type": "School-Initiated Club" },
+      { "id": "is_org_religious", "name": "Religious Clubs (GS-SHS)", "type": "Department-Based Club" },
+      { "id": "is_org_xy", "name": "XY Club (GS-SHS)", "type": "Department-Based Club" },
+      { "id": "is_org_scisquad", "name": "Sci-Squad Club (GS-SHS)", "type": "Department-Based Club" },
+      { "id": "is_org_roborangers", "name": "Robo-Rangers (GS-SHS)", "type": "Department-Based Club" },
+      { "id": "is_org_playpals", "name": "Play Pals Club (GS)", "type": "Student-Driven Club" },
+      { "id": "is_org_zumba", "name": "Zumba Club (GS)", "type": "Student-Driven Club" },
+      { "id": "is_org_esports", "name": "E-Sports Club (JHS)", "type": "Student-Driven Club" },
+      { "id": "is_org_anime", "name": "Anime Club (JHS)", "type": "Student-Driven Club" },
+      { "id": "is_org_arts", "name": "Arts Club (SHS)", "type": "Student-Driven Club" },
+      { "id": "is_org_innovation", "name": "Innovation Club (SHS)", "type": "Student-Driven Club" }
     ],
     "programs": [
       {
         "id": "is_primary",
         "slug": "primary",
         "name": "Primary Level (Grades 1–6)",
-        "headName": "TBA",
-        "headTitle": "Level Coordinator",
+        "headName": null,
+        "headTitle": null,
         "contactEmail": null
       },
       {
         "id": "is_jhs",
         "slug": "junior-high-school",
         "name": "Junior High School (Grades 7–10)",
-        "headName": "TBA",
-        "headTitle": "Level Coordinator",
+        "headName": null,
+        "headTitle": null,
         "contactEmail": null
       },
       {
         "id": "is_shs_stem",
         "slug": "senior-high-school-stem",
         "name": "Senior High School — STEM Strand",
-        "headName": "TBA",
-        "headTitle": "Level Coordinator",
+        "headName": null,
+        "headTitle": null,
         "contactEmail": null
       },
       {
         "id": "is_shs_humss",
         "slug": "senior-high-school-humss",
         "name": "Senior High School — HUMSS Strand",
-        "headName": "TBA",
-        "headTitle": "Level Coordinator",
+        "headName": null,
+        "headTitle": null,
         "contactEmail": null
       },
       {
         "id": "is_shs_abm",
         "slug": "senior-high-school-abm",
         "name": "Senior High School — ABM Strand",
-        "headName": "TBA",
-        "headTitle": "Level Coordinator",
+        "headName": null,
+        "headTitle": null,
         "contactEmail": null
       }
     ],
     "activities": [
       {
-        "id": "is_act_community",
-        "name": "Community Development Services",
-        "description": "Engaging programs to support community service, social responsibility, and values-oriented outreach.",
-        "type": "Service"
+        "id": "is_act_orientation",
+        "name": "General Orientation for New Students and Transferees",
+        "description": "Introduces incoming learners and transferees to the policies, academic expectations, campus facilities, and Catholic core values of Angeles University Foundation Integrated School (AUF-IS) to support a smooth transition into the school community.",
+        "type": "Orientation"
       },
       {
-        "id": "is_act_waste",
-        "name": "Waste Management Program",
-        "description": "Promotes environmental awareness, sustainability, and proper waste segregation on campus.",
-        "type": "Environmental"
+        "id": "is_act_welcome",
+        "name": "Welcome Ceremonies",
+        "description": "Formally opens the academic year by greeting returning and new students, faculty, and staff through an institutional program that fosters belonging and Angelenean pride.",
+        "type": "Ceremony"
       },
       {
-        "id": "is_act_dear",
-        "name": "Drop Everything and Read (DEAR) Program",
-        "description": "A school-wide reading campaign designed to cultivate reading habits and literacy among students.",
+        "id": "is_act_rollcall",
+        "name": "Roll Call",
+        "description": "Unites the student body in a spirited assembly that formally recognizes each grade level and section while building camaraderie and school spirit across the Integrated School.",
+        "type": "Assembly"
+      },
+      {
+        "id": "is_act_cor_election",
+        "name": "Election of Classroom Officers",
+        "description": "Empowers learners within each section to democratically choose student representatives who lead their Classroom Organizations (CORs) and coordinate class-level initiatives.",
+        "type": "Governance"
+      },
+      {
+        "id": "is_act_miting",
+        "name": "Integrated School Student Council (ISSC) Miting de Avance",
+        "description": "Provides student council candidates with a formal platform to present their advocacies, action plans, and leadership visions to the student electorate prior to voting.",
+        "type": "Governance"
+      },
+      {
+        "id": "is_act_issc_election",
+        "name": "Election of Integrated School Student Council (ISSC)",
+        "description": "Enables students to exercise democratic participation by voting for the student leaders who will represent the Integrated School body and spearhead co-curricular governance.",
+        "type": "Governance"
+      },
+      {
+        "id": "is_act_club_fair",
+        "name": "Club Fair",
+        "description": "Showcases the diverse accredited interest clubs and co-curricular organizations at AUF-IS, encouraging students to explore their talents, hobbies, and passions beyond the classroom.",
+        "type": "Co-Curricular"
+      },
+      {
+        "id": "is_act_induction",
+        "name": "Induction Ceremonies",
+        "description": "Officially installs newly elected ISSC leaders, classroom officers, and club representatives through an oath-taking rite that affirms their commitment to responsible servant leadership.",
+        "type": "Ceremony"
+      },
+      {
+        "id": "is_act_nutrition",
+        "name": "Nutrition Month",
+        "description": "Promotes healthy eating habits, balanced lifestyles, and nutrition awareness among learners through educational campaigns, culinary showcases, and wellness-focused competitions.",
+        "type": "Wellness"
+      },
+      {
+        "id": "is_act_buwan_wika",
+        "name": "Buwan ng Wika",
+        "description": "Celebrates the richness of the Filipino language, literature, and cultural heritage through literary contests, and performances.",
+        "type": "Cultural"
+      },
+      {
+        "id": "is_act_st_francis",
+        "name": "Feast of St. Francis of Assisi",
+        "description": "Honors the life and virtues of St. Francis of Assisi through liturgical celebrations and faith-based activities that inspire humility, peace, and environmental stewardship.",
+        "type": "Religious"
+      },
+      {
+        "id": "is_act_class_feast",
+        "name": "Classroom-based Feast Days",
+        "description": "Commemorates the patron saints of individual class sections through prayer, reflection, and shared fellowship that strengthen Christian formation within each homeroom.",
+        "type": "Religious"
+      },
+      {
+        "id": "is_act_teachers_day",
+        "name": "Teacher's Day",
+        "description": "Pays tribute to the dedication, mentorship, and impact of AUF-IS educators through student-led appreciation programs, tributes, and gestures of gratitude.",
+        "type": "Community"
+      },
+      {
+        "id": "is_act_ace",
+        "name": "Awarding of ACE Students",
+        "description": "Recognizes exemplary AUF-IS learners who distinguish themselves in academic excellence, character, and faithful embodiment of the core values of Mabuti, Magaling, at May Malasakit sa Kapwa.",
+        "type": "Recognition"
+      },
+      {
+        "id": "is_act_career",
+        "name": "Career Awareness Week",
+        "description": "Equips students with insights into future academic tracks, college programs, and professional pathways through career talks, and workshops.",
         "type": "Academic"
-      },
-      {
-        "id": "is_act_champs",
-        "name": "Campus CHAMPS",
-        "description": "Comprehensive school activities promoting sportsmanship, character, and discipline among students.",
-        "type": "Event"
-      },
-      {
-        "id": "is_act_jep",
-        "name": "JEP (Just English Please) Campaign",
-        "description": "Encourages students to communicate in English to build language proficiency and global readiness.",
-        "type": "Language"
-      },
-      {
-        "id": "is_act_item_analysis",
-        "name": "Item Analysis of Test",
-        "description": "Systematic evaluation of testing tools to ensure high standards of academic assessment.",
-        "type": "Academic"
-      },
-      {
-        "id": "is_act_leadership",
-        "name": "Leadership Training",
-        "description": "Seminars and workshops to develop character, accountability, and leadership potential in students.",
-        "type": "Training"
       },
       {
         "id": "is_act_intramurals",
         "name": "Intramurals",
-        "description": "Annual sports events promoting team spirit, physical wellness, and camaraderie.",
+        "description": "Promotes physical fitness, teamwork, and sportsmanship by engaging students across grade levels in friendly athletic tournaments and recreational competitions.",
         "type": "Sports"
       },
       {
-        "id": "is_act_quiz_bees",
-        "name": "Quiz Bees",
-        "description": "Academic competitions across subjects to challenge and celebrate student intelligence.",
-        "type": "Academic"
-      },
-      {
-        "id": "is_act_science_camp",
-        "name": "Science Camp",
-        "description": "Interactive science workshops, experimental learning, and stargazing sessions.",
-        "type": "Academic"
-      },
-      {
-        "id": "is_act_youth_camp",
-        "name": "Youth Camp",
-        "description": "Reflection, spiritual development, team-building, and values formation activities.",
+        "id": "is_act_retreat",
+        "name": "Student Retreat",
+        "description": "Offers learners a dedicated time for spiritual renewal, personal reflection, and community bonding anchored in Catholic teachings and Christian values.",
         "type": "Retreat"
       },
       {
         "id": "is_act_family_day",
-        "name": "Family Day Celebration",
-        "description": "A special day dedicated to parents and students celebrating unity and community.",
+        "name": "Integrated School Family Day",
+        "description": "Strengthens the partnership between home and school by gathering students, parents, and educators for collaborative games, performances, and community fellowship.",
         "type": "Community"
       },
       {
-        "id": "is_act_parents_encounter",
-        "name": "Parents' Encounter",
-        "description": "Special programs facilitating dialogue, connection, and joint growth of parents and school mentors.",
-        "type": "Community"
+        "id": "is_act_quizbee",
+        "name": "Integrated School Quizbee",
+        "description": "Challenges students' critical thinking and mastery across core academic disciplines through a spirited inter-level intellectual competition.",
+        "type": "Academic"
+      },
+      {
+        "id": "is_act_love_arts",
+        "name": "Celebration of Love and Arts Month",
+        "description": "Highlights creativity, artistic expression, and appreciation for meaningful relationships through visual arts exhibits, and thematic campus activities.",
+        "type": "Cultural"
+      },
+      {
+        "id": "is_act_jhs_prom",
+        "name": "JHS Prom",
+        "description": "Celebrates Junior High School students' social maturity and milestones through a formal evening gathering that emphasizes etiquette, camaraderie, and lasting memories.",
+        "type": "Social"
+      },
+      {
+        "id": "is_act_grad_ball",
+        "name": "Graduation Ball (Grade 12 SHS Students)",
+        "description": "Marks the culminating social milestone of graduating Senior High School students with a formal celebration honoring their shared journey and transition to higher education or careers.",
+        "type": "Social"
+      },
+      {
+        "id": "is_act_sdip",
+        "name": "Student-Driven Integrated Projects (SDIP) Fair",
+        "description": "Showcases interdisciplinary, learner-initiated projects that demonstrate real-world problem-solving, research, creativity, and applied mastery across subject areas.",
+        "type": "Academic"
+      },
+      {
+        "id": "is_act_entrep_fair",
+        "name": "Entrepreneurship Fair",
+        "description": "Provides students with hands-on experience in business planning, product innovation, marketing, and financial literacy by operating their own student-run enterprises on campus.",
+        "type": "Academic"
+      },
+      {
+        "id": "is_act_resilience",
+        "name": "Resilience and Wellness Program",
+        "description": "Supports students' mental, emotional, and physical well-being through guided sessions and activities designed to build coping skills, stress management, and holistic resilience.",
+        "type": "Wellness"
       }
     ],
     "affiliations": [

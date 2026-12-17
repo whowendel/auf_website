@@ -58,6 +58,14 @@ export function ResearchDirectory({ directory }: { directory: ResearchDirectory 
                     )}
                   </p>
                   <p className="text-[10px] text-auf-muted">{researcher.college}</p>
+                  {researcher.email && (
+                    <a
+                      href={`mailto:${researcher.email}`}
+                      className="mt-0.5 block text-[11px] font-medium text-navy hover:text-gold transition-colors"
+                    >
+                      {researcher.email}
+                    </a>
+                  )}
                   <p
                     className="mt-1 text-xs font-medium"
                     style={{ color: "var(--auf-gold)" }}
