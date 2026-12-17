@@ -3,14 +3,14 @@ import path from "node:path";
 import { PostStatus, PostType, type Prisma } from "@prisma/client";
 import { availableImageUrl } from "@/lib/legacy-images";
 
-type CcsNewsItem = {
+type CollegeNewsItem = {
   slug: string;
   title: string;
   excerpt: string;
   publishedAt: string;
   cover: string;
   coverAlt: string;
-  source: string;
+  source?: string;
   body: string[];
 };
 
@@ -97,6 +97,41 @@ function readJsonFile<T>(relativePath: string): T[] {
 
 let cachedPosts: JsonPostRecord[] | null = null;
 
+function loadCollegeNewsDataset(
+  relativePath: string,
+  collegeId: string,
+  authorName: string,
+): JsonPostRecord[] {
+  return readJsonFile<CollegeNewsItem>(relativePath).map((item): JsonPostRecord => {
+    const publishedAt = new Date(item.publishedAt);
+    const plainBody = toPlainText(item.body);
+    return {
+      id: `json-${collegeId}-${item.slug}`,
+      type: PostType.NEWS,
+      title: item.title,
+      slug: item.slug,
+      excerpt: item.excerpt,
+      content: toTiptapDoc(item.body),
+      contentText: item.source ? `${plainBody}\n\nSource: ${item.source}` : plainBody,
+      coverImageUrl: `/assets/${collegeId}/news/${item.cover}`,
+      coverImageAlt: item.coverAlt,
+      status: PostStatus.PUBLISHED,
+      isFeatured: false,
+      sdgs: [],
+      authorId: `json-${collegeId}-admin`,
+      originCollegeId: collegeId,
+      reviewedById: null,
+      reviewedAt: publishedAt,
+      submittedAt: publishedAt,
+      publishedAt,
+      createdAt: publishedAt,
+      updatedAt: publishedAt,
+      author: { name: authorName, image: null },
+      collegeTags: [{ collegeId }],
+    };
+  });
+}
+
 /**
  * Loads published news items from committed JSON datasets in `prisma/` so
  * news renders even before the database is populated.
@@ -104,33 +139,8 @@ let cachedPosts: JsonPostRecord[] | null = null;
 export function getJsonFallbackPosts(): JsonPostRecord[] {
   if (cachedPosts) return cachedPosts;
 
-  const ccsItems = readJsonFile<CcsNewsItem>("prisma/ccs-news-2025-2026.json").map((item): JsonPostRecord => {
-    const publishedAt = new Date(item.publishedAt);
-    return {
-      id: `json-ccs-${item.slug}`,
-      type: PostType.NEWS,
-      title: item.title,
-      slug: item.slug,
-      excerpt: item.excerpt,
-      content: toTiptapDoc(item.body),
-      contentText: `${toPlainText(item.body)}\n\nSource: ${item.source}`,
-      coverImageUrl: `/assets/ccs/news/${item.cover}`,
-      coverImageAlt: item.coverAlt,
-      status: PostStatus.PUBLISHED,
-      isFeatured: false,
-      sdgs: [],
-      authorId: "json-ccs-admin",
-      originCollegeId: "ccs",
-      reviewedById: null,
-      reviewedAt: publishedAt,
-      submittedAt: publishedAt,
-      publishedAt,
-      createdAt: publishedAt,
-      updatedAt: publishedAt,
-      author: { name: "CCS Admin", image: null },
-      collegeTags: [{ collegeId: "ccs" }],
-    };
-  });
+  const ccsItems = loadCollegeNewsDataset("prisma/ccs-news-2025-2026.json", "ccs", "CCS Admin");
+  const solItems = loadCollegeNewsDataset("prisma/sol-news-2026.json", "sol", "SOL Admin");
 
   const legacyItems = readJsonFile<LegacyNewsItem>("prisma/legacy-news.json")
     .filter((item) => item.status === PostStatus.PUBLISHED)
@@ -167,6 +177,6 @@ export function getJsonFallbackPosts(): JsonPostRecord[] {
       };
     });
 
-  cachedPosts = [...ccsItems, ...legacyItems];
+  cachedPosts = [...ccsItems, ...solItems, ...legacyItems];
   return cachedPosts;
 }
