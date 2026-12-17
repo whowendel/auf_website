@@ -31,12 +31,6 @@ export function ResearchMetrics({ metrics }: { metrics: ResearchMetrics }) {
             </p>
             <p className="text-sm leading-relaxed text-auf-muted">{rankings.theQs}</p>
           </div>
-          <div className="rounded-xl border border-auf-border bg-off-white p-4 md:p-5">
-            <p className="mb-1.5 text-[11px] font-bold uppercase tracking-widest text-navy">
-              University Rankings for Innovation (WURI)
-            </p>
-            <p className="text-sm leading-relaxed text-auf-muted">{rankings.wuri}</p>
-          </div>
         </div>
       </div>
 

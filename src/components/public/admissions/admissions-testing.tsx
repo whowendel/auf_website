@@ -8,6 +8,13 @@ const EASE_OUT: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
 export function AdmissionsTesting({ testing }: { testing: AdmissionsTesting }) {
   const [open, setOpen] = useState<string | null>("aufcat");
+  const [activeCategory, setActiveCategory] = useState<string>(
+    testing.scheduleCategories[0]?.id ?? "college"
+  );
+
+  const selectedCategory =
+    testing.scheduleCategories.find((c) => c.id === activeCategory) ??
+    testing.scheduleCategories[0];
 
   return (
     <section id="testing-dates" className="scroll-mt-32 border-b border-auf-border pb-14 pt-2">
@@ -15,7 +22,23 @@ export function AdmissionsTesting({ testing }: { testing: AdmissionsTesting }) {
         {testing.eyebrow}
       </p>
       <h2 className="mb-4 font-display text-2xl font-light text-navy md:text-3xl">{testing.title}</h2>
-      <p className="mb-8 text-sm leading-relaxed text-auf-muted">{testing.description}</p>
+      <p className="mb-6 text-sm leading-relaxed text-auf-muted">{testing.description}</p>
+
+      {/* Important notice & exceptions */}
+      <div className="mb-8 space-y-3 rounded-xl border border-gold/30 bg-gold/5 p-5">
+        <p className="text-xs font-semibold text-navy">
+          <span className="mr-1.5 uppercase tracking-wider text-gold">Important:</span>
+          {testing.importantNotice}
+        </p>
+        <ul className="space-y-1 text-xs text-auf-muted">
+          {testing.exceptions.map((ex, i) => (
+            <li key={i} className="flex items-start gap-2">
+              <span aria-hidden className="mt-1.5 inline-block h-1 w-1 shrink-0 rounded-full bg-navy/40" />
+              <span>{ex}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
 
       {/* Exam type accordion */}
       <div className="mb-10 space-y-3">
@@ -81,36 +104,101 @@ export function AdmissionsTesting({ testing }: { testing: AdmissionsTesting }) {
         })}
       </div>
 
-      {/* Schedule table */}
+      {/* Schedule tables by category */}
       <div>
-        <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-navy/40">
-          Examination Schedule
-        </p>
-        <div className="overflow-x-auto rounded-xl border border-auf-border">
-          <table className="w-full min-w-[640px] text-sm">
-            <thead className="border-b border-auf-border bg-off-white">
-              <tr>
-                {["Examination", "Batch", "Registration Deadline", "Exam Date", "Venue"].map((h) => (
-                  <th key={h} className="px-4 py-3 text-left text-[10px] font-bold uppercase tracking-[0.12em] text-navy/50">
-                    {h}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {testing.schedule.map((s) => (
-                <tr key={s.id} className="border-b border-auf-border last:border-0">
-                  <td className="px-4 py-3 font-semibold text-navy">{s.examType}</td>
-                  <td className="px-4 py-3 text-auf-muted">{s.batch}</td>
-                  <td className="px-4 py-3 text-auf-muted">{s.registrationDeadline}</td>
-                  <td className="px-4 py-3 text-auf-muted">{s.examDate}</td>
-                  <td className="px-4 py-3 text-auf-muted text-xs">{s.venue}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
+          <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-navy/40">
+            AY 2027–2028 Examination Schedules
+          </p>
+          <div className="inline-flex rounded-xl border border-auf-border bg-off-white p-1">
+            {testing.scheduleCategories.map((cat) => (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => setActiveCategory(cat.id)}
+                className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-colors ${
+                  activeCategory === cat.id
+                    ? "bg-navy text-white"
+                    : "text-auf-muted hover:text-navy"
+                }`}
+              >
+                {cat.title}
+              </button>
+            ))}
+          </div>
         </div>
-        <p className="mt-4 text-xs text-auf-muted/70 italic">{testing.note}</p>
+
+        {selectedCategory && (
+          <div className="space-y-8">
+            {selectedCategory.tables.map((tbl) => (
+              <div key={tbl.id} className="space-y-3">
+                <div>
+                  <h3 className="font-display text-base font-semibold text-navy md:text-lg">
+                    {tbl.title}
+                  </h3>
+                  {tbl.subtitle && (
+                    <p className="mt-1 text-xs leading-relaxed text-auf-muted">{tbl.subtitle}</p>
+                  )}
+                </div>
+
+                <div className="overflow-x-auto rounded-xl border border-auf-border">
+                  <table className="w-full min-w-[540px] text-sm">
+                    <thead className="border-b border-auf-border bg-off-white">
+                      <tr>
+                        {tbl.headers.map((h) => (
+                          <th key={h} className="px-4 py-3 text-left text-[10px] font-bold uppercase tracking-[0.12em] text-navy/50">
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {tbl.rows.map((row, ri) => (
+                        <tr key={ri} className="border-b border-auf-border last:border-0">
+                          {row.map((cell, ci) => (
+                            <td
+                              key={ci}
+                              className={`px-4 py-3 ${ci === 0 ? "font-semibold text-navy" : "text-auf-muted"}`}
+                            >
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+
+                {tbl.reminder && (
+                  <p className="rounded-lg border border-amber-200 bg-amber-50/70 px-4 py-2.5 text-xs text-amber-900">
+                    <span className="font-semibold">Important Reminder: </span>
+                    {tbl.reminder}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
+
+        <div className="mt-6 flex flex-wrap items-center gap-4 text-xs text-auf-muted">
+          <a
+            href={testing.emailDirectoryUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-navy underline underline-offset-2 hover:text-gold"
+          >
+            Admissions Team Email Directory ↗
+          </a>
+          <span className="text-auf-border">|</span>
+          <a
+            href={testing.facebookUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-navy underline underline-offset-2 hover:text-gold"
+          >
+            facebook.com/MagingAngelenean ↗
+          </a>
+        </div>
       </div>
     </section>
   );

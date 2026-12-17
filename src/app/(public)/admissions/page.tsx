@@ -4,6 +4,7 @@ import { InnerPageSidebar } from "@/components/public/page-layout/inner-page-sid
 import { InnerPageMobileNav } from "@/components/public/page-layout/inner-page-mobile-nav";
 import { AdmissionsTesting } from "@/components/public/admissions/admissions-testing";
 import { AdmissionsGuide } from "@/components/public/admissions/admissions-guide";
+import { AdmissionsRequirementsSection } from "@/components/public/admissions/admissions-requirements";
 import { AdmissionsPrograms } from "@/components/public/admissions/admissions-programs";
 import { AdmissionsCalendar } from "@/components/public/admissions/admissions-calendar";
 import { AdmissionsScholarships } from "@/components/public/admissions/admissions-scholarships";
@@ -12,6 +13,7 @@ import {
   admissionsHero,
   admissionsTesting,
   admissionsGuide,
+  admissionsRequirements,
   admissionsPrograms,
   admissionsCalendar,
   admissionsScholarships,
@@ -25,9 +27,10 @@ export const metadata: Metadata = {
 };
 
 const NAV_ITEMS: SidebarItem[] = [
-  { id: "testing-dates",      label: admissionsTesting.navLabel },
-  { id: "application-guide",  label: admissionsGuide.navLabel },
-  { id: "academic-programs",  label: admissionsPrograms.navLabel },
+  { id: "testing-dates",            label: admissionsTesting.navLabel },
+  { id: "application-guide",        label: admissionsGuide.navLabel },
+  { id: "application-requirements", label: admissionsRequirements.navLabel },
+  { id: "academic-programs",        label: admissionsPrograms.navLabel },
   { id: "academic-calendar",  label: admissionsCalendar.navLabel },
   { id: "scholarships-grants", label: admissionsScholarships.navLabel },
   { id: "university-registrar", label: admissionsRegistrar.navLabel },
@@ -55,6 +58,7 @@ export default function AdmissionsPage() {
           <div className="min-w-0 flex-1">
             <AdmissionsTesting testing={admissionsTesting} />
             <AdmissionsGuide guide={admissionsGuide} />
+            <AdmissionsRequirementsSection requirements={admissionsRequirements} />
             <AdmissionsPrograms programs={admissionsPrograms} />
             <AdmissionsCalendar calendar={admissionsCalendar} />
             <AdmissionsScholarships scholarships={admissionsScholarships} />
