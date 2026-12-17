@@ -21,10 +21,20 @@ export type OfficeItemDownload = {
   restriction?: string;
 };
 
+export type OfficeItemLink = {
+  label: string;
+  tag?: string;
+  url?: string;
+  note?: string;
+};
+
 export type OfficeItemSection = {
   heading: string;
+  subtitle?: string;
   body: string | null;
   bullets?: string[];
+  links?: OfficeItemLink[];
+  importantNote?: string[];
   download?: OfficeItemDownload;
   downloads?: OfficeItemDownload[];
 };

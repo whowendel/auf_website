@@ -19,7 +19,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/:path*", headers: securityHeaders },
       // Keep the admin panel and sign-in surfaces out of search engines.
-      ...["/admin/:path*", "/login", "/2601-next"].map((source) => ({ source, headers: noIndex })),
+      ...["/admin/:path*", "/login"].map((source) => ({ source, headers: noIndex })),
     ];
   },
 };
