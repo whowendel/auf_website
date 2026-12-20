@@ -8,7 +8,6 @@ import { AnimatePresence, motion, type Transition } from "framer-motion";
 type Slide = {
   src: string;
   alt: string;
-  eyebrow?: string;
   headline: string;
   sub?: string;
   cta?: { label: string; href: string };
@@ -18,7 +17,6 @@ const SLIDES: Slide[] = [
   {
     src: "/slider/11.webp",
     alt: "AUF Campus",
-    eyebrow: "Angeles University Foundation",
     headline: "Forming Truly Excellent Professionals",
     sub: "Imbued with a Catholic identity — shaping leaders for the nation since 1962.",
     cta: { label: "Explore AUF", href: "/about#history" },
@@ -26,7 +24,6 @@ const SLIDES: Slide[] = [
   {
     src: "/slider/12.webp",
     alt: "AUF Students",
-    eyebrow: "Admissions Open",
     headline: "Begin Your Journey Here",
     sub: "Join a community committed to excellence, integrity, and service.",
     cta: { label: "How to Apply", href: "/admissions#application-guide" },
@@ -34,7 +31,6 @@ const SLIDES: Slide[] = [
   {
     src: "/slider/2.webp",
     alt: "AUF Academics",
-    eyebrow: "8 Colleges · 30+ Programs",
     headline: "Find Your Academic Path",
     sub: "From computing and engineering to health sciences and law.",
     cta: { label: "Browse Programs", href: "#colleges" },
@@ -42,7 +38,6 @@ const SLIDES: Slide[] = [
   {
     src: "/slider/7.webp",
     alt: "AUF Campus Life",
-    eyebrow: "Campus Life",
     headline: "A Community That Grows Together",
     sub: "Student organizations, athletics, and a vibrant campus life await.",
     cta: { label: "Student Life", href: "/student-services#student-affairs" },
@@ -50,7 +45,6 @@ const SLIDES: Slide[] = [
   {
     src: "/slider/9.webp",
     alt: "AUF Research",
-    eyebrow: "Research & Innovation",
     headline: "Knowledge for the Nation",
     sub: "Advancing health, technology, and society through rigorous academic research.",
     cta: { label: "Our Research", href: "/research" },
@@ -108,7 +102,7 @@ export function HeroSlider() {
             fill
             priority={index === 0}
             quality={90}
-            className="object-cover object-center"
+            className="object-cover object-center brightness-[0.68] contrast-[1.08]"
             sizes="100vw"
           />
         </motion.div>
@@ -116,17 +110,24 @@ export function HeroSlider() {
 
       {/* ── Gradient overlays ─────────────────────────────────────────── */}
       <div
-        className="absolute inset-x-0 top-0 h-40 pointer-events-none"
+        className="absolute inset-x-0 top-0 h-44 pointer-events-none"
         style={{
-          background: "linear-gradient(to bottom, rgba(14,34,71,0.65) 0%, transparent 100%)",
+          background: "linear-gradient(to bottom, rgba(14,34,71,0.75) 0%, transparent 100%)",
+        }}
+      />
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{
+          background:
+            "linear-gradient(to right, rgba(14,34,71,0.72) 0%, rgba(14,34,71,0.42) 45%, rgba(14,34,71,0.12) 75%, transparent 100%)",
         }}
       />
       <div
         className="absolute inset-x-0 bottom-0 pointer-events-none"
         style={{
-          height: "55%",
+          height: "70%",
           background:
-            "linear-gradient(to top, rgba(14,34,71,1) 0%, rgba(14,34,71,0.9) 35%, rgba(14,34,71,0.55) 65%, transparent 100%)",
+            "linear-gradient(to top, rgba(14,34,71,0.98) 0%, rgba(14,34,71,0.82) 38%, rgba(14,34,71,0.45) 68%, transparent 100%)",
         }}
       />
 
@@ -142,24 +143,12 @@ export function HeroSlider() {
               variants={{ hidden: {}, visible: { transition: staggerTransition } }}
               className="max-w-3xl"
             >
-              {slide.eyebrow && (
-                <motion.p
-                  variants={{
-                    hidden:  { opacity: 0, y: 18 },
-                    visible: { opacity: 1, y: 0, transition: textTransition },
-                  }}
-                  className="mb-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-[var(--auf-gold-light)]"
-                >
-                  {slide.eyebrow}
-                </motion.p>
-              )}
-
               <motion.h1
                 variants={{
                   hidden:  { opacity: 0, y: 18 },
                   visible: { opacity: 1, y: 0, transition: textTransition },
                 }}
-                className="font-display text-4xl font-light leading-tight text-white sm:text-5xl md:text-6xl lg:text-[5rem]"
+                className="font-display text-4xl font-light leading-tight text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)] sm:text-5xl md:text-6xl lg:text-[5rem]"
               >
                 {slide.headline}
               </motion.h1>
@@ -170,7 +159,7 @@ export function HeroSlider() {
                     hidden:  { opacity: 0, y: 18 },
                     visible: { opacity: 1, y: 0, transition: textTransition },
                   }}
-                  className="mt-4 max-w-xl text-sm leading-relaxed text-white/65 md:text-base"
+                  className="mt-4 max-w-xl text-sm leading-relaxed text-white/85 drop-shadow-[0_1px_8px_rgba(0,0,0,0.4)] md:text-base"
                 >
                   {slide.sub}
                 </motion.p>

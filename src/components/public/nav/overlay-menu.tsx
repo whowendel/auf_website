@@ -141,6 +141,10 @@ function VideoModal({ onClose, videoSrc }: { onClose: () => void; videoSrc: stri
   );
 }
 
+const CHRISTMAS_VIDEO_ID = "QomJbAN1GQI";
+// Display AUF Christmas ID through January 4, 2027 (PHT / UTC+8); revert on January 5, 2027.
+const CHRISTMAS_VIDEO_END = new Date("2027-01-05T00:00:00+08:00").getTime();
+
 // ─── Right column video panel ──────────────────────────────────────────
 function VideoPanel({
   onClose,
@@ -152,6 +156,9 @@ function VideoPanel({
   const aufVideoRef = useRef<HTMLVideoElement>(null);
   const [aufMuted, setAufMuted] = useState(true);
   const [expandedVideo, setExpandedVideo] = useState<string | null>(null);
+  const [isChristmasVideoActive, setIsChristmasVideoActive] = useState(
+    () => Date.now() < CHRISTMAS_VIDEO_END,
+  );
 
   // Vatican News State
   const [vaticanData, setVaticanData] = useState<{
@@ -161,7 +168,11 @@ function VideoPanel({
   const [vaticanLoading, setVaticanLoading] = useState(true);
 
   useEffect(() => {
-    aufVideoRef.current?.play().catch(() => { /* autoplay may be blocked */ });
+    const active = Date.now() < CHRISTMAS_VIDEO_END;
+    setIsChristmasVideoActive(active);
+    if (!active) {
+      aufVideoRef.current?.play().catch(() => { /* autoplay may be blocked */ });
+    }
 
     // Fetch Vatican News dynamically
     fetch("/api/vatican-news")
@@ -207,57 +218,79 @@ function VideoPanel({
             Featured Video
           </p>
 
-          <div className={`group relative overflow-hidden rounded-xl border bg-black/40 ${t.border}`}>
-            <video
-              ref={aufVideoRef}
-              src="/assets/AUFCourse.mp4"
-              muted
-              loop
-              playsInline
-              autoPlay
-              preload="metadata"
-              className="w-full aspect-video object-cover"
-              aria-label="AUF campus video"
-            />
-
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent" />
-
-            <div className="absolute inset-0 flex items-end justify-between p-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-              <button
-                type="button"
-                onClick={toggleAufMute}
-                aria-label={aufMuted ? "Unmute" : "Mute"}
-                className="flex h-7 w-7 items-center justify-center rounded-full bg-black/60 text-white/80 backdrop-blur-sm hover:text-white transition-colors"
-              >
-                {aufMuted ? <VolumeX size={13} /> : <Volume2 size={13} />}
-              </button>
-              <button
-                type="button"
-                onClick={() => setExpandedVideo("/assets/AUFCourse.mp4")}
-                aria-label="Watch full video"
-                className="flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 text-[10px] font-semibold text-white/80 backdrop-blur-sm hover:text-white transition-colors"
-              >
-                <Maximize2 size={11} />
-                Watch
-              </button>
+          {isChristmasVideoActive ? (
+            <div className={`group relative overflow-hidden rounded-xl border bg-black/40 ${t.border} aspect-video`}>
+              <iframe
+                src={`https://www.youtube.com/embed/${CHRISTMAS_VIDEO_ID}?autoplay=1&mute=1&loop=1&playlist=${CHRISTMAS_VIDEO_ID}&controls=1`}
+                className="w-full h-full border-0"
+                allow="autoplay; encrypted-media; fullscreen"
+                title="AUF Christmas ID"
+              />
+              <div className="absolute right-3 top-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100 pointer-events-auto">
+                <button
+                  type="button"
+                  onClick={() => setExpandedVideo(`https://www.youtube.com/embed/${CHRISTMAS_VIDEO_ID}?autoplay=1`)}
+                  aria-label="Watch full video"
+                  className="flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 text-[10px] font-semibold text-white/80 backdrop-blur-sm hover:text-white transition-colors"
+                >
+                  <Maximize2 size={11} />
+                  Expand
+                </button>
+              </div>
             </div>
+          ) : (
+            <div className={`group relative overflow-hidden rounded-xl border bg-black/40 ${t.border}`}>
+              <video
+                ref={aufVideoRef}
+                src="/assets/AUFCourse.mp4"
+                muted
+                loop
+                playsInline
+                autoPlay
+                preload="metadata"
+                className="w-full aspect-video object-cover"
+                aria-label="AUF campus video"
+              />
 
-            <div className="absolute bottom-3 left-3 right-3 pointer-events-none">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-gold/90 drop-shadow">
-                AUF — A Look Inside
-              </p>
-              <p className="mt-0.5 text-[11px] text-white/65 drop-shadow">
-                Experience life at AUF.{" "}
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent" />
+
+              <div className="absolute inset-0 flex items-end justify-between p-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                <button
+                  type="button"
+                  onClick={toggleAufMute}
+                  aria-label={aufMuted ? "Unmute" : "Mute"}
+                  className="flex h-7 w-7 items-center justify-center rounded-full bg-black/60 text-white/80 backdrop-blur-sm hover:text-white transition-colors"
+                >
+                  {aufMuted ? <VolumeX size={13} /> : <Volume2 size={13} />}
+                </button>
                 <button
                   type="button"
                   onClick={() => setExpandedVideo("/assets/AUFCourse.mp4")}
-                  className="pointer-events-auto underline decoration-white/40 hover:text-white transition-colors"
+                  aria-label="Watch full video"
+                  className="flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 text-[10px] font-semibold text-white/80 backdrop-blur-sm hover:text-white transition-colors"
                 >
-                  Watch now
+                  <Maximize2 size={11} />
+                  Watch
                 </button>
-              </p>
+              </div>
+
+              <div className="absolute bottom-3 left-3 right-3 pointer-events-none">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-gold/90 drop-shadow">
+                  AUF — A Look Inside
+                </p>
+                <p className="mt-0.5 text-[11px] text-white/65 drop-shadow">
+                  Experience life at AUF.{" "}
+                  <button
+                    type="button"
+                    onClick={() => setExpandedVideo("/assets/AUFCourse.mp4")}
+                    className="pointer-events-auto underline decoration-white/40 hover:text-white transition-colors"
+                  >
+                    Watch now
+                  </button>
+                </p>
+              </div>
             </div>
-          </div>
+          )}
         </div>
 
         {/* Vatican News */}
